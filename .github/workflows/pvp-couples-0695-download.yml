@@ -1,0 +1,52 @@
+name: Honor of Kings couple wallpapers download (0695)
+on:
+  push:
+    branches: ['arena/069516c5-craft-anything']
+    paths:
+      - 'tools/wallpaper-job/download_pvp_couples_0695.py'
+      - 'tools/wallpaper-job/test_pvp_couples_0695.py'
+      - '.github/workflows/pvp-couples-0695-download.yml'
+permissions:
+  contents: write
+concurrency:
+  group: pvp-couples-0695-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - run: python -m unittest discover -s tools/wallpaper-job -p 'test_pvp_couples_0695.py' -v
+      - run: python tools/wallpaper-job/download_pvp_couples_0695.py
+      - name: Return safe diagnostic only on failure
+        if: failure()
+        env:
+          JOB_BRANCH: ${{ github.ref_name }}
+        run: |
+          test "$JOB_BRANCH" = 'arena/069516c5-craft-anything'
+          if test -f deliveries/pvp-couples-mobile-10/download-status.json; then
+            git config user.name 'wallpaper-delivery[bot]'
+            git config user.email 'wallpaper-delivery[bot]@users.noreply.github.com'
+            git add deliveries/pvp-couples-mobile-10/download-status.json
+            if ! git diff --cached --quiet; then
+              git commit -m 'Record pvp couples wallpaper download blocker'
+              git push origin "HEAD:$JOB_BRANCH"
+            fi
+          fi
+      - name: Return verified couple source wallpapers and manifest to triggering branch
+        env:
+          JOB_BRANCH: ${{ github.ref_name }}
+        run: |
+          test "$JOB_BRANCH" = 'arena/069516c5-craft-anything'
+          git config user.name 'wallpaper-delivery[bot]'
+          git config user.email 'wallpaper-delivery[bot]@users.noreply.github.com'
+          git add deliveries/pvp-couples-mobile-10/source deliveries/pvp-couples-mobile-10/source-manifest.json deliveries/pvp-couples-mobile-10/download-status.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Return 20 verified Honor of Kings couple source wallpapers from Actions'
+            git push origin "HEAD:$JOB_BRANCH"
+          fi
