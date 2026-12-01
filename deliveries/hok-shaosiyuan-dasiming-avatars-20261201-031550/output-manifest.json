@@ -1,0 +1,61 @@
+{
+  "delivery": "hok-shaosiyuan-dasiming-avatars-20261201-031550",
+  "generated": "2026-12-01",
+  "files": [
+    {
+      "path": "00-总预览.jpg",
+      "md5": "efc5b9b1764e7ac143dd518b1087d639",
+      "size": 236299
+    },
+    {
+      "path": "avatars-female/female-01.png",
+      "md5": "83cb5451f2c0a583d7d98e8e978c0502",
+      "size": 2398659
+    },
+    {
+      "path": "avatars-female/female-02.png",
+      "md5": "23bb5aea4acf720ab7ed1574e687e13d",
+      "size": 2210570
+    },
+    {
+      "path": "avatars-female/female-03.png",
+      "md5": "fdf52b82cd766681cf5b582d26618e07",
+      "size": 2341681
+    },
+    {
+      "path": "avatars-male/male-01.png",
+      "md5": "1a5ce266a6a46d4b222c043a359ebe47",
+      "size": 1819977
+    },
+    {
+      "path": "avatars-male/male-02.png",
+      "md5": "bf31cea5d375cd01d9fbb0cfbf801014",
+      "size": 1063610
+    },
+    {
+      "path": "avatars-male/male-03.png",
+      "md5": "a07e80495fa6c3a7b5fcbe33a0ab74de",
+      "size": 1804511
+    },
+    {
+      "path": "chat-backgrounds/chat-01.png",
+      "md5": "427ec6176bbb1e29ead7b904f554a276",
+      "size": 2913644
+    },
+    {
+      "path": "chat-backgrounds/chat-02.png",
+      "md5": "ee9500c1196526dd329b7f365afebba3",
+      "size": 2710237
+    },
+    {
+      "path": "chat-backgrounds/chat-03.png",
+      "md5": "f19e0407b4c4af25a5fb920f8cb696c0",
+      "size": 3030601
+    },
+    {
+      "path": "chat-backgrounds/chat-04.png",
+      "md5": "f2bf736d3d76d7de505c2cbe18e421e3",
+      "size": 3318550
+    }
+  ]
+}
