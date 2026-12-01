@@ -1,8 +1,10 @@
 {
-  "status": "blocked_source_download",
-  "error_type": "RuntimeError",
-  "error": "Only verified 8/10 distinct couple wallpaper pairs",
-  "run_id": "46549556027",
-  "source_page": "https://pvp.qq.com/web201605/wallpaper.shtml",
-  "images_verified": false
+  "status": "downloaded_pending_visual_review",
+  "run_id": "46550334078",
+  "branch": "arena/0ca652e4-craft-anything",
+  "ishow_catalog_entries_indexed": 992,
+  "pairs_verified": 10,
+  "source_images_verified": 20,
+  "ishow_direct_source_images": 19,
+  "total_source_bytes": 19550389
 }
