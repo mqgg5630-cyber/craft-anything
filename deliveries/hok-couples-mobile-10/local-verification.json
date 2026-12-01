@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "official_source_wallpapers_verified": 20,
+  "distinct_couples_verified": 10,
+  "includes_shaosiyuan_dasiming": true,
+  "source_vs_result_separated": true,
+  "clean_mobile_wallpapers": 10,
+  "lockscreen_ui_previews": 10,
+  "exact_dimensions": [
+    1080,
+    2400
+  ],
+  "exact_aspect_ratio": "9:20 (0.45)",
+  "unique_native_sha256": 10,
+  "unique_clean_sha256": 10,
+  "unique_lockscreen_sha256": 10,
+  "master_preview_sheets": [
+    "00-10张成品总预览.jpg",
+    "00-20张官方原片与10张合体成品对照总预览.jpg",
+    "00-10张锁屏UI总预览.jpg"
+  ]
+}

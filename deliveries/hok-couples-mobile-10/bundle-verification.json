@@ -1,0 +1,249 @@
+{
+  "bundle_file": ".local/delivery-bundles/hok-couples-mobile-10.zip",
+  "bundle_bytes": 40841810,
+  "bundle_md5": "44e8fdafd6a87a5bef735d57cb6ad66e",
+  "bundle_sha256": "0ec9f53fb48744bf65c54d2448482e5db9f5530cbf5ed96e81aab2a1847f05d8",
+  "member_count": 48,
+  "members": [
+    {
+      "arcname": "00-10张成品总预览.jpg",
+      "bytes": 1331622,
+      "md5": "b288550a2132a0e4d4efb782358a1969"
+    },
+    {
+      "arcname": "00-10张锁屏UI总预览.jpg",
+      "bytes": 1391043,
+      "md5": "e9a28cd9b73e28a22c9ff55f6d56518d"
+    },
+    {
+      "arcname": "00-20张官方原片与10张合体成品对照总预览.jpg",
+      "bytes": 2358374,
+      "md5": "8f3a56dda84722ba2582bb7f3736e8f8"
+    },
+    {
+      "arcname": "README.md",
+      "bytes": 6544,
+      "md5": "909da936fcda2874ca7fb87c7cf3f094"
+    },
+    {
+      "arcname": "images/01.jpg",
+      "bytes": 816486,
+      "md5": "eb63d403d19766a94f1b5f84c1731183"
+    },
+    {
+      "arcname": "images/02.jpg",
+      "bytes": 912650,
+      "md5": "e97ac6d98bdc0fcf83dca576a0c5c4cb"
+    },
+    {
+      "arcname": "images/03.jpg",
+      "bytes": 881127,
+      "md5": "4c43fee9e335fde88a4451f2f5720404"
+    },
+    {
+      "arcname": "images/04.jpg",
+      "bytes": 880652,
+      "md5": "8dc0ccd54dbea133ba0595f4f9b65b40"
+    },
+    {
+      "arcname": "images/05.jpg",
+      "bytes": 728361,
+      "md5": "b138ee3018bce3c9d2538438b037b65f"
+    },
+    {
+      "arcname": "images/06.jpg",
+      "bytes": 925351,
+      "md5": "0c77a7590ed5a86f320bf48fd55ac8b6"
+    },
+    {
+      "arcname": "images/07.jpg",
+      "bytes": 879350,
+      "md5": "fe35ad66f322f9b25b24211767350983"
+    },
+    {
+      "arcname": "images/08.jpg",
+      "bytes": 908658,
+      "md5": "76369c594f9f7560a105b71ac788f898"
+    },
+    {
+      "arcname": "images/09.jpg",
+      "bytes": 801948,
+      "md5": "fd582916d6128502e598b49b321dfdcf"
+    },
+    {
+      "arcname": "images/10.jpg",
+      "bytes": 824239,
+      "md5": "44a7403178df5aed85e15094c1e7f4af"
+    },
+    {
+      "arcname": "local-verification.json",
+      "bytes": 600,
+      "md5": "6460388da65182a43ad885d07bec4f0d"
+    },
+    {
+      "arcname": "lockscreen-previews/01.jpg",
+      "bytes": 760800,
+      "md5": "f0fc15adb000e5768212d7009910977c"
+    },
+    {
+      "arcname": "lockscreen-previews/02.jpg",
+      "bytes": 843043,
+      "md5": "4ce17deabe4c89d412248d23ad2a1076"
+    },
+    {
+      "arcname": "lockscreen-previews/03.jpg",
+      "bytes": 811733,
+      "md5": "c64b11c162661a584b1129418b733e01"
+    },
+    {
+      "arcname": "lockscreen-previews/04.jpg",
+      "bytes": 803187,
+      "md5": "54194e4dcea8220195ea5b6e4f512a9b"
+    },
+    {
+      "arcname": "lockscreen-previews/05.jpg",
+      "bytes": 673480,
+      "md5": "8010bfbe1d724af0d6cc47ef59fc1992"
+    },
+    {
+      "arcname": "lockscreen-previews/06.jpg",
+      "bytes": 850060,
+      "md5": "c6a5107ad670988db5f42911fbe927f5"
+    },
+    {
+      "arcname": "lockscreen-previews/07.jpg",
+      "bytes": 819593,
+      "md5": "f091071c169509b3cd9a3cf9d6330c0b"
+    },
+    {
+      "arcname": "lockscreen-previews/08.jpg",
+      "bytes": 829199,
+      "md5": "09b0f7474aaefc4bbc3465f216289ca6"
+    },
+    {
+      "arcname": "lockscreen-previews/09.jpg",
+      "bytes": 736299,
+      "md5": "dd9bb9490f0ff3dfed1f11b282ea9c08"
+    },
+    {
+      "arcname": "lockscreen-previews/10.jpg",
+      "bytes": 766718,
+      "md5": "1cb89412c67810e52342541f1f312c09"
+    },
+    {
+      "arcname": "output-manifest.json",
+      "bytes": 34825,
+      "md5": "27d6ddf3aef7c022c685c1b4fabd42db"
+    },
+    {
+      "arcname": "source-manifest.json",
+      "bytes": 21602,
+      "md5": "1936f119ed78e60fb269eb02c02e204b"
+    },
+    {
+      "arcname": "source/01-female-shaosiyuan.jpg",
+      "bytes": 1631495,
+      "md5": "e684432bbc20ea1ad3a10b6e1ab68632"
+    },
+    {
+      "arcname": "source/01-male-dasiming.jpg",
+      "bytes": 420094,
+      "md5": "2afed0f4145ffdcfc0a4c8238970666d"
+    },
+    {
+      "arcname": "source/02-female-duoliya.jpg",
+      "bytes": 420463,
+      "md5": "b27e662e1c48d1b966140df0eed77ca0"
+    },
+    {
+      "arcname": "source/02-male-hainuo.jpg",
+      "bytes": 384954,
+      "md5": "a79e3584fd52d7c1a89a9a27c2c28de7"
+    },
+    {
+      "arcname": "source/03-female-luna.jpg",
+      "bytes": 1129652,
+      "md5": "e55637b9dbaef604337d949c0507af0b"
+    },
+    {
+      "arcname": "source/03-male-sunwukong.jpg",
+      "bytes": 1217406,
+      "md5": "13633925d4d3a1ba7022843435cb8dbd"
+    },
+    {
+      "arcname": "source/04-female-wangzhaojun.jpg",
+      "bytes": 403544,
+      "md5": "4cc59e86dc048432153e10a909a4e592"
+    },
+    {
+      "arcname": "source/04-male-libai.jpg",
+      "bytes": 358363,
+      "md5": "c17e75c8975d2079428646ab313eca0d"
+    },
+    {
+      "arcname": "source/05-female-sunshangxiang.jpg",
+      "bytes": 1009929,
+      "md5": "a65159a96eadad0c68d6b704dd1cf56e"
+    },
+    {
+      "arcname": "source/05-male-liubei.jpg",
+      "bytes": 848635,
+      "md5": "41b8693ff1c19c12517399d8a0467738"
+    },
+    {
+      "arcname": "source/06-female-huamulan.jpg",
+      "bytes": 1189189,
+      "md5": "dd6644c0fec1739adf2b29708fe5e419"
+    },
+    {
+      "arcname": "source/06-male-lanlingwang.jpg",
+      "bytes": 1197984,
+      "md5": "d0350c3ca84660ea2f8735f9e13c1617"
+    },
+    {
+      "arcname": "source/07-female-anqila.jpg",
+      "bytes": 1338046,
+      "md5": "b124140350d5adf5d574c06bd903c6f1"
+    },
+    {
+      "arcname": "source/07-male-yase.jpg",
+      "bytes": 1383396,
+      "md5": "157615eb26ca6605bd3904434e1aa131"
+    },
+    {
+      "arcname": "source/08-female-yao.jpg",
+      "bytes": 1015969,
+      "md5": "a75a4a073512e20d2cdaaf9575bdcc35"
+    },
+    {
+      "arcname": "source/08-male-yunzhongjun.jpg",
+      "bytes": 1211292,
+      "md5": "14f30de8ade3a34898d4be486522faa5"
+    },
+    {
+      "arcname": "source/09-female-daqiao.jpg",
+      "bytes": 858034,
+      "md5": "a4bae58c5f74cc467a0352a42e2cee7b"
+    },
+    {
+      "arcname": "source/09-male-sunce.jpg",
+      "bytes": 769195,
+      "md5": "9f9b03636b16923645590203a000f1fd"
+    },
+    {
+      "arcname": "source/10-female-yunying.jpg",
+      "bytes": 1594984,
+      "md5": "0621e112141964123960f137debccd89"
+    },
+    {
+      "arcname": "source/10-male-zhaohuaizhen.jpg",
+      "bytes": 1167765,
+      "md5": "491160333f2bedd4a2e15ac01a52d8f2"
+    },
+    {
+      "arcname": "全流程与交付索引.md",
+      "bytes": 8588,
+      "md5": "bfb7b5d798e2101c8321777251e8ef19"
+    }
+  ]
+}

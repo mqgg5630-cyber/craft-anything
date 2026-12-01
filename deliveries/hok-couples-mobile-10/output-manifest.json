@@ -1,0 +1,1016 @@
+{
+  "project": "hok-couples-mobile-10",
+  "title": "王者荣耀官方CP与情侣皮肤 · 10张9:20合体手机壁纸全流程交付",
+  "official_wallpaper_portal": "https://pvp.qq.com/web201605/wallpaper.shtml",
+  "source_separation_verified": true,
+  "source_directory": "source/",
+  "clean_result_directory": "images/",
+  "lockscreen_preview_directory": "lockscreen-previews/",
+  "aspect_ratio_spec": {
+    "name": "Tom & Jerry mobile screen aspect ratio (猫和老鼠手机屏比例)",
+    "ratio": "9:20",
+    "width_over_height": 0.45,
+    "dimensions": [
+      1080,
+      2400
+    ]
+  },
+  "source_count": 20,
+  "couple_count": 10,
+  "clean_output_count": 10,
+  "lockscreen_preview_count": 10,
+  "preview_boards": {
+    "clean_gallery": {
+      "file": "00-10张成品总预览.jpg",
+      "width": 1860,
+      "height": 1802,
+      "aspect_ratio": 1.032186,
+      "format": "JPEG",
+      "bytes": 1331622,
+      "md5": "b288550a2132a0e4d4efb782358a1969",
+      "sha256": "c45582787e71f949b519756bb7fd843e7394952e30b017dbe9d514e02bf0091b"
+    },
+    "source_vs_result_comparison": {
+      "file": "00-20张官方原片与10张合体成品对照总预览.jpg",
+      "width": 1952,
+      "height": 3064,
+      "aspect_ratio": 0.637076,
+      "format": "JPEG",
+      "bytes": 2358374,
+      "md5": "8f3a56dda84722ba2582bb7f3736e8f8",
+      "sha256": "3b5ef0bd6850ef6006ea932cb221895fc4d5c5c3d501ce9e9d0f1b8d1668d8b6"
+    },
+    "lockscreen_gallery": {
+      "file": "00-10张锁屏UI总预览.jpg",
+      "width": 1860,
+      "height": 1802,
+      "aspect_ratio": 1.032186,
+      "format": "JPEG",
+      "bytes": 1391043,
+      "md5": "e9a28cd9b73e28a22c9ff55f6d56518d",
+      "sha256": "8e9cd3da84cd3a5b63ded9ef46ca09a0e0f3477fa8e0ab624c21ba30f8dae672"
+    }
+  },
+  "items": [
+    {
+      "pair_id": "01",
+      "pair_index": 1,
+      "slug": "shaosiyuan-dasiming-yunmeng",
+      "couple_title": "少司缘 × 大司命",
+      "theme_title": "聆愿之祝 · 肃归之戈",
+      "relationship": "云梦泽官配双神巫 · 司缘红线与司命神戈官方单人壁纸",
+      "pair_visual_mad": 50.495,
+      "scene_summary": "云梦泽桃树莲池暮色 · 金色红线同心结与青色神戈魂光交织",
+      "female": {
+        "hero_name": "少司缘",
+        "skin_name": "聆愿之祝",
+        "ename": 577,
+        "source_file": "source/01-female-shaosiyuan.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735080810/1723082556_829394697_37557_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "2403",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 1631495,
+        "md5": "e684432bbc20ea1ad3a10b6e1ab68632",
+        "sha256": "29e898917d17b3f0b2de4b07501cd6452d3667b05f1f7cb7a10af0fb88a28cec"
+      },
+      "male": {
+        "hero_name": "大司命",
+        "skin_name": "肃归之戈",
+        "ename": 517,
+        "source_file": "source/01-male-dasiming.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735032814/1711606857_829394697_34455_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "2335",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 420094,
+        "md5": "2afed0f4145ffdcfc0a4c8238970666d",
+        "sha256": "8ae8d8304488ca42262c0d3c7ac962766b2246b1dc7f6dacb44d7f7282e2ef48"
+      },
+      "native_artwork": {
+        "file": "artwork/01.png",
+        "width": 688,
+        "height": 1536,
+        "aspect_ratio": 0.447917,
+        "format": "PNG",
+        "bytes": 2318207,
+        "md5": "c7a9775d359d3cd436713247d11a4b3b",
+        "sha256": "776bb234202f24f6e760dce703de0535be19f87179877a934e5e78a237e4e9bd"
+      },
+      "adaptation": {
+        "method": "Uniform Lanczos scale followed by minimal centered crop; zero anisotropic stretching",
+        "reference_aspect_standard": "Tom & Jerry mobile screen ratio 9:20 (0.45000)",
+        "native_dimensions": [
+          688,
+          1536
+        ],
+        "uniform_scale": 1.569767,
+        "scaled_dimensions": [
+          1080,
+          2411
+        ],
+        "crop_box": [
+          0,
+          5,
+          1080,
+          2405
+        ],
+        "cropped_pixels_total": {
+          "horizontal": 0,
+          "vertical": 11
+        },
+        "final_dimensions": [
+          1080,
+          2400
+        ],
+        "final_aspect_ratio": 0.45
+      },
+      "clean_output": {
+        "file": "images/01.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 816486,
+        "md5": "eb63d403d19766a94f1b5f84c1731183",
+        "sha256": "9553ce8a98c013dd4e4eaed66ece9a923ed7f3f59fe28a5800c2c8eb8efd2ba4"
+      },
+      "lockscreen_preview": {
+        "file": "lockscreen-previews/01.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 760800,
+        "md5": "f0fc15adb000e5768212d7009910977c",
+        "sha256": "e42e9c8fb7fa4c536005982c8c0aadbb74045a3cad9659d8e18eac852d791c33"
+      }
+    },
+    {
+      "pair_id": "02",
+      "pair_index": 2,
+      "slug": "duoliya-hainuo-origin",
+      "couple_title": "朵莉亚 × 海诺",
+      "theme_title": "人鱼之歌 · 命运之引",
+      "relationship": "海都人鱼少女与命运家族少主 · 官配单人原画壁纸",
+      "pair_visual_mad": 82.145,
+      "scene_summary": "那维尼亚星海月夜石阶 · 金色命运罗盘权杖与浪花人鱼重逢",
+      "female": {
+        "hero_name": "朵莉亚",
+        "skin_name": "人鱼之歌",
+        "ename": 159,
+        "source_file": "source/02-female-duoliya.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735110309/1698975008_829394697_27980_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "2259",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 420463,
+        "md5": "b27e662e1c48d1b966140df0eed77ca0",
+        "sha256": "102a354144c04d1184fff0acf984bacb3539f5963d0bd0c1a4a4484e6618a572"
+      },
+      "male": {
+        "hero_name": "海诺",
+        "skin_name": "命运之引",
+        "ename": 563,
+        "source_file": "source/02-male-hainuo.jpg",
+        "source_url": "https://game.gtimg.cn/images/yxzj/img201606/skin/hero-info/563/563-bigskin-1.jpg",
+        "source_channel": "pvp.qq.com:herodetail_bigskin",
+        "ishow_prod_id": null,
+        "width": 1920,
+        "height": 882,
+        "bytes": 384954,
+        "md5": "a79e3584fd52d7c1a89a9a27c2c28de7",
+        "sha256": "e672947559a3fc9ed836ff580625db7c52b15b6cf8ea6826d4226269ecb16bda"
+      },
+      "native_artwork": {
+        "file": "artwork/02.png",
+        "width": 688,
+        "height": 1536,
+        "aspect_ratio": 0.447917,
+        "format": "PNG",
+        "bytes": 2551066,
+        "md5": "0a7b4d753aac4ed4a4382daaf60e0555",
+        "sha256": "11727b1dabd1bee5ad8904007f077a146cbefe652c4aacd507e210b742b4e223"
+      },
+      "adaptation": {
+        "method": "Uniform Lanczos scale followed by minimal centered crop; zero anisotropic stretching",
+        "reference_aspect_standard": "Tom & Jerry mobile screen ratio 9:20 (0.45000)",
+        "native_dimensions": [
+          688,
+          1536
+        ],
+        "uniform_scale": 1.569767,
+        "scaled_dimensions": [
+          1080,
+          2411
+        ],
+        "crop_box": [
+          0,
+          5,
+          1080,
+          2405
+        ],
+        "cropped_pixels_total": {
+          "horizontal": 0,
+          "vertical": 11
+        },
+        "final_dimensions": [
+          1080,
+          2400
+        ],
+        "final_aspect_ratio": 0.45
+      },
+      "clean_output": {
+        "file": "images/02.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 912650,
+        "md5": "e97ac6d98bdc0fcf83dca576a0c5c4cb",
+        "sha256": "41945834dbe46fb3d7507c654d30248a073802cb059b3911da92f2cd7a9a9f53"
+      },
+      "lockscreen_preview": {
+        "file": "lockscreen-previews/02.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 843043,
+        "md5": "4ce17deabe4c89d412248d23ad2a1076",
+        "sha256": "a66283356dd511aabc089542c873e881075bd450e8d536094ee14c319aac7d91"
+      }
+    },
+    {
+      "pair_id": "03",
+      "pair_index": 3,
+      "slug": "luna-sunwukong-west",
+      "couple_title": "露娜 × 孙悟空",
+      "theme_title": "紫霞仙子 · 至尊宝",
+      "relationship": "大话西游宿命官配CP · 月光宝盒经典情侣皮肤",
+      "pair_visual_mad": 52.669,
+      "scene_summary": "月光宝盒古殿飞檐桃花 · 圆月星河下紫霞仙子与至尊宝执手",
+      "female": {
+        "hero_name": "露娜",
+        "skin_name": "紫霞仙子",
+        "ename": 146,
+        "source_file": "source/03-female-luna.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735012115/1548055073_-695593207_32429_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "1296",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 1129652,
+        "md5": "e55637b9dbaef604337d949c0507af0b",
+        "sha256": "695beb7530845572a79ca2d4ff37740aacb6a3860ff594458c8aa68b2bbbdb7c"
+      },
+      "male": {
+        "hero_name": "孙悟空",
+        "skin_name": "至尊宝",
+        "ename": 167,
+        "source_file": "source/03-male-sunwukong.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735010717/1546854258_-888937974_12680_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "1119",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 1217406,
+        "md5": "13633925d4d3a1ba7022843435cb8dbd",
+        "sha256": "ee5e32718f04082fe1a46d2ddc220afdad6e0556f6be226fe8b3b9105b4af789"
+      },
+      "native_artwork": {
+        "file": "artwork/03.png",
+        "width": 688,
+        "height": 1536,
+        "aspect_ratio": 0.447917,
+        "format": "PNG",
+        "bytes": 2544313,
+        "md5": "1fbb681c3ed66fe628ec9cef8c45d84f",
+        "sha256": "e34acf40dfc1a3382b766820ecbeb05a131daa006af68f32fea1956e6facff3f"
+      },
+      "adaptation": {
+        "method": "Uniform Lanczos scale followed by minimal centered crop; zero anisotropic stretching",
+        "reference_aspect_standard": "Tom & Jerry mobile screen ratio 9:20 (0.45000)",
+        "native_dimensions": [
+          688,
+          1536
+        ],
+        "uniform_scale": 1.569767,
+        "scaled_dimensions": [
+          1080,
+          2411
+        ],
+        "crop_box": [
+          0,
+          5,
+          1080,
+          2405
+        ],
+        "cropped_pixels_total": {
+          "horizontal": 0,
+          "vertical": 11
+        },
+        "final_dimensions": [
+          1080,
+          2400
+        ],
+        "final_aspect_ratio": 0.45
+      },
+      "clean_output": {
+        "file": "images/03.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 881127,
+        "md5": "4c43fee9e335fde88a4451f2f5720404",
+        "sha256": "92359640d4497f14b36a5665a01bdc97437c01d0dc423f5f46b95c0fa0a1a906"
+      },
+      "lockscreen_preview": {
+        "file": "lockscreen-previews/03.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 811733,
+        "md5": "c64b11c162661a584b1129418b733e01",
+        "sha256": "468d6a761202802361df17db5d30a4d1304ca3bd5440af4ef71c2d5d5ade10fe"
+      }
+    },
+    {
+      "pair_id": "04",
+      "pair_index": 4,
+      "slug": "wangzhaojun-libai-phoenix",
+      "couple_title": "王昭君 × 李白",
+      "theme_title": "凤凰于飞 · 凤求凰",
+      "relationship": "古风神鸟殿堂级情侣皮肤 · 金凰与白凤",
+      "pair_visual_mad": 50.971,
+      "scene_summary": "朝霞云海仙峰之巅 · 金凰白凤双栖比翼与凤求凰深情相拥",
+      "female": {
+        "hero_name": "王昭君",
+        "skin_name": "凤凰于飞",
+        "ename": 152,
+        "source_file": "source/04-female-wangzhaojun.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735051215/1620804322_84828260_21268_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "1733",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 403544,
+        "md5": "4cc59e86dc048432153e10a909a4e592",
+        "sha256": "3b4af759bf2062cd588d09c6e292b6b418db4f51b7f16b61c68f207ebd2640c6"
+      },
+      "male": {
+        "hero_name": "李白",
+        "skin_name": "凤求凰",
+        "ename": 131,
+        "source_file": "source/04-male-libai.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735051315/1620892680_84828260_32193_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "1735",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 358363,
+        "md5": "c17e75c8975d2079428646ab313eca0d",
+        "sha256": "197158047be6c22ce8582f136797634aee0bcf89b28846758c987a2145770d08"
+      },
+      "native_artwork": {
+        "file": "artwork/04.png",
+        "width": 688,
+        "height": 1536,
+        "aspect_ratio": 0.447917,
+        "format": "PNG",
+        "bytes": 2640021,
+        "md5": "2276134636637690ca471137e4548d31",
+        "sha256": "6bf87f2f6e8a8dca21ef5b4dc42ad52ab4bf79cfec24450c3a1bbd099751cbf4"
+      },
+      "adaptation": {
+        "method": "Uniform Lanczos scale followed by minimal centered crop; zero anisotropic stretching",
+        "reference_aspect_standard": "Tom & Jerry mobile screen ratio 9:20 (0.45000)",
+        "native_dimensions": [
+          688,
+          1536
+        ],
+        "uniform_scale": 1.569767,
+        "scaled_dimensions": [
+          1080,
+          2411
+        ],
+        "crop_box": [
+          0,
+          5,
+          1080,
+          2405
+        ],
+        "cropped_pixels_total": {
+          "horizontal": 0,
+          "vertical": 11
+        },
+        "final_dimensions": [
+          1080,
+          2400
+        ],
+        "final_aspect_ratio": 0.45
+      },
+      "clean_output": {
+        "file": "images/04.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 880652,
+        "md5": "8dc0ccd54dbea133ba0595f4f9b65b40",
+        "sha256": "7d0ea6a96be26f44a3effe9fb98584d0341ec0cee6463a8f4aae5ebd5efd3b55"
+      },
+      "lockscreen_preview": {
+        "file": "lockscreen-previews/04.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 803187,
+        "md5": "54194e4dcea8220195ea5b6e4f512a9b",
+        "sha256": "0fe92977a99510436a90e1ae3ed1957bc3c5e01c1f7567ecbad3686df7c9085d"
+      }
+    },
+    {
+      "pair_id": "05",
+      "pair_index": 5,
+      "slug": "sunshangxiang-liubei-time",
+      "couple_title": "孙尚香 × 刘备",
+      "theme_title": "时之恋人 · 站台情书",
+      "relationship": "三国官配夫妻 · 520跨时空漫画风情侣皮肤",
+      "pair_visual_mad": 66.046,
+      "scene_summary": "秋日黄昏银杏列车站台 · 信封黑鸦见证跨时空恋人牵手重逢",
+      "female": {
+        "hero_name": "孙尚香",
+        "skin_name": "时之恋人",
+        "ename": 111,
+        "source_file": "source/05-female-sunshangxiang.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735052109/1590023063_84828260_20731_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "1573",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 1009929,
+        "md5": "a65159a96eadad0c68d6b704dd1cf56e",
+        "sha256": "3a8710c28b7f5d9dc1d5731ed1c1074fc1a6f17e3f58e9dec4ff1ac2a26d3826"
+      },
+      "male": {
+        "hero_name": "刘备",
+        "skin_name": "时之恋人",
+        "ename": 170,
+        "source_file": "source/05-male-liubei.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735052109/1590022995_84828260_31155_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "1571",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 848635,
+        "md5": "41b8693ff1c19c12517399d8a0467738",
+        "sha256": "193d1bd521dbcf63c5712a734cf9add2a59824186dd2963a0d27fd9bf474ec7f"
+      },
+      "native_artwork": {
+        "file": "artwork/05.png",
+        "width": 688,
+        "height": 1536,
+        "aspect_ratio": 0.447917,
+        "format": "PNG",
+        "bytes": 2220340,
+        "md5": "13b2f4fa7d21afa3cdd84ab30ae25979",
+        "sha256": "6145d7f833836a08a911f3421fa054cd79a1c0de1109884cc7a83633ba331723"
+      },
+      "adaptation": {
+        "method": "Uniform Lanczos scale followed by minimal centered crop; zero anisotropic stretching",
+        "reference_aspect_standard": "Tom & Jerry mobile screen ratio 9:20 (0.45000)",
+        "native_dimensions": [
+          688,
+          1536
+        ],
+        "uniform_scale": 1.569767,
+        "scaled_dimensions": [
+          1080,
+          2411
+        ],
+        "crop_box": [
+          0,
+          5,
+          1080,
+          2405
+        ],
+        "cropped_pixels_total": {
+          "horizontal": 0,
+          "vertical": 11
+        },
+        "final_dimensions": [
+          1080,
+          2400
+        ],
+        "final_aspect_ratio": 0.45
+      },
+      "clean_output": {
+        "file": "images/05.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 728361,
+        "md5": "b138ee3018bce3c9d2538438b037b65f",
+        "sha256": "7ca31bbadc1aa08dc3552cd23bf30b21654d78d849b593ecf5acda7f7d6cdbdb"
+      },
+      "lockscreen_preview": {
+        "file": "lockscreen-previews/05.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 673480,
+        "md5": "8010bfbe1d724af0d6cc47ef59fc1992",
+        "sha256": "3530af2a8c57737917d8a4b98e16ecb5a364ab33c77619324888f3475c92840f"
+      }
+    },
+    {
+      "pair_id": "06",
+      "pair_index": 6,
+      "slug": "huamulan-lanlingwang-hunter",
+      "couple_title": "花木兰 × 兰陵王",
+      "theme_title": "水晶猎龙者 · 暗隐猎兽者",
+      "relationship": "双兰经典峡谷猎龙CP皮肤 · 烈焰龙晶与幽绿兽甲",
+      "pair_visual_mad": 36.315,
+      "scene_summary": "暮色熔岩黑曜石峡谷 · 炽橙水晶巨剑与幽绿暗隐双刃并肩",
+      "female": {
+        "hero_name": "花木兰",
+        "skin_name": "水晶猎龙者",
+        "ename": 154,
+        "source_file": "source/06-female-huamulan.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735011815/1547798131_704174346_32730_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "1276",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 1189189,
+        "md5": "dd6644c0fec1739adf2b29708fe5e419",
+        "sha256": "6c95e60da9b4ded51338e92628d9b9ba4852d29b027b6401e309a4aede6893fc"
+      },
+      "male": {
+        "hero_name": "兰陵王",
+        "skin_name": "暗隐猎兽者",
+        "ename": 153,
+        "source_file": "source/06-male-lanlingwang.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735011116/1547197011_-888937974_14617_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "1204",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 1197984,
+        "md5": "d0350c3ca84660ea2f8735f9e13c1617",
+        "sha256": "f19233ac21da64c1ed2907f3409ec82703eb99bb0ca2991f97b4e7352b2cfb97"
+      },
+      "native_artwork": {
+        "file": "artwork/06.png",
+        "width": 688,
+        "height": 1536,
+        "aspect_ratio": 0.447917,
+        "format": "PNG",
+        "bytes": 2572911,
+        "md5": "268829e6f6b7c4c23f90fd6e40f7a0b3",
+        "sha256": "7571b5e1376f8590362d93f24548f7f7caf126b2cb7123d872ca40f55f358ff1"
+      },
+      "adaptation": {
+        "method": "Uniform Lanczos scale followed by minimal centered crop; zero anisotropic stretching",
+        "reference_aspect_standard": "Tom & Jerry mobile screen ratio 9:20 (0.45000)",
+        "native_dimensions": [
+          688,
+          1536
+        ],
+        "uniform_scale": 1.569767,
+        "scaled_dimensions": [
+          1080,
+          2411
+        ],
+        "crop_box": [
+          0,
+          5,
+          1080,
+          2405
+        ],
+        "cropped_pixels_total": {
+          "horizontal": 0,
+          "vertical": 11
+        },
+        "final_dimensions": [
+          1080,
+          2400
+        ],
+        "final_aspect_ratio": 0.45
+      },
+      "clean_output": {
+        "file": "images/06.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 925351,
+        "md5": "0c77a7590ed5a86f320bf48fd55ac8b6",
+        "sha256": "c84c25d4399e62463be9c94041b840fea144f5e128e93615ffac2448c50e67cd"
+      },
+      "lockscreen_preview": {
+        "file": "lockscreen-previews/06.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 850060,
+        "md5": "c6a5107ad670988db5f42911fbe927f5",
+        "sha256": "6a5c7b64b72b668ffba2676b36838ac3e39ac1290ecc24f7e867c730e9b2fbc5"
+      }
+    },
+    {
+      "pair_id": "07",
+      "pair_index": 7,
+      "slug": "anqila-yase-cyber",
+      "couple_title": "安琪拉 × 亚瑟",
+      "theme_title": "心灵骇客 · 心灵战警",
+      "relationship": "经典人气CP · 赛博霓虹情侣皮肤",
+      "pair_visual_mad": 56.666,
+      "scene_summary": "赛博霓虹摩天楼夜空 · 全息像素爱心连接骇客双马尾与战警圣盾",
+      "female": {
+        "hero_name": "安琪拉",
+        "skin_name": "心灵骇客",
+        "ename": 142,
+        "source_file": "source/07-female-anqila.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735012111/1548041932_-888937974_29955_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "1291",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 1338046,
+        "md5": "b124140350d5adf5d574c06bd903c6f1",
+        "sha256": "79dce799c20c394e4b7d24353ef3b75bb694f09e77d78667bb45eb1b6c1f5cd8"
+      },
+      "male": {
+        "hero_name": "亚瑟",
+        "skin_name": "心灵战警",
+        "ename": 166,
+        "source_file": "source/07-male-yase.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735011815/1547797718_-695593207_16868_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "1272",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 1383396,
+        "md5": "157615eb26ca6605bd3904434e1aa131",
+        "sha256": "3c8d9bf14e72b7bfc6a4d95aa588177fa2123c482d1416e412d59bb1639ee774"
+      },
+      "native_artwork": {
+        "file": "artwork/07.png",
+        "width": 688,
+        "height": 1536,
+        "aspect_ratio": 0.447917,
+        "format": "PNG",
+        "bytes": 2467015,
+        "md5": "faebf2953b051b1c6efac30b9074dabb",
+        "sha256": "f117bbebc0dc6f6328e99069aeabc0de689434655123ba7bc2363ea13d698fc8"
+      },
+      "adaptation": {
+        "method": "Uniform Lanczos scale followed by minimal centered crop; zero anisotropic stretching",
+        "reference_aspect_standard": "Tom & Jerry mobile screen ratio 9:20 (0.45000)",
+        "native_dimensions": [
+          688,
+          1536
+        ],
+        "uniform_scale": 1.569767,
+        "scaled_dimensions": [
+          1080,
+          2411
+        ],
+        "crop_box": [
+          0,
+          5,
+          1080,
+          2405
+        ],
+        "cropped_pixels_total": {
+          "horizontal": 0,
+          "vertical": 11
+        },
+        "final_dimensions": [
+          1080,
+          2400
+        ],
+        "final_aspect_ratio": 0.45
+      },
+      "clean_output": {
+        "file": "images/07.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 879350,
+        "md5": "fe35ad66f322f9b25b24211767350983",
+        "sha256": "ea7e33c1bcfcdbcc5ed054ecad0849ffef41072c3162fa42c6cd1ac7b66f1327"
+      },
+      "lockscreen_preview": {
+        "file": "lockscreen-previews/07.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 819593,
+        "md5": "f091071c169509b3cd9a3cf9d6330c0b",
+        "sha256": "af60bd6aa70c3acdd3004f0870e3ed9bfcf79cbc3c67f97ca099661c6fda29f9"
+      }
+    },
+    {
+      "pair_id": "08",
+      "pair_index": 8,
+      "slug": "yao-yunzhongjun-spirit",
+      "couple_title": "瑶 × 云中君",
+      "theme_title": "遇见神鹿 · 纤云弄巧",
+      "relationship": "云梦泽鹿灵与流云神鸟官配CP · 敦煌神鹿与七夕金羽",
+      "pair_visual_mad": 54.678,
+      "scene_summary": "月夜敦煌云林星尘 · 纤云羽袖轻护神鹿少女与白鹿喜鹊伴月",
+      "female": {
+        "hero_name": "瑶",
+        "skin_name": "遇见神鹿",
+        "ename": 505,
+        "source_file": "source/08-female-yao.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735042809/1588039188_84828260_15570_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "1560",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 1015969,
+        "md5": "a75a4a073512e20d2cdaaf9575bdcc35",
+        "sha256": "e32863c790fa983571ffb37b989c267dec5632afcdfaad86601615d28260d371"
+      },
+      "male": {
+        "hero_name": "云中君",
+        "skin_name": "纤云弄巧",
+        "ename": 506,
+        "source_file": "source/08-male-yunzhongjun.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735120117/1606814547_84828260_690_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "1639",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 1211292,
+        "md5": "14f30de8ade3a34898d4be486522faa5",
+        "sha256": "a3aa4ad7952cf53821450d51775fb2d5ba6722d961697d4f6802b67b47bf8f9e"
+      },
+      "native_artwork": {
+        "file": "artwork/08.png",
+        "width": 688,
+        "height": 1536,
+        "aspect_ratio": 0.447917,
+        "format": "PNG",
+        "bytes": 2624133,
+        "md5": "8ad6e7aea04cc92d6c26f1c1a0d15d68",
+        "sha256": "f9b4b9121b0dd157d8274755f9bc9388f17213791a36a4a3e4535675b2250861"
+      },
+      "adaptation": {
+        "method": "Uniform Lanczos scale followed by minimal centered crop; zero anisotropic stretching",
+        "reference_aspect_standard": "Tom & Jerry mobile screen ratio 9:20 (0.45000)",
+        "native_dimensions": [
+          688,
+          1536
+        ],
+        "uniform_scale": 1.569767,
+        "scaled_dimensions": [
+          1080,
+          2411
+        ],
+        "crop_box": [
+          0,
+          5,
+          1080,
+          2405
+        ],
+        "cropped_pixels_total": {
+          "horizontal": 0,
+          "vertical": 11
+        },
+        "final_dimensions": [
+          1080,
+          2400
+        ],
+        "final_aspect_ratio": 0.45
+      },
+      "clean_output": {
+        "file": "images/08.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 908658,
+        "md5": "76369c594f9f7560a105b71ac788f898",
+        "sha256": "d1ff8c7c8bab4c325fda5a2fa0bfbcb7583f18926d83aec0fb1fc5bea040c4ac"
+      },
+      "lockscreen_preview": {
+        "file": "lockscreen-previews/08.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 829199,
+        "md5": "09b0f7474aaefc4bbc3465f216289ca6",
+        "sha256": "915d105697bfb2becb27314c93139fa13862f4cacb321090cce6c9b4b6e39153"
+      }
+    },
+    {
+      "pair_id": "09",
+      "pair_index": 9,
+      "slug": "daqiao-sunce-wedding",
+      "couple_title": "大乔 × 孙策",
+      "theme_title": "挚爱花嫁 · 挚爱之约",
+      "relationship": "江东官配夫妻 · 520纯白玫瑰双传说婚礼皮肤",
+      "pair_visual_mad": 42.109,
+      "scene_summary": "晚霞云端童话城堡 · 飞马青鸟见证白马王子与紫纱花嫁执手",
+      "female": {
+        "hero_name": "大乔",
+        "skin_name": "挚爱花嫁",
+        "ename": 191,
+        "source_file": "source/09-female-daqiao.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735052410/1653360574_1265602313_29105_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "1971",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 858034,
+        "md5": "a4bae58c5f74cc467a0352a42e2cee7b",
+        "sha256": "455037d6165e38898f2a8d84a887d2ccb7df2fb3e77dca5ea65a845d3e65c227"
+      },
+      "male": {
+        "hero_name": "孙策",
+        "skin_name": "挚爱之约",
+        "ename": 510,
+        "source_file": "source/09-male-sunce.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735052410/1653360650_1265602313_40845_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "1973",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 769195,
+        "md5": "9f9b03636b16923645590203a000f1fd",
+        "sha256": "604b23e01d6a18cfd89c982e967cd891ef38dcaedb4c5dffe50245648ff0182d"
+      },
+      "native_artwork": {
+        "file": "artwork/09.png",
+        "width": 688,
+        "height": 1536,
+        "aspect_ratio": 0.447917,
+        "format": "PNG",
+        "bytes": 2461611,
+        "md5": "1eae2452b1fec467a6fa230b0116a5a1",
+        "sha256": "06e45d17599e28c1759c9d8846ead57209febbc517888f164f5b5ca0373d2b22"
+      },
+      "adaptation": {
+        "method": "Uniform Lanczos scale followed by minimal centered crop; zero anisotropic stretching",
+        "reference_aspect_standard": "Tom & Jerry mobile screen ratio 9:20 (0.45000)",
+        "native_dimensions": [
+          688,
+          1536
+        ],
+        "uniform_scale": 1.569767,
+        "scaled_dimensions": [
+          1080,
+          2411
+        ],
+        "crop_box": [
+          0,
+          5,
+          1080,
+          2405
+        ],
+        "cropped_pixels_total": {
+          "horizontal": 0,
+          "vertical": 11
+        },
+        "final_dimensions": [
+          1080,
+          2400
+        ],
+        "final_aspect_ratio": 0.45
+      },
+      "clean_output": {
+        "file": "images/09.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 801948,
+        "md5": "fd582916d6128502e598b49b321dfdcf",
+        "sha256": "ed9f5997b854c7a4a23999bb66113a5f40b2657087fdddfef0646102797de5de"
+      },
+      "lockscreen_preview": {
+        "file": "lockscreen-previews/09.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 736299,
+        "md5": "dd9bb9490f0ff3dfed1f11b282ea9c08",
+        "sha256": "93707c6ed6e6ef55db84c7f74e139ebdb6a0b93c6e288fbeabc2d61f8cee1920"
+      }
+    },
+    {
+      "pair_id": "10",
+      "pair_index": 10,
+      "slug": "yunying-zhaohuaizhen-origin",
+      "couple_title": "云缨 × 赵怀真",
+      "theme_title": "燎原之心 · 自在之心",
+      "relationship": "长安青梅竹马官配CP · 红缨掠火与太极清风官方单人壁纸",
+      "pair_visual_mad": 62.654,
+      "scene_summary": "长安暖暮飞檐竹影 · 红缨掠火枪少女与太极青竹笛少年相视而笑",
+      "female": {
+        "hero_name": "云缨",
+        "skin_name": "燎原之心",
+        "ename": 538,
+        "source_file": "source/10-female-yunying.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735062209/1624324191_84828260_8427_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "1808",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 1594984,
+        "md5": "0621e112141964123960f137debccd89",
+        "sha256": "380c4e6c19a0d52f64dc28de2267831d6ce6e243f831e0d333596ae9afacfea6"
+      },
+      "male": {
+        "hero_name": "赵怀真",
+        "skin_name": "自在之心",
+        "ename": 544,
+        "source_file": "source/10-male-zhaohuaizhen.jpg",
+        "source_url": "https://shp.qpic.cn/ishow/2735120218/1669977843_1265602313_5866_sProdImgNo_6.jpg/0",
+        "source_channel": "wallpaper.shtml:workList_inc.cgi",
+        "ishow_prod_id": "2077",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 1167765,
+        "md5": "491160333f2bedd4a2e15ac01a52d8f2",
+        "sha256": "0feb44a984a3e91d570990382321faf13dcbff9ca8187d64d62453ba52323be9"
+      },
+      "native_artwork": {
+        "file": "artwork/10.png",
+        "width": 688,
+        "height": 1536,
+        "aspect_ratio": 0.447917,
+        "format": "PNG",
+        "bytes": 2380937,
+        "md5": "5e627de5fc13d82b191057c8160c95be",
+        "sha256": "8d037f62529671c7d7f7cf836ecfbac49a518012b3d9263f0a681dd67259ca82"
+      },
+      "adaptation": {
+        "method": "Uniform Lanczos scale followed by minimal centered crop; zero anisotropic stretching",
+        "reference_aspect_standard": "Tom & Jerry mobile screen ratio 9:20 (0.45000)",
+        "native_dimensions": [
+          688,
+          1536
+        ],
+        "uniform_scale": 1.569767,
+        "scaled_dimensions": [
+          1080,
+          2411
+        ],
+        "crop_box": [
+          0,
+          5,
+          1080,
+          2405
+        ],
+        "cropped_pixels_total": {
+          "horizontal": 0,
+          "vertical": 11
+        },
+        "final_dimensions": [
+          1080,
+          2400
+        ],
+        "final_aspect_ratio": 0.45
+      },
+      "clean_output": {
+        "file": "images/10.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 824239,
+        "md5": "44a7403178df5aed85e15094c1e7f4af",
+        "sha256": "96bfb76d816f500ff1e9745bc404f0e2302c0e1c0de2517926237be583b31eff"
+      },
+      "lockscreen_preview": {
+        "file": "lockscreen-previews/10.jpg",
+        "width": 1080,
+        "height": 2400,
+        "aspect_ratio": 0.45,
+        "format": "JPEG",
+        "bytes": 766718,
+        "md5": "1cb89412c67810e52342541f1f312c09",
+        "sha256": "af2e7597648d57202a09b439882d2b280941daf0eb9a3e14e7d2f84160475329"
+      }
+    }
+  ]
+}
