@@ -5,6 +5,7 @@ and hero skin metadata (pvp.qq.com herolist.json), downloads verified separate s
 official HD wallpapers for 10 canonical couple / couple-skin pairs (20 files total),
 and enforces full image decode, host allowlisting, and distinct-artwork verification.
 """
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import io
 import json
@@ -114,38 +115,45 @@ def extract_ishow_entry(raw_item: dict) -> dict:
     }
 
 
+def _fetch_ishow_page(page: int, fetch_bytes_fn=http_get_bytes) -> dict:
+    query = urlencode({
+        'activityId': '2735',
+        'sVerifyCode': 'ABCD',
+        'sDataType': 'JSON',
+        'iListNum': '20',
+        'totalpage': '0',
+        'page': str(page),
+        'iOrder': '0',
+        'iSortNumClose': '1',
+        'iAMSActivityId': '51991',
+        '_everyRead': 'true',
+        'iTypeId': '2',
+        'iFlowId': '267733',
+        'iActId': '2735',
+        'iModuleId': '2735',
+    })
+    raw = fetch_bytes_fn(f'{ISHOW_ENDPOINT}?{query}', max_bytes=2 * 1024 * 1024)
+    return parse_ishow_payload(raw.decode('utf-8', errors='replace'))
+
+
 def fetch_ishow_catalog(fetch_bytes_fn=http_get_bytes) -> list[dict]:
+    first_payload = _fetch_ishow_page(0, fetch_bytes_fn=fetch_bytes_fn)
+    total_pages = min(80, max(1, int(first_payload.get('iTotalPages', 1))))
+    payloads = [first_payload]
+    if total_pages > 1:
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            rest = list(pool.map(lambda p: _fetch_ishow_page(p, fetch_bytes_fn=fetch_bytes_fn), range(1, total_pages)))
+        payloads.extend(rest)
+
     catalog = []
     seen_ids = set()
-    total_pages = 1
-    page = 0
-    while page < min(total_pages, 80):
-        query = urlencode({
-            'activityId': '2735',
-            'sVerifyCode': 'ABCD',
-            'sDataType': 'JSON',
-            'iListNum': '20',
-            'totalpage': '0',
-            'page': str(page),
-            'iOrder': '0',
-            'iSortNumClose': '1',
-            'iAMSActivityId': '51991',
-            '_everyRead': 'true',
-            'iTypeId': '2',
-            'iFlowId': '267733',
-            'iActId': '2735',
-            'iModuleId': '2735',
-        })
-        raw = fetch_bytes_fn(f'{ISHOW_ENDPOINT}?{query}', max_bytes=2 * 1024 * 1024)
-        payload = parse_ishow_payload(raw.decode('utf-8', errors='replace'))
-        total_pages = max(1, int(payload.get('iTotalPages', 1)))
+    for payload in payloads:
         for item in payload.get('List', []):
             parsed = extract_ishow_entry(item)
             key = (parsed['prod_id'], parsed['prod_name'])
             if parsed['prod_name'] and parsed['urls'] and key not in seen_ids:
                 seen_ids.add(key)
                 catalog.append(parsed)
-        page += 1
     return catalog
 
 
