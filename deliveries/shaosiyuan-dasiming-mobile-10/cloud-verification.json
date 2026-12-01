@@ -1,0 +1,383 @@
+{
+  "status": "passed",
+  "provider": "google_drive",
+  "root_folder": {
+    "id": "1EiXDUsJiukwxyIng3vFQ3cl2pVOdC_kU",
+    "name": "王者荣耀-少司缘x大司命-10张浪漫手机壁纸与文案集-688x1536",
+    "web_view_link": "https://drive.google.com/drive/folders/1EiXDUsJiukwxyIng3vFQ3cl2pVOdC_kU"
+  },
+  "separated_subfolders": {
+    "pvp_sources": {
+      "id": "1RI_4Kl3sepWIVDT0xTmPb0iUQDi0h2xh",
+      "name": "01-官网全皮肤原画-source-pvp",
+      "web_view_link": "https://drive.google.com/drive/folders/1RI_4Kl3sepWIVDT0xTmPb0iUQDi0h2xh"
+    },
+    "xhs_references": {
+      "id": "1BlJxgXQIJVViQOjwg1QPp3kaCisE9PES",
+      "name": "02-5篇小红书参考原片-source-xhs",
+      "web_view_link": "https://drive.google.com/drive/folders/1BlJxgXQIJVViQOjwg1QPp3kaCisE9PES"
+    },
+    "generated_wallpapers": {
+      "id": "1JKmFAd2G7VxASCot8-cigAJlGlkkvble",
+      "name": "03-少司缘x大司命成品手机壁纸-10张-688x1536",
+      "web_view_link": "https://drive.google.com/drive/folders/1JKmFAd2G7VxASCot8-cigAJlGlkkvble"
+    }
+  },
+  "verified_file_count": 32,
+  "pending_file_count": 0,
+  "total_expected_file_count": 32,
+  "files": [
+    {
+      "section": "root",
+      "parent_id": "1EiXDUsJiukwxyIng3vFQ3cl2pVOdC_kU",
+      "cloud_name": "00-总预览.jpg",
+      "local_file": "00-总预览.jpg",
+      "file_id": "1J2b43M8wg-Rwn9QJb29mVtx3plMJx1Nc",
+      "bytes": 1411210,
+      "md5": "088227810fdc75b30bf16f1e5d517d65",
+      "web_view_link": "https://drive.google.com/file/d/1J2b43M8wg-Rwn9QJb29mVtx3plMJx1Nc/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "root",
+      "parent_id": "1EiXDUsJiukwxyIng3vFQ3cl2pVOdC_kU",
+      "cloud_name": "00-原片与小红书参考总预览.jpg",
+      "local_file": "00-原片与小红书参考总预览.jpg",
+      "file_id": "1wSP-sYL_-5Gcn4AyXsQdmUpxBNklGmPA",
+      "bytes": 950841,
+      "md5": "6e1fc54eed2243a9539793fb91b3a022",
+      "web_view_link": "https://drive.google.com/file/d/1wSP-sYL_-5Gcn4AyXsQdmUpxBNklGmPA/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "root",
+      "parent_id": "1EiXDUsJiukwxyIng3vFQ3cl2pVOdC_kU",
+      "cloud_name": "00-10张成品总预览.jpg",
+      "local_file": "00-10张成品总预览.jpg",
+      "file_id": "12_KJx1MfBJIqkHzYv4a-TSjbkGaaX9JY",
+      "bytes": 1155528,
+      "md5": "e96d1ea8f35a58d11eeb2037e8d9b1d7",
+      "web_view_link": "https://drive.google.com/file/d/12_KJx1MfBJIqkHzYv4a-TSjbkGaaX9JY/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "root",
+      "parent_id": "1EiXDUsJiukwxyIng3vFQ3cl2pVOdC_kU",
+      "cloud_name": "00-10张锁屏UI总预览.jpg",
+      "local_file": "00-10张锁屏UI总预览.jpg",
+      "file_id": "1NaIII81pfHBn4bLK_VuoqWeIYjs1BBJC",
+      "bytes": 1103136,
+      "md5": "4e355b491ed035de357cb3e3243f65df",
+      "web_view_link": "https://drive.google.com/file/d/1NaIII81pfHBn4bLK_VuoqWeIYjs1BBJC/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "root",
+      "parent_id": "1EiXDUsJiukwxyIng3vFQ3cl2pVOdC_kU",
+      "cloud_name": "情侣文案与皮肤台词集.md",
+      "local_file": "情侣文案与皮肤台词集.md",
+      "file_id": "1le2DggH-N8EPzz2kswJpUijkNs8OaXuQ",
+      "bytes": 9344,
+      "md5": "fabf713a127e6f29b4902ae848c14394",
+      "web_view_link": "https://drive.google.com/file/d/1le2DggH-N8EPzz2kswJpUijkNs8OaXuQ/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "root",
+      "parent_id": "1EiXDUsJiukwxyIng3vFQ3cl2pVOdC_kU",
+      "cloud_name": "SKILL-hok-couple-wallpapers-10.md",
+      "local_file": "05-Skills/SKILL.md",
+      "file_id": "1vkl3s_Hagz8XFOcaS521AL4003DjYZVF",
+      "bytes": 10097,
+      "md5": "691d89894b52a218a28da398e985db13",
+      "web_view_link": "https://drive.google.com/file/d/1vkl3s_Hagz8XFOcaS521AL4003DjYZVF/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "root",
+      "parent_id": "1EiXDUsJiukwxyIng3vFQ3cl2pVOdC_kU",
+      "cloud_name": "README.md",
+      "local_file": "README.md",
+      "file_id": "1Uok2MT3eA4C8Lx8yw_9Dpg2758RbFDH8",
+      "bytes": 4453,
+      "md5": "46717b9c114a06d8432b9e7a554728c6",
+      "web_view_link": "https://drive.google.com/file/d/1Uok2MT3eA4C8Lx8yw_9Dpg2758RbFDH8/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "root",
+      "parent_id": "1EiXDUsJiukwxyIng3vFQ3cl2pVOdC_kU",
+      "cloud_name": "source-manifest.json",
+      "local_file": "source-manifest.json",
+      "file_id": "1Kq42jo_I6pg1xgPFPvgtTbFCo4UmkfyQ",
+      "bytes": 25826,
+      "md5": "39efb58811054f236654ab46b00d569e",
+      "web_view_link": "https://drive.google.com/file/d/1Kq42jo_I6pg1xgPFPvgtTbFCo4UmkfyQ/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "root",
+      "parent_id": "1EiXDUsJiukwxyIng3vFQ3cl2pVOdC_kU",
+      "cloud_name": "output-manifest.json",
+      "local_file": "output-manifest.json",
+      "file_id": "1OVdAl4k77nx2uD11_lUUjy2roMamGHNG",
+      "bytes": 8960,
+      "md5": "0336f90be1850b9e23616051a056e606",
+      "web_view_link": "https://drive.google.com/file/d/1OVdAl4k77nx2uD11_lUUjy2roMamGHNG/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "pvp_sources",
+      "parent_id": "1RI_4Kl3sepWIVDT0xTmPb0iUQDi0h2xh",
+      "cloud_name": "01-少司缘-聆愿之祝.jpg",
+      "local_file": "source/pvp/shaosiyuan_01.jpg",
+      "file_id": "1U4CZ07URT7qKFOE9c2ua8vU7lLZt1YJT",
+      "bytes": 1457257,
+      "md5": "ecd69c0054142f055343c149ff7358be",
+      "web_view_link": "https://drive.google.com/file/d/1U4CZ07URT7qKFOE9c2ua8vU7lLZt1YJT/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "pvp_sources",
+      "parent_id": "1RI_4Kl3sepWIVDT0xTmPb0iUQDi0h2xh",
+      "cloud_name": "02-少司缘x大司命-涂山红红x东方月初.jpg",
+      "local_file": "source/pvp/shaosiyuan_02.jpg",
+      "file_id": "1dDDrpX5HDWtPCeX6W4mahQX6Fg7janRh",
+      "bytes": 648004,
+      "md5": "9245b041e4f76b6a89e71a730e3da1a5",
+      "web_view_link": "https://drive.google.com/file/d/1dDDrpX5HDWtPCeX6W4mahQX6Fg7janRh/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "pvp_sources",
+      "parent_id": "1RI_4Kl3sepWIVDT0xTmPb0iUQDi0h2xh",
+      "cloud_name": "03-少司缘-灵卦秘语.jpg",
+      "local_file": "source/pvp/shaosiyuan_03.jpg",
+      "file_id": "1h9Mi2sBd_ndvTlIwgVoCLF7pzQ0d1SxO",
+      "bytes": 626831,
+      "md5": "36df82452682cf193fda8822d30eacaa",
+      "web_view_link": "https://drive.google.com/file/d/1h9Mi2sBd_ndvTlIwgVoCLF7pzQ0d1SxO/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "pvp_sources",
+      "parent_id": "1RI_4Kl3sepWIVDT0xTmPb0iUQDi0h2xh",
+      "cloud_name": "04-少司缘-巫礼祀神.jpg",
+      "local_file": "source/pvp/shaosiyuan_04.jpg",
+      "file_id": "1Clug6tOHWw_LTr6OGCFF0_qN8qlOKF2f",
+      "bytes": 1964551,
+      "md5": "d7cf87f0074c0f65967c4c5038712e36",
+      "web_view_link": "https://drive.google.com/file/d/1Clug6tOHWw_LTr6OGCFF0_qN8qlOKF2f/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "pvp_sources",
+      "parent_id": "1RI_4Kl3sepWIVDT0xTmPb0iUQDi0h2xh",
+      "cloud_name": "05-大司命-肃归之戈.jpg",
+      "local_file": "source/pvp/dasiming_01.jpg",
+      "file_id": "1COBtP-5TyBSSX46fBcxAE6zFRzZ62h3Z",
+      "bytes": 355269,
+      "md5": "fa75e2d9a232b95460cbc2a22a21db90",
+      "web_view_link": "https://drive.google.com/file/d/1COBtP-5TyBSSX46fBcxAE6zFRzZ62h3Z/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "pvp_sources",
+      "parent_id": "1RI_4Kl3sepWIVDT0xTmPb0iUQDi0h2xh",
+      "cloud_name": "06-大司命-暗都幽影.jpg",
+      "local_file": "source/pvp/dasiming_02.jpg",
+      "file_id": "1mhNM15udxXaPoFfvjdNywSIl48JkjAf0",
+      "bytes": 913786,
+      "md5": "7a7997b501462d00a9a441abaa034ab4",
+      "web_view_link": "https://drive.google.com/file/d/1mhNM15udxXaPoFfvjdNywSIl48JkjAf0/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "pvp_sources",
+      "parent_id": "1RI_4Kl3sepWIVDT0xTmPb0iUQDi0h2xh",
+      "cloud_name": "07-大司命-死亡执政官.jpg",
+      "local_file": "source/pvp/dasiming_04.jpg",
+      "file_id": "1V9oF_D8Pm-hVpCkJViK7I79EKDIcCxyt",
+      "bytes": 382652,
+      "md5": "c1afc2f0c81e5457bca62fb17f1d6a55",
+      "web_view_link": "https://drive.google.com/file/d/1V9oF_D8Pm-hVpCkJViK7I79EKDIcCxyt/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "pvp_sources",
+      "parent_id": "1RI_4Kl3sepWIVDT0xTmPb0iUQDi0h2xh",
+      "cloud_name": "08-大司命-意贯长戈.jpg",
+      "local_file": "source/pvp/wp_01.jpg",
+      "file_id": "1Hxh4I2klQ1w7Efew34Yz4s0vZBXk8PTA",
+      "bytes": 213656,
+      "md5": "ed0248985d226c4e198141c3d3f49bd7",
+      "web_view_link": "https://drive.google.com/file/d/1Hxh4I2klQ1w7Efew34Yz4s0vZBXk8PTA/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "xhs_references",
+      "parent_id": "1BlJxgXQIJVViQOjwg1QPp3kaCisE9PES",
+      "cloud_name": "笔记1-6sphnxfjqUH-参考原片01.webp",
+      "local_file": "source/xhs/n1_01.webp",
+      "file_id": "1q643N7c--HcQO7kmYkzXJUIxhE0YduPA",
+      "bytes": 184748,
+      "md5": "3109f70a0825128ded5946451c3d1934",
+      "web_view_link": "https://drive.google.com/file/d/1q643N7c--HcQO7kmYkzXJUIxhE0YduPA/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "xhs_references",
+      "parent_id": "1BlJxgXQIJVViQOjwg1QPp3kaCisE9PES",
+      "cloud_name": "笔记2-8JS2zzyeumm-参考原片06.webp",
+      "local_file": "source/xhs/n2_06.webp",
+      "file_id": "1YIGSOU296HtzoPXfy8Dzxvq6zM_UEs7a",
+      "bytes": 220996,
+      "md5": "a034c6e620af8a0dbed87de108dc7d02",
+      "web_view_link": "https://drive.google.com/file/d/1YIGSOU296HtzoPXfy8Dzxvq6zM_UEs7a/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "xhs_references",
+      "parent_id": "1BlJxgXQIJVViQOjwg1QPp3kaCisE9PES",
+      "cloud_name": "笔记3-6ktfXhRhwXa-参考原片02.webp",
+      "local_file": "source/xhs/n3_02.webp",
+      "file_id": "1qOb1I6YcJSzkH6as8Z7T_VVX1pePbvjM",
+      "bytes": 196224,
+      "md5": "2d2a35d7b5f6d862f8d08993a627a60b",
+      "web_view_link": "https://drive.google.com/file/d/1qOb1I6YcJSzkH6as8Z7T_VVX1pePbvjM/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "xhs_references",
+      "parent_id": "1BlJxgXQIJVViQOjwg1QPp3kaCisE9PES",
+      "cloud_name": "笔记4-4ZYn9GhBCpc-参考原片01.webp",
+      "local_file": "source/xhs/n4_01.webp",
+      "file_id": "10v6lNsHV2gZFkK6XnLiELC_SO80QwbdQ",
+      "bytes": 225294,
+      "md5": "2fe0a47598a3f728cd6f27e1b34fa4ad",
+      "web_view_link": "https://drive.google.com/file/d/10v6lNsHV2gZFkK6XnLiELC_SO80QwbdQ/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "xhs_references",
+      "parent_id": "1BlJxgXQIJVViQOjwg1QPp3kaCisE9PES",
+      "cloud_name": "笔记5-444aLAem0Ez-参考原片01.webp",
+      "local_file": "source/xhs/n5_01.webp",
+      "file_id": "1Kwy6_S45Uxfc8Es_6FoVLC7oy4muumwn",
+      "bytes": 287110,
+      "md5": "b1ed38ab7512e6df3d78d02af1fe8cbe",
+      "web_view_link": "https://drive.google.com/file/d/1Kwy6_S45Uxfc8Es_6FoVLC7oy4muumwn/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1JKmFAd2G7VxASCot8-cigAJlGlkkvble",
+      "cloud_name": "01-涂山红红x东方月初-苦情花海藤索系铃.png",
+      "local_file": "images/01.png",
+      "file_id": "17Sf4rOWkxTXRYBNxAysLBoekOlYJtUmw",
+      "bytes": 1747782,
+      "md5": "2abbb5feb6798bd2c090aa4ad0c5159b",
+      "web_view_link": "https://drive.google.com/file/d/17Sf4rOWkxTXRYBNxAysLBoekOlYJtUmw/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1JKmFAd2G7VxASCot8-cigAJlGlkkvble",
+      "cloud_name": "02-涂山红红x东方月初-七夕灯市糖葫芦回眸.png",
+      "local_file": "images/02.png",
+      "file_id": "18e0otEC9kI79-icDQEkN6ZECfITbYCbj",
+      "bytes": 1682127,
+      "md5": "edfd943112ca3d5bf1e8569d53c07b55",
+      "web_view_link": "https://drive.google.com/file/d/18e0otEC9kI79-icDQEkN6ZECfITbYCbj/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1JKmFAd2G7VxASCot8-cigAJlGlkkvble",
+      "cloud_name": "03-涂山红红x东方月初-相思树巅月下横抱.png",
+      "local_file": "images/03.png",
+      "file_id": "1YsWFIsfjXsXUxA4ajd8KqNbGqgyJvJ_d",
+      "bytes": 1607864,
+      "md5": "ff0266fb4c535a30013ddbdbb629049f",
+      "web_view_link": "https://drive.google.com/file/d/1YsWFIsfjXsXUxA4ajd8KqNbGqgyJvJ_d/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1JKmFAd2G7VxASCot8-cigAJlGlkkvble",
+      "cloud_name": "04-聆愿之祝x肃归之戈-司缘朱阁圆窗递签.png",
+      "local_file": "images/04.png",
+      "file_id": "1mEL9-lA8AcgyxCNEsO1DkcsvI-DK4vt_",
+      "bytes": 1814016,
+      "md5": "d3a2838e477771ce3d42ea16a90fab22",
+      "web_view_link": "https://drive.google.com/file/d/1mEL9-lA8AcgyxCNEsO1DkcsvI-DK4vt_/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1JKmFAd2G7VxASCot8-cigAJlGlkkvble",
+      "cloud_name": "05-聆愿之祝x肃归之戈-忘忧莲舟掬水映星.png",
+      "local_file": "images/05.png",
+      "file_id": "1GEhU2DK1ztv-1-BSn6v1IdLl4dujeC38",
+      "bytes": 1518773,
+      "md5": "033079247ae253d0f41184164011731a",
+      "web_view_link": "https://drive.google.com/file/d/1GEhU2DK1ztv-1-BSn6v1IdLl4dujeC38/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1JKmFAd2G7VxASCot8-cigAJlGlkkvble",
+      "cloud_name": "06-聆愿之祝x肃归之戈-森森古榕落雪共伞.png",
+      "local_file": "images/06.png",
+      "file_id": "1D_dR6i642VtOBYy1B4fCvtB-v_g83UtQ",
+      "bytes": 1565083,
+      "md5": "1744bf2765144896b0448f214f86fcae",
+      "web_view_link": "https://drive.google.com/file/d/1D_dR6i642VtOBYy1B4fCvtB-v_g83UtQ/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1JKmFAd2G7VxASCot8-cigAJlGlkkvble",
+      "cloud_name": "07-巫礼祀神x意贯长戈-破晓金蝶神阶相迎.png",
+      "local_file": "images/07.png",
+      "file_id": "13VVXM-FblP_6isxwHla3OIq742D2uHmY",
+      "bytes": 1477567,
+      "md5": "8cc350839765e576287766ff788e2eb5",
+      "web_view_link": "https://drive.google.com/file/d/13VVXM-FblP_6isxwHla3OIq742D2uHmY/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1JKmFAd2G7VxASCot8-cigAJlGlkkvble",
+      "cloud_name": "08-巫礼祀神x死亡执政官-鎏金神殿共托神灯.png",
+      "local_file": "images/08.png",
+      "file_id": "1--2jI95zdbjyVKooR7o0IOx_5gsDe0st",
+      "bytes": 1692570,
+      "md5": "16dd46d655a293efc47ce079c9526c5e",
+      "web_view_link": "https://drive.google.com/file/d/1--2jI95zdbjyVKooR7o0IOx_5gsDe0st/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1JKmFAd2G7VxASCot8-cigAJlGlkkvble",
+      "cloud_name": "09-灵卦秘语x暗都幽影-星盘秘阁执手占缘.png",
+      "local_file": "images/09.png",
+      "file_id": "1VF7E_H_pRtqsZArtGJBwpYlD3jjZJsZW",
+      "bytes": 1729417,
+      "md5": "be92f2927612e18b210fb989d48c4638",
+      "web_view_link": "https://drive.google.com/file/d/1VF7E_H_pRtqsZArtGJBwpYlD3jjZJsZW/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1JKmFAd2G7VxASCot8-cigAJlGlkkvble",
+      "cloud_name": "10-聆愿之祝x意贯长戈-云梦花甸卧看流萤.png",
+      "local_file": "images/10.png",
+      "file_id": "1qE8FZu1gr_MCm_A35xNh7MYJE5O_Agg3",
+      "bytes": 1883076,
+      "md5": "b989f57e7c9d0a16ac203fedd3195524",
+      "web_view_link": "https://drive.google.com/file/d/1qE8FZu1gr_MCm_A35xNh7MYJE5O_Agg3/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    }
+  ]
+}

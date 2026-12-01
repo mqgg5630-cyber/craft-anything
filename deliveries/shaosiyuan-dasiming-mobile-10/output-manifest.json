@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "couple": "少司缘 × 大司命",
+  "aspect_spec": "688x1536 (~9:20 猫和老鼠竖屏手机锁屏比例)",
+  "skill_path": "skills/hok-couple-wallpapers-10/SKILL.md",
+  "copywriting_path": "deliveries/shaosiyuan-dasiming-mobile-10/情侣文案与皮肤台词集.md",
+  "source_separation": {
+    "pvp_source_dir": "source/pvp",
+    "pvp_source_count": 15,
+    "xhs_reference_dir": "source/xhs",
+    "xhs_reference_count": 25,
+    "generated_output_dir": "images",
+    "generated_output_count": 10
+  },
+  "overview_boards": {
+    "00-总预览.jpg": {
+      "bytes": 1411210,
+      "width": 1960,
+      "height": 2320,
+      "format": "jpeg",
+      "md5": "088227810fdc75b30bf16f1e5d517d65",
+      "sha256": "2cd45e9ba0f379167482630909bf2257df889606e4834ec6196072775618a741"
+    },
+    "00-原片与小红书参考总预览.jpg": {
+      "bytes": 950841,
+      "width": 1920,
+      "height": 1660,
+      "format": "jpeg",
+      "md5": "6e1fc54eed2243a9539793fb91b3a022",
+      "sha256": "4ccb00c11f54a06e6ed40cdbf377bbfe4dfcd28812ce6739e39bfe16b2ef63a8"
+    },
+    "00-10张成品总预览.jpg": {
+      "bytes": 1155528,
+      "width": 1888,
+      "height": 1976,
+      "format": "jpeg",
+      "md5": "e96d1ea8f35a58d11eeb2037e8d9b1d7",
+      "sha256": "a19b8ac97449b4d9eebe4edf75b4fb01de672c2eb382a7cc588338ad589ce437"
+    },
+    "00-10张锁屏UI总预览.jpg": {
+      "bytes": 1103136,
+      "width": 1888,
+      "height": 1976,
+      "format": "jpeg",
+      "md5": "4e355b491ed035de357cb3e3243f65df",
+      "sha256": "74fbaa3941c800ad6f120e1dfa7f3ced809a75f55d05dc74749857cc0c09fe26"
+    }
+  },
+  "wallpapers": [
+    {
+      "id": "01",
+      "skins": "涂山红红 × 东方月初（七夕情皮）",
+      "title": "苦情花海·藤索系铃",
+      "pose": "花藤悬坐伸足 · 单膝俯身系金铃",
+      "xhs_ref": "借鉴笔记2仙气花海晕染，重构为苦情巨树藤榻系铃",
+      "pvp_refs": [
+        "source/pvp/shaosiyuan_02.jpg"
+      ],
+      "quote": "苦情树下花漫衣襟，他单膝俯身系住足尖金铃",
+      "file": "images/01.png",
+      "bytes": 1747782,
+      "width": 688,
+      "height": 1536,
+      "format": "png",
+      "md5": "2abbb5feb6798bd2c090aa4ad0c5159b",
+      "sha256": "e46424268f6b8fa0c45cad6ec9c280a71438d46b4ae04a749a94757a16141efe"
+    },
+    {
+      "id": "02",
+      "skins": "涂山红红 × 东方月初（七夕情皮）",
+      "title": "七夕灯市·糖葫芦回眸",
+      "pose": "拱桥牵手同行 · 递糖葫芦明媚回眸",
+      "xhs_ref": "借鉴笔记3暖灯氛围，重构为七夕天灯河桥递糖葫芦",
+      "pvp_refs": [
+        "source/pvp/shaosiyuan_02.jpg"
+      ],
+      "quote": "万千天灯齐明，抵不过他递来糖葫芦时回眸一笑的甜",
+      "file": "images/02.png",
+      "bytes": 1682127,
+      "width": 688,
+      "height": 1536,
+      "format": "png",
+      "md5": "edfd943112ca3d5bf1e8569d53c07b55",
+      "sha256": "973c23a0004b2cac00e18a9e26921dc653c0c048c62e250d7b5667b6a8784926"
+    },
+    {
+      "id": "03",
+      "skins": "涂山红红 × 东方月初（七夕情皮）",
+      "title": "相思树巅·月下横抱",
+      "pose": "满月云崖公主抱 · 抚颊深情对视",
+      "xhs_ref": "借鉴笔记5宿命仙侠张力，重构为无字满月云崖横抱",
+      "pvp_refs": [
+        "source/pvp/shaosiyuan_02.jpg"
+      ],
+      "quote": "纯质阳炎化绕指柔光，月满云崖把思念融进眼底",
+      "file": "images/03.png",
+      "bytes": 1607864,
+      "width": 688,
+      "height": 1536,
+      "format": "png",
+      "md5": "ff0266fb4c535a30013ddbdbb629049f",
+      "sha256": "63596fd3e5ce6df924ff4ae13703903ca4fefcaa0044d60507e19e866b6acbaf"
+    },
+    {
+      "id": "04",
+      "skins": "聆愿之祝 × 肃归之戈（云梦原皮）",
+      "title": "司缘朱阁·圆窗递签",
+      "pose": "圆月洞窗探身垂红签 · 石阶驻足仰望伸手",
+      "xhs_ref": "借鉴笔记4上下对视，重构为司缘堂朱木圆窗与双缘崽",
+      "pvp_refs": [
+        "source/pvp/shaosiyuan_01.jpg",
+        "source/pvp/dasiming_01.jpg"
+      ],
+      "quote": "司缘堂圆窗垂下一枚上上签，神明也向红线伸出手",
+      "file": "images/04.png",
+      "bytes": 1814016,
+      "width": 688,
+      "height": 1536,
+      "format": "png",
+      "md5": "d3a2838e477771ce3d42ea16a90fab22",
+      "sha256": "80d51f2f79a2409ea98ed03d061498d7a01ec7328928e1f0c5ef1a95009d3ed2"
+    },
+    {
+      "id": "05",
+      "skins": "聆愿之祝 × 肃归之戈（云梦原皮）",
+      "title": "忘忧莲舟·掬水映星",
+      "pose": "舟头俯身放青莲灯 · 身后揽腰执桨护佑",
+      "xhs_ref": "借鉴笔记3泛舟亲昵感，重构为忘忧沼泽荧光星河莲舟",
+      "pvp_refs": [
+        "source/pvp/shaosiyuan_01.jpg",
+        "source/pvp/dasiming_01.jpg"
+      ],
+      "quote": "她在舟头放一盏青莲灯，他在身后护住她整片星河",
+      "file": "images/05.png",
+      "bytes": 1518773,
+      "width": 688,
+      "height": 1536,
+      "format": "png",
+      "md5": "033079247ae253d0f41184164011731a",
+      "sha256": "07aa4fadc6a098b7568790b9d905d092754247ba0de1018fb2cea2376195afc1"
+    },
+    {
+      "id": "06",
+      "skins": "聆愿之祝 × 肃归之戈（云梦原皮）",
+      "title": "森森古榕·落雪共伞",
+      "pose": "石桥撑油纸伞微倾 · 掌心共捧发光红线结",
+      "xhs_ref": "借鉴笔记3雪夜共伞，重构为森森堂古榕初雪红线暖光",
+      "pvp_refs": [
+        "source/pvp/shaosiyuan_01.jpg",
+        "source/pvp/dasiming_01.jpg"
+      ],
+      "quote": "油纸伞悄悄偏向她肩头，掌心红线结融化整季寒冬",
+      "file": "images/06.png",
+      "bytes": 1565083,
+      "width": 688,
+      "height": 1536,
+      "format": "png",
+      "md5": "1744bf2765144896b0448f214f86fcae",
+      "sha256": "c235ba026b0e8a3563590a50b6cc1c227f40c03b49077cb7a84f8af69209aec3"
+    },
+    {
+      "id": "07",
+      "skins": "巫礼祀神 × 意贯长戈（限定×FMVP）",
+      "title": "破晓金蝶·神阶相迎",
+      "pose": "破晓云阶收戈伸手 · 踏金蝶拾级牵指",
+      "xhs_ref": "结合意贯长戈晨光金蝶与三星堆巫礼神鸟破晓同途",
+      "pvp_refs": [
+        "source/pvp/shaosiyuan_04.jpg",
+        "source/pvp/wp_01.jpg"
+      ],
+      "quote": "金蝶破茧冲开晨光：此后人间长路，你我共披朝阳",
+      "file": "images/07.png",
+      "bytes": 1477567,
+      "width": 688,
+      "height": 1536,
+      "format": "png",
+      "md5": "8cc350839765e576287766ff788e2eb5",
+      "sha256": "560bb033c48afa860f230344b3c494550f14293d390b44209beb8236cdf93b83"
+    },
+    {
+      "id": "08",
+      "skins": "巫礼祀神 × 死亡执政官（限定×联动）",
+      "title": "鎏金神殿·共托神灯",
+      "pose": "星殿近景额头相抵 · 四手共托金莲神鸟灯",
+      "xhs_ref": "借鉴笔记1共捧暖光近景，重构为青铜黑金星殿圣灯",
+      "pvp_refs": [
+        "source/pvp/shaosiyuan_04.jpg",
+        "source/pvp/dasiming_04.jpg"
+      ],
+      "quote": "青铜神鸟与黄金羽冕交辉，四手共托圣灯便是永恒",
+      "file": "images/08.png",
+      "bytes": 1692570,
+      "width": 688,
+      "height": 1536,
+      "format": "png",
+      "md5": "16dd46d655a293efc47ce079c9526c5e",
+      "sha256": "279f837b6c5905c1ce9d3c51f59c837023e12823ab35d715a63c8a5fe690dc7c"
+    },
+    {
+      "id": "09",
+      "skins": "灵卦秘语 × 暗都幽影（奇幻哥特）",
+      "title": "星盘秘阁·执手占缘",
+      "pose": "烛光占星桌椅坐倚 · 身后环肩执手翻星牌",
+      "xhs_ref": "借鉴笔记1身后环抱，重构为新月彩窗占星秘阁执手翻牌",
+      "pvp_refs": [
+        "source/pvp/shaosiyuan_03.jpg",
+        "source/pvp/dasiming_02.jpg"
+      ],
+      "quote": "烛火占星秘阁里覆手翻开命定星牌——每一卦皆是你",
+      "file": "images/09.png",
+      "bytes": 1729417,
+      "width": 688,
+      "height": 1536,
+      "format": "png",
+      "md5": "be92f2927612e18b210fb989d48c4638",
+      "sha256": "cb1b9cb1c40b75a48595933a9beea42426dd2620b1532c3af7e131f86a6ef76f"
+    },
+    {
+      "id": "10",
+      "skins": "聆愿之祝 × 意贯长戈（原皮×FMVP）",
+      "title": "云梦花甸·卧看流萤",
+      "pose": "花坡并肩仰卧指星蝶 · 侧身凝望尾指牵红线",
+      "xhs_ref": "借鉴笔记1草地观星，重构为银河金蝶花坡红线牵指",
+      "pvp_refs": [
+        "source/pvp/shaosiyuan_01.jpg",
+        "source/pvp/wp_01.jpg"
+      ],
+      "quote": "她抬手去触化蝶的流星，而他眼里只装得下她的笑意",
+      "file": "images/10.png",
+      "bytes": 1883076,
+      "width": 688,
+      "height": 1536,
+      "format": "png",
+      "md5": "b989f57e7c9d0a16ac203fedd3195524",
+      "sha256": "02640f6406d9c4e4cafe371590ac2e94a764331ea78dce26ddce61e22baea7d3"
+    }
+  ]
+}
