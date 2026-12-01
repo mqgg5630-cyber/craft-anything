@@ -1,0 +1,328 @@
+{
+  "status": "passed",
+  "provider": "google_drive",
+  "root_folder": {
+    "id": "1Mu9DhAmLHxDA2SyliT0gTMggt4bwYT9m",
+    "name": "王者荣耀-少司缘x大司命-R2清透漫感壁纸10张-20261127",
+    "web_view_link": "https://drive.google.com/drive/folders/1Mu9DhAmLHxDA2SyliT0gTMggt4bwYT9m"
+  },
+  "separated_subfolders": {
+    "xhs_r2_references": {
+      "id": "15fLi6-eqXORex0aWh8Y7UhWBqxUPsBZ9",
+      "name": "01-第二轮小红书参考原片-独立归档",
+      "web_view_link": "https://drive.google.com/drive/folders/15fLi6-eqXORex0aWh8Y7UhWBqxUPsBZ9"
+    },
+    "generated_wallpapers": {
+      "id": "1u-1DKxDD-fdtA09HcMZkY1xyLSx7sJoz",
+      "name": "02-AI生成10张R2清透漫感手机壁纸-688x1536",
+      "web_view_link": "https://drive.google.com/drive/folders/1u-1DKxDD-fdtA09HcMZkY1xyLSx7sJoz"
+    },
+    "boards_and_docs": {
+      "id": "1fkrCcJBlOOA5J6U1v4KnXvjIHCyRsUOW",
+      "name": "03-总预览展板与情侣文案Skill归档",
+      "web_view_link": "https://drive.google.com/drive/folders/1fkrCcJBlOOA5J6U1v4KnXvjIHCyRsUOW"
+    }
+  },
+  "verified_file_count": 27,
+  "pending_file_count": 0,
+  "total_expected_file_count": 27,
+  "files": [
+    {
+      "section": "xhs_r2_references",
+      "parent_id": "15fLi6-eqXORex0aWh8Y7UhWBqxUPsBZ9",
+      "cloud_name": "n10_01.webp",
+      "local_file": "source/xhs-r2/n10_01.webp",
+      "file_id": "1ur7I5OwJuOBJIQI_9NGyq27iNsBRD4dM",
+      "bytes": 126292,
+      "md5": "1e33c05a12a6df38fd01ceec8bb6648b",
+      "web_view_link": "https://drive.google.com/file/d/1ur7I5OwJuOBJIQI_9NGyq27iNsBRD4dM/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "xhs_r2_references",
+      "parent_id": "15fLi6-eqXORex0aWh8Y7UhWBqxUPsBZ9",
+      "cloud_name": "n11_01.webp",
+      "local_file": "source/xhs-r2/n11_01.webp",
+      "file_id": "1KjGI3S44ZPQUVfbohVSvSlOylWExICLh",
+      "bytes": 142518,
+      "md5": "c4a46d8b49aa94887da5998981c56005",
+      "web_view_link": "https://drive.google.com/file/d/1KjGI3S44ZPQUVfbohVSvSlOylWExICLh/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "xhs_r2_references",
+      "parent_id": "15fLi6-eqXORex0aWh8Y7UhWBqxUPsBZ9",
+      "cloud_name": "n6_01.webp",
+      "local_file": "source/xhs-r2/n6_01.webp",
+      "file_id": "1iLDq80q8WTj7Z-BhGsNre9ekvq1eULaQ",
+      "bytes": 161120,
+      "md5": "c56675c8062142d69a8099564b4205ed",
+      "web_view_link": "https://drive.google.com/file/d/1iLDq80q8WTj7Z-BhGsNre9ekvq1eULaQ/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "xhs_r2_references",
+      "parent_id": "15fLi6-eqXORex0aWh8Y7UhWBqxUPsBZ9",
+      "cloud_name": "n7_04.webp",
+      "local_file": "source/xhs-r2/n7_04.webp",
+      "file_id": "1Ypbmdf2_k-cv5gIbjRKvbBJh2OXSpV__",
+      "bytes": 195590,
+      "md5": "35657baf4241671eaaecdefb0f7b8413",
+      "web_view_link": "https://drive.google.com/file/d/1Ypbmdf2_k-cv5gIbjRKvbBJh2OXSpV__/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "xhs_r2_references",
+      "parent_id": "15fLi6-eqXORex0aWh8Y7UhWBqxUPsBZ9",
+      "cloud_name": "n7_05.webp",
+      "local_file": "source/xhs-r2/n7_05.webp",
+      "file_id": "1nqJ_2tN0q4jWlbjV4Cli1xW29PWNv2w4",
+      "bytes": 170102,
+      "md5": "ddbeb345f1860dc1f1bf812203d76104",
+      "web_view_link": "https://drive.google.com/file/d/1nqJ_2tN0q4jWlbjV4Cli1xW29PWNv2w4/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "xhs_r2_references",
+      "parent_id": "15fLi6-eqXORex0aWh8Y7UhWBqxUPsBZ9",
+      "cloud_name": "n8_01.webp",
+      "local_file": "source/xhs-r2/n8_01.webp",
+      "file_id": "1MvPrhG5BHJ1cAlOifKFjuUkg8yDB_QWP",
+      "bytes": 141828,
+      "md5": "83834d7b2fbf4d96e927ade1b1b6f172",
+      "web_view_link": "https://drive.google.com/file/d/1MvPrhG5BHJ1cAlOifKFjuUkg8yDB_QWP/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "xhs_r2_references",
+      "parent_id": "15fLi6-eqXORex0aWh8Y7UhWBqxUPsBZ9",
+      "cloud_name": "n9_02.webp",
+      "local_file": "source/xhs-r2/n9_02.webp",
+      "file_id": "1g7z0Wf0_pJlD0226y_BQHGpWoeHKB6uO",
+      "bytes": 325270,
+      "md5": "b92c0bf79ff807f478c4648873c7c2c8",
+      "web_view_link": "https://drive.google.com/file/d/1g7z0Wf0_pJlD0226y_BQHGpWoeHKB6uO/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "xhs_r2_references",
+      "parent_id": "15fLi6-eqXORex0aWh8Y7UhWBqxUPsBZ9",
+      "cloud_name": "n9_03.webp",
+      "local_file": "source/xhs-r2/n9_03.webp",
+      "file_id": "1SWbY-0A1W3FhpvRRYWtG8Go35KR1tnFn",
+      "bytes": 349756,
+      "md5": "f91e6a1a60dc5248050f717bedce1294",
+      "web_view_link": "https://drive.google.com/file/d/1SWbY-0A1W3FhpvRRYWtG8Go35KR1tnFn/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "xhs_r2_references",
+      "parent_id": "15fLi6-eqXORex0aWh8Y7UhWBqxUPsBZ9",
+      "cloud_name": "xhs-r2-manifest.json",
+      "local_file": "xhs-r2-manifest.json",
+      "file_id": "1IZNw7gvlAbfE5w42Byh38lx10UHCSNLF",
+      "bytes": 23492,
+      "md5": "7b1449364adb92351f4d28141c6e26e4",
+      "web_view_link": "https://drive.google.com/file/d/1IZNw7gvlAbfE5w42Byh38lx10UHCSNLF/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1u-1DKxDD-fdtA09HcMZkY1xyLSx7sJoz",
+      "cloud_name": "01.png",
+      "local_file": "images/01.png",
+      "file_id": "1kyGeQ9CptAwppcUv7oBvleZC7jp0F6qr",
+      "bytes": 1545367,
+      "md5": "423584f219fc97907e88817017bf5b0f",
+      "web_view_link": "https://drive.google.com/file/d/1kyGeQ9CptAwppcUv7oBvleZC7jp0F6qr/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1u-1DKxDD-fdtA09HcMZkY1xyLSx7sJoz",
+      "cloud_name": "02.png",
+      "local_file": "images/02.png",
+      "file_id": "1T8qDbRjOZY25LY_6tYNtISWVvR1OdRIT",
+      "bytes": 1392851,
+      "md5": "2f26646b43ccc8ab8b083fb8ce9bb8b5",
+      "web_view_link": "https://drive.google.com/file/d/1T8qDbRjOZY25LY_6tYNtISWVvR1OdRIT/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1u-1DKxDD-fdtA09HcMZkY1xyLSx7sJoz",
+      "cloud_name": "03.png",
+      "local_file": "images/03.png",
+      "file_id": "1jqkTlCTdBV5M3GcubG9DqL4S0wVJ6_mi",
+      "bytes": 1544493,
+      "md5": "59db20f5637c3dfdb91f989af1be95be",
+      "web_view_link": "https://drive.google.com/file/d/1jqkTlCTdBV5M3GcubG9DqL4S0wVJ6_mi/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1u-1DKxDD-fdtA09HcMZkY1xyLSx7sJoz",
+      "cloud_name": "04.png",
+      "local_file": "images/04.png",
+      "file_id": "1hmtKICqtv-2xuALxx2WPheMhFTB7sLry",
+      "bytes": 1631883,
+      "md5": "a629b0b94d81ed25effa24b5e2a9c5b1",
+      "web_view_link": "https://drive.google.com/file/d/1hmtKICqtv-2xuALxx2WPheMhFTB7sLry/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1u-1DKxDD-fdtA09HcMZkY1xyLSx7sJoz",
+      "cloud_name": "05.png",
+      "local_file": "images/05.png",
+      "file_id": "1ek2QXc3II4v1XqBvjX8ZsZx2C00SNzk4",
+      "bytes": 1605501,
+      "md5": "c25ce252c52f6b108be5c17f64f04fd8",
+      "web_view_link": "https://drive.google.com/file/d/1ek2QXc3II4v1XqBvjX8ZsZx2C00SNzk4/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1u-1DKxDD-fdtA09HcMZkY1xyLSx7sJoz",
+      "cloud_name": "06.png",
+      "local_file": "images/06.png",
+      "file_id": "12DuS18ybhimSUV03Pkd8q0ZgNdYAAAIG",
+      "bytes": 1580071,
+      "md5": "7062cb1342c0d1e26eaa3f6406980138",
+      "web_view_link": "https://drive.google.com/file/d/12DuS18ybhimSUV03Pkd8q0ZgNdYAAAIG/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1u-1DKxDD-fdtA09HcMZkY1xyLSx7sJoz",
+      "cloud_name": "07.png",
+      "local_file": "images/07.png",
+      "file_id": "1tUELf7FhuzdxCQUVGAUR2wNZweJ0sl5t",
+      "bytes": 1813000,
+      "md5": "d831f133d6c1cd45d018bab735bbb05a",
+      "web_view_link": "https://drive.google.com/file/d/1tUELf7FhuzdxCQUVGAUR2wNZweJ0sl5t/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1u-1DKxDD-fdtA09HcMZkY1xyLSx7sJoz",
+      "cloud_name": "08.png",
+      "local_file": "images/08.png",
+      "file_id": "1-r2ed7K1DjIEKLQZea3keS3_VA8FL_Fm",
+      "bytes": 1517341,
+      "md5": "dfaf8060787f557c6fee91c15529e416",
+      "web_view_link": "https://drive.google.com/file/d/1-r2ed7K1DjIEKLQZea3keS3_VA8FL_Fm/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1u-1DKxDD-fdtA09HcMZkY1xyLSx7sJoz",
+      "cloud_name": "09.png",
+      "local_file": "images/09.png",
+      "file_id": "15NRjb3uZkLMuAhCEjRYzdrrJZ1BjECux",
+      "bytes": 1712093,
+      "md5": "e66ef22cb9ebfb54251c8c62f9c7cc39",
+      "web_view_link": "https://drive.google.com/file/d/15NRjb3uZkLMuAhCEjRYzdrrJZ1BjECux/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "generated_wallpapers",
+      "parent_id": "1u-1DKxDD-fdtA09HcMZkY1xyLSx7sJoz",
+      "cloud_name": "10.png",
+      "local_file": "images/10.png",
+      "file_id": "1mxHSuTQFXmr3wHOuy4Cmx5lS6EB2A9GQ",
+      "bytes": 1685571,
+      "md5": "327a4e87206764c5bf27d96a1cca8c74",
+      "web_view_link": "https://drive.google.com/file/d/1mxHSuTQFXmr3wHOuy4Cmx5lS6EB2A9GQ/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "boards_and_docs",
+      "parent_id": "1fkrCcJBlOOA5J6U1v4KnXvjIHCyRsUOW",
+      "cloud_name": "00-10张成品总预览.jpg",
+      "local_file": "00-10张成品总预览.jpg",
+      "file_id": "13HET0KSEjkHhw1DoX_kX4clADwepjJFu",
+      "bytes": 1256823,
+      "md5": "1762b92a28f93a24bf1bdd659a9c65e8",
+      "web_view_link": "https://drive.google.com/file/d/13HET0KSEjkHhw1DoX_kX4clADwepjJFu/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "boards_and_docs",
+      "parent_id": "1fkrCcJBlOOA5J6U1v4KnXvjIHCyRsUOW",
+      "cloud_name": "00-10张锁屏UI总预览.jpg",
+      "local_file": "00-10张锁屏UI总预览.jpg",
+      "file_id": "1UyJ4OYE4LnbopkBTwpYjB5g4suoaDKjs",
+      "bytes": 1314559,
+      "md5": "1f7e7dbd48c04cda48f86ab636cea9f3",
+      "web_view_link": "https://drive.google.com/file/d/1UyJ4OYE4LnbopkBTwpYjB5g4suoaDKjs/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "boards_and_docs",
+      "parent_id": "1fkrCcJBlOOA5J6U1v4KnXvjIHCyRsUOW",
+      "cloud_name": "00-原片与小红书参考总预览.jpg",
+      "local_file": "00-原片与小红书参考总预览.jpg",
+      "file_id": "13_NeaGn-kFz_CC4IDXd-Z1BL3gYpID9i",
+      "bytes": 1769956,
+      "md5": "3bbc6b1bf0c56a5a2ed01ff65a1e54b8",
+      "web_view_link": "https://drive.google.com/file/d/13_NeaGn-kFz_CC4IDXd-Z1BL3gYpID9i/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "boards_and_docs",
+      "parent_id": "1fkrCcJBlOOA5J6U1v4KnXvjIHCyRsUOW",
+      "cloud_name": "00-总预览.jpg",
+      "local_file": "00-总预览.jpg",
+      "file_id": "1AVSwsqMZxofX-o0Y3XlIcc_F0EWuJqpS",
+      "bytes": 1638176,
+      "md5": "59e2e9492ca3bd159d1cb67cdf9a3d79",
+      "web_view_link": "https://drive.google.com/file/d/1AVSwsqMZxofX-o0Y3XlIcc_F0EWuJqpS/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "boards_and_docs",
+      "parent_id": "1fkrCcJBlOOA5J6U1v4KnXvjIHCyRsUOW",
+      "cloud_name": "output-manifest.json",
+      "local_file": "output-manifest.json",
+      "file_id": "132dcoLt3uqnCLUcmI2NLlAfbmZXQFyYW",
+      "bytes": 9292,
+      "md5": "286be310fd894cae711a33a63ed84176",
+      "web_view_link": "https://drive.google.com/file/d/132dcoLt3uqnCLUcmI2NLlAfbmZXQFyYW/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "boards_and_docs",
+      "parent_id": "1fkrCcJBlOOA5J6U1v4KnXvjIHCyRsUOW",
+      "cloud_name": "README.md",
+      "local_file": "README.md",
+      "file_id": "1641UsC8zTMbJ0Pr5wZkfHYq-oYBzhjNm",
+      "bytes": 2734,
+      "md5": "89f6b47c51ec8d547c8a31deef1caa55",
+      "web_view_link": "https://drive.google.com/file/d/1641UsC8zTMbJ0Pr5wZkfHYq-oYBzhjNm/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "boards_and_docs",
+      "parent_id": "1fkrCcJBlOOA5J6U1v4KnXvjIHCyRsUOW",
+      "cloud_name": "SKILL-hok-couple-wallpapers-10-v2.md",
+      "local_file": "05-Skills/SKILL.md",
+      "file_id": "1wi8s0jKqWzjSfB2ObjH8B_k3VuYDBZ1R",
+      "bytes": 12178,
+      "md5": "dea5a9094fdb7bcd14eb51a1118c2089",
+      "web_view_link": "https://drive.google.com/file/d/1wi8s0jKqWzjSfB2ObjH8B_k3VuYDBZ1R/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "boards_and_docs",
+      "parent_id": "1fkrCcJBlOOA5J6U1v4KnXvjIHCyRsUOW",
+      "cloud_name": "情侣文案与皮肤台词集.md",
+      "local_file": "情侣文案与皮肤台词集.md",
+      "file_id": "1YTl700qoaGcbN8UN7JHIqZgmk1mEYBpg",
+      "bytes": 8847,
+      "md5": "4e294c68443909d099c213d17a78adeb",
+      "web_view_link": "https://drive.google.com/file/d/1YTl700qoaGcbN8UN7JHIqZgmk1mEYBpg/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    }
+  ]
+}

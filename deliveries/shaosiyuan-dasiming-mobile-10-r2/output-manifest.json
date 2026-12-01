@@ -1,0 +1,259 @@
+{
+  "project": "王者荣耀 少司缘 × 大司命（祈缘）R2 清透二次元/韩漫精修浪漫手机壁纸 10 张",
+  "round": 2,
+  "aspect_spec": {
+    "width": 688,
+    "height": 1536,
+    "ratio": "9:20"
+  },
+  "skill_path": "skills/hok-couple-wallpapers-10/SKILL.md",
+  "source_separation": {
+    "official_pvp_dir": "../shaosiyuan-dasiming-mobile-10/source/pvp",
+    "official_pvp_count": 15,
+    "xhs_r1_dir": "../shaosiyuan-dasiming-mobile-10/source/xhs",
+    "xhs_r1_count": 25,
+    "xhs_r2_dir": "source/xhs-r2",
+    "xhs_r2_count": 41,
+    "generated_wallpapers_dir": "images",
+    "generated_count": 10
+  },
+  "wallpapers": [
+    {
+      "id": "01",
+      "skins": "涂山红红 × 东方月初",
+      "category": "七夕限定情侣皮",
+      "scene": "春樱花雾 · 背后环颈戳脸",
+      "style": "清透韩漫细线水彩半身特写",
+      "pvp_refs": [
+        "../shaosiyuan-dasiming-mobile-10/source/pvp/shaosiyuan_02.jpg"
+      ],
+      "inspired_xhs": [
+        "n6_01",
+        "n9_02"
+      ],
+      "caption": "妖仙姐姐从身后轻轻一戳，拿糖葫芦的道士连嘴角都藏不住笑意。",
+      "file": "images/01.png",
+      "ui_preview_file": "images-ui/01.png",
+      "width": 688,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 1545367,
+      "md5": "423584f219fc97907e88817017bf5b0f",
+      "sha256": "b5da63cf302c0119f5c45c862c4bc8d70d824c469154bac35465d0e7f10df4db"
+    },
+    {
+      "id": "02",
+      "skins": "涂山红红 × 东方月初",
+      "category": "七夕限定情侣皮",
+      "scene": "晴窗凭栏 · 双手托腮撩发",
+      "style": "空气感清透水彩近景插画",
+      "pvp_refs": [
+        "../shaosiyuan-dasiming-mobile-10/source/pvp/shaosiyuan_02.jpg"
+      ],
+      "inspired_xhs": [
+        "n8_01",
+        "n8_02"
+      ],
+      "caption": "春光洒满木栏，她托腮看他入迷，他抬手替她拢起耳畔微乱的金发。",
+      "file": "images/02.png",
+      "ui_preview_file": "images-ui/02.png",
+      "width": 688,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 1392851,
+      "md5": "2f26646b43ccc8ab8b083fb8ce9bb8b5",
+      "sha256": "35c0f2f885f4473a26954592d7b05c5877a1b73193280831dcdb17ac2cdc593b"
+    },
+    {
+      "id": "03",
+      "skins": "涂山红红 × 东方月初",
+      "category": "七夕限定情侣皮",
+      "scene": "夏夜游园 · 团扇半遮欲吻",
+      "style": "暖金花灯逆光二次元近景",
+      "pvp_refs": [
+        "../shaosiyuan-dasiming-mobile-10/source/pvp/shaosiyuan_02.jpg"
+      ],
+      "inspired_xhs": [
+        "n9_08",
+        "n9_12"
+      ],
+      "caption": "七夕灯火透过绘花团扇映红耳尖，扇面之后，是只差一寸的心跳。",
+      "file": "images/03.png",
+      "ui_preview_file": "images-ui/03.png",
+      "width": 688,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 1544493,
+      "md5": "59db20f5637c3dfdb91f989af1be95be",
+      "sha256": "385d01fb465e5d519a52f3dda9f478ff72a734f3e9e9873b9e95814044878442"
+    },
+    {
+      "id": "04",
+      "skins": "聆愿之祝 × 肃归之戈",
+      "category": "原皮宿命青梅款（全露脸神颜）",
+      "scene": "云梦春风 · 宠溺摸头杀",
+      "style": "清透国漫水彩半身特写",
+      "pvp_refs": [
+        "../shaosiyuan-dasiming-mobile-10/source/pvp/shaosiyuan_01.jpg",
+        "../shaosiyuan-dasiming-mobile-10/source/pvp/dasiming_01.jpg"
+      ],
+      "inspired_xhs": [
+        "n9_03",
+        "n10_03"
+      ],
+      "caption": "执掌生死的清冷司命卸下覆面，低眉浅笑，把全部温柔落在她发顶。",
+      "file": "images/04.png",
+      "ui_preview_file": "images-ui/04.png",
+      "width": 688,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 1631883,
+      "md5": "a629b0b94d81ed25effa24b5e2a9c5b1",
+      "sha256": "58322fe45c1a31be06d70eb4a208f5f8e4d784c34c3115f1354ec47108434c9c"
+    },
+    {
+      "id": "05",
+      "skins": "聆愿之祝 × 肃归之戈",
+      "category": "原皮宿命青梅款（全露脸神颜）",
+      "scene": "樱廊烹茶 · 指尖拂瓣含笑",
+      "style": "唯美新国风清透插画近景",
+      "pvp_refs": [
+        "../shaosiyuan-dasiming-mobile-10/source/pvp/shaosiyuan_01.jpg",
+        "../shaosiyuan-dasiming-mobile-10/source/pvp/dasiming_01.jpg"
+      ],
+      "inspired_xhs": [
+        "n10_01",
+        "n8_03"
+      ],
+      "caption": "晴昼樱廊茶烟袅袅，他倾身拂去她唇角沾落的花瓣，春风也跟着脸红。",
+      "file": "images/05.png",
+      "ui_preview_file": "images-ui/05.png",
+      "width": 688,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 1605501,
+      "md5": "c25ce252c52f6b108be5c17f64f04fd8",
+      "sha256": "121d631bc41e43d7aa81a7c3eb7cb6873398170038009218ccc88b8a3eaed55b"
+    },
+    {
+      "id": "06",
+      "skins": "聆愿之祝 × 肃归之戈",
+      "category": "原皮宿命青梅款（全露脸神颜）",
+      "scene": "星云之巅 · 红线绕指比心",
+      "style": "高饱和梦幻二次元半身特写",
+      "pvp_refs": [
+        "../shaosiyuan-dasiming-mobile-10/source/pvp/shaosiyuan_01.jpg",
+        "../shaosiyuan-dasiming-mobile-10/source/pvp/dasiming_01.jpg"
+      ],
+      "inspired_xhs": [
+        "n7_04",
+        "n10_02"
+      ],
+      "caption": "流星掠过糖果色云海，命运红线绕过十指，比出只属于祈缘的心动信号。",
+      "file": "images/06.png",
+      "ui_preview_file": "images-ui/06.png",
+      "width": 688,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 1580071,
+      "md5": "7062cb1342c0d1e26eaa3f6406980138",
+      "sha256": "ebe382be3827fbd4f3878ebf2e53864b49b70978f6076d29c8017d3a7ec4cb14"
+    },
+    {
+      "id": "07",
+      "skins": "灵卦秘语 × 暗都幽影",
+      "category": "高颜值单人皮跨皮混搭",
+      "scene": "紫夜秘语 · 指尖轻挑下巴",
+      "style": "韩漫暗夜贵族暧昧张力特写",
+      "pvp_refs": [
+        "../shaosiyuan-dasiming-mobile-10/source/pvp/shaosiyuan_03.jpg",
+        "../shaosiyuan-dasiming-mobile-10/source/pvp/dasiming_02.jpg"
+      ],
+      "inspired_xhs": [
+        "n7_05",
+        "n9_12"
+      ],
+      "caption": "星象穹顶之下三张金牌全亮，暗夜贵族微挑她下颌：算出我为你而来了吗？",
+      "file": "images/07.png",
+      "ui_preview_file": "images-ui/07.png",
+      "width": 688,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 1813000,
+      "md5": "d831f133d6c1cd45d018bab735bbb05a",
+      "sha256": "1bc36a0f4638cc7d44b50c2eea3f6ad411e5ea0728b905f531a7455933daae04"
+    },
+    {
+      "id": "08",
+      "skins": "巫礼祀神 × 意贯长戈",
+      "category": "十周年限定 × FMVP传说",
+      "scene": "金蝶破晓 · 额头相抵轻吻",
+      "style": "唯美流光仙侠水彩近景特写",
+      "pvp_refs": [
+        "../shaosiyuan-dasiming-mobile-10/source/pvp/shaosiyuan_04.jpg",
+        "../shaosiyuan-dasiming-mobile-10/source/pvp/wp_01.jpg"
+      ],
+      "inspired_xhs": [
+        "n11_01",
+        "n11_03"
+      ],
+      "caption": "漫天流光金蝶绕肩飞舞，破晓神明闭目低头，吻在她眉心最虔诚的星辉上。",
+      "file": "images/08.png",
+      "ui_preview_file": "images-ui/08.png",
+      "width": 688,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 1517341,
+      "md5": "dfaf8060787f557c6fee91c15529e416",
+      "sha256": "26c1d9ec04fc8eff93838c2a61d45e28bfcc8e7953a6076bcc28b7593c9acbbb"
+    },
+    {
+      "id": "09",
+      "skins": "巫礼祀神 × 死亡执政官",
+      "category": "十周年限定 × 诡秘之主联动",
+      "scene": "星辉花昼 · 耳畔低语撩发",
+      "style": "清冷神明反差宠溺半身特写",
+      "pvp_refs": [
+        "../shaosiyuan-dasiming-mobile-10/source/pvp/shaosiyuan_04.jpg",
+        "../shaosiyuan-dasiming-mobile-10/source/pvp/dasiming_04.jpg"
+      ],
+      "inspired_xhs": [
+        "n6_03",
+        "n11_05"
+      ],
+      "caption": "不可直视的执政官偏偏俯在她耳畔低语，指尖缠绕银发，温柔得不像神明。",
+      "file": "images/09.png",
+      "ui_preview_file": "images-ui/09.png",
+      "width": 688,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 1712093,
+      "md5": "e66ef22cb9ebfb54251c8c62f9c7cc39",
+      "sha256": "2197cfd6891271515943aebbb79740c9bfe8df6cc55dce22ff923b9f911e5868"
+    },
+    {
+      "id": "10",
+      "skins": "聆愿之祝 × 意贯长戈",
+      "category": "原皮巫祝 × FMVP金发神明",
+      "scene": "落花晴昼 · 捧花相拥回眸",
+      "style": "春日高甜清透漫感近景",
+      "pvp_refs": [
+        "../shaosiyuan-dasiming-mobile-10/source/pvp/shaosiyuan_01.jpg",
+        "../shaosiyuan-dasiming-mobile-10/source/pvp/wp_01.jpg"
+      ],
+      "inspired_xhs": [
+        "n6_05",
+        "n9_06"
+      ],
+      "caption": "缘崽藏进满怀繁花里偷笑，他在漫天春樱里从身后拥住整个春天。",
+      "file": "images/10.png",
+      "ui_preview_file": "images-ui/10.png",
+      "width": 688,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 1685571,
+      "md5": "327a4e87206764c5bf27d96a1cca8c74",
+      "sha256": "ecb00f35383d2a0dd9600735bdaea5b03edaeea4493acfb98bfbe8b6dc15aea4"
+    }
+  ]
+}

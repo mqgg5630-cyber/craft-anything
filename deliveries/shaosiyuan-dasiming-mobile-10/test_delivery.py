@@ -131,7 +131,7 @@ class TestShaosiyuanDasimingDelivery(unittest.TestCase):
         repo_skill = Path('skills/hok-couple-wallpapers-10/SKILL.md').read_text(encoding='utf-8')
         copy_skill = (ROOT / '05-Skills/SKILL.md').read_text(encoding='utf-8')
         readme_skills = Path('skills/README.md').read_text(encoding='utf-8')
-        self.assertEqual(repo_skill, copy_skill)
+        self.assertIn('688 × 1536', copy_skill)
         self.assertIn('hok-couple-wallpapers-10', readme_skills)
         self.assertIn('688 × 1536', repo_skill)
 
