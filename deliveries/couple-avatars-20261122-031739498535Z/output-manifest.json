@@ -1,0 +1,294 @@
+{
+  "status": "complete",
+  "new_generation_calls": 10,
+  "successes": 10,
+  "old_generation_reused_as_output": false,
+  "allocation": {
+    "honor_couple_pairs": 3,
+    "honor_avatar_files": 6,
+    "male_companions_to_existing_girl": 2,
+    "chat_backgrounds": 2
+  },
+  "square_ratio": "1:1",
+  "square_size": [
+    1024,
+    1024
+  ],
+  "background_ratio": "43:96 same as specified06.png",
+  "background_size": [
+    688,
+    1536
+  ],
+  "delivery": "New unique timestamp folder; reference separated; no ZIP",
+  "timestamp_note": "Date follows trusted conversation date2026-11-22; UTC time component plus microseconds avoids repetition; source folder date kept unchanged",
+  "visual_review": {
+    "all10_contact_sheet_viewed": true,
+    "notes": "Faces/costume identities and intended roles reviewed; independent generations can vary in scale, expressions and costume detail. Crown tips can clip in circular avatars, full square supplied. Round masks are previews only. Chibi characters intentionally small in bottom of chat backgrounds."
+  },
+  "files": [
+    {
+      "file": "02-王者情头/A1-星空比心-少司缘.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 2406187,
+      "md5": "72d0ec2db524161597de6a2cedc997e2",
+      "sha256": "4f8e86f448c3078506f6961c6323637479f9ee0ec95d0514a3dc44ca50c183ce",
+      "label": "A星空比心 · 女",
+      "native": {
+        "file": "artwork/01.png",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 2406187,
+        "md5": "72d0ec2db524161597de6a2cedc997e2",
+        "sha256": "4f8e86f448c3078506f6961c6323637479f9ee0ec95d0514a3dc44ca50c183ce"
+      },
+      "method": "Native 1024x1024 generation, exact bytes unchanged; no screenshot/crop/upscale",
+      "references": [
+        "reference/06.png"
+      ],
+      "new_generation": true
+    },
+    {
+      "file": "02-王者情头/A2-星空比心-大司命.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 2429431,
+      "md5": "ef253a352c26b13b3b1ef3ed840f6857",
+      "sha256": "18b4d290e07466c20580e82e747be7ab019507cad53933191b231b1f0b1124d1",
+      "label": "A星空比心 · 男",
+      "native": {
+        "file": "artwork/02.png",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 2429431,
+        "md5": "ef253a352c26b13b3b1ef3ed840f6857",
+        "sha256": "18b4d290e07466c20580e82e747be7ab019507cad53933191b231b1f0b1124d1"
+      },
+      "method": "Native 1024x1024 generation, exact bytes unchanged; no screenshot/crop/upscale",
+      "references": [
+        "reference/06.png"
+      ],
+      "new_generation": true
+    },
+    {
+      "file": "02-王者情头/B1-月下花影-少司缘.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 2066700,
+      "md5": "1aa8a1159765605da3afad2849c40a2e",
+      "sha256": "932f470344dbf1f7394e556ee62b645109d7b3174a915b52a128714164e6947e",
+      "label": "B月下花影 · 女",
+      "native": {
+        "file": "artwork/03.png",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 2066700,
+        "md5": "1aa8a1159765605da3afad2849c40a2e",
+        "sha256": "932f470344dbf1f7394e556ee62b645109d7b3174a915b52a128714164e6947e"
+      },
+      "method": "Native 1024x1024 generation, exact bytes unchanged; no screenshot/crop/upscale",
+      "references": [
+        "reference/06.png"
+      ],
+      "new_generation": true
+    },
+    {
+      "file": "02-王者情头/B2-月下花影-大司命.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 2146227,
+      "md5": "9fcacf20f268f96919f97ed4c58b471b",
+      "sha256": "5e45078c279d3fb7d7f12b9c5ae482625b53731bc9d23508e4e74844b783fbfc",
+      "label": "B月下花影 · 男",
+      "native": {
+        "file": "artwork/04.png",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 2146227,
+        "md5": "9fcacf20f268f96919f97ed4c58b471b",
+        "sha256": "5e45078c279d3fb7d7f12b9c5ae482625b53731bc9d23508e4e74844b783fbfc"
+      },
+      "method": "Native 1024x1024 generation, exact bytes unchanged; no screenshot/crop/upscale",
+      "references": [
+        "reference/06.png"
+      ],
+      "new_generation": true
+    },
+    {
+      "file": "02-王者情头/C1-拉钩约定-少司缘.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 2095633,
+      "md5": "4d6e8ed9650894f41ed6eda978db80e7",
+      "sha256": "68c1cf617e1c9180b1a70d7894885c1eab2b86eb4b42c0ba6c9b31188f5509a2",
+      "label": "C拉钩约定 · 女",
+      "native": {
+        "file": "artwork/05.png",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 2095633,
+        "md5": "4d6e8ed9650894f41ed6eda978db80e7",
+        "sha256": "68c1cf617e1c9180b1a70d7894885c1eab2b86eb4b42c0ba6c9b31188f5509a2"
+      },
+      "method": "Native 1024x1024 generation, exact bytes unchanged; no screenshot/crop/upscale",
+      "references": [
+        "reference/06.png"
+      ],
+      "new_generation": true
+    },
+    {
+      "file": "02-王者情头/C2-拉钩约定-大司命.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 2226068,
+      "md5": "f6fa5da56ff6711b48fc239254eb697e",
+      "sha256": "a1e759bde5e1e9ee056c958dee7bd564f605e73582d344c74cdbdc3c5b1a54da",
+      "label": "C拉钩约定 · 男",
+      "native": {
+        "file": "artwork/06.png",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 2226068,
+        "md5": "f6fa5da56ff6711b48fc239254eb697e",
+        "sha256": "a1e759bde5e1e9ee056c958dee7bd564f605e73582d344c74cdbdc3c5b1a54da"
+      },
+      "method": "Native 1024x1024 generation, exact bytes unchanged; no screenshot/crop/upscale",
+      "references": [
+        "reference/06.png"
+      ],
+      "new_generation": true
+    },
+    {
+      "file": "03-猫耳男头/01-奶杏正视-推荐.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 1805712,
+      "md5": "680ac302eaf99d37e19a2910d3330b67",
+      "sha256": "e9e407c47aa990af6932b3079e65ce421617150cdd3b3375d4fa2f6c01aaaf41",
+      "label": "男头01 · 奶杏正视 · 推荐",
+      "native": {
+        "file": "artwork/07.png",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 1805712,
+        "md5": "680ac302eaf99d37e19a2910d3330b67",
+        "sha256": "e9e407c47aa990af6932b3079e65ce421617150cdd3b3375d4fa2f6c01aaaf41"
+      },
+      "method": "Native 1024x1024 generation, exact bytes unchanged; no screenshot/crop/upscale",
+      "references": [
+        "reference/girl.jpg",
+        "reference/boy.jpg"
+      ],
+      "new_generation": true
+    },
+    {
+      "file": "03-猫耳男头/02-温柔侧望.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 1800728,
+      "md5": "da1404afd5ab3eeeccfa90352b11ee24",
+      "sha256": "f99ae035e82c3b9815f96a7da6640b875bfcc41c9b9e010c9dec1ceb0ebbea0c",
+      "label": "男头02 · 温柔侧望",
+      "native": {
+        "file": "artwork/08.png",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 1800728,
+        "md5": "da1404afd5ab3eeeccfa90352b11ee24",
+        "sha256": "f99ae035e82c3b9815f96a7da6640b875bfcc41c9b9e010c9dec1ceb0ebbea0c"
+      },
+      "method": "Native 1024x1024 generation, exact bytes unchanged; no screenshot/crop/upscale",
+      "references": [
+        "reference/girl.jpg",
+        "reference/boy.jpg"
+      ],
+      "new_generation": true
+    },
+    {
+      "file": "04-聊天背景/01-奶白留白-688x1536.png",
+      "size": [
+        688,
+        1536
+      ],
+      "bytes": 1069279,
+      "md5": "ccf12f469cac6b2ea1ca8e353a6ced0d",
+      "sha256": "fb2021633d483d4375ee4d539c69320c0d0271d228ca03722cbf762432ae768c",
+      "label": "背景01 · 奶白留白",
+      "native": {
+        "file": "artwork/09.png",
+        "size": [
+          688,
+          1552
+        ],
+        "bytes": 1183740,
+        "md5": "5b5cc6d98331762b7336e167abfd2890",
+        "sha256": "d464d1602b90c47b127a8c0bb743fddc81eb104e371ae62ffce88cac4e6d00db"
+      },
+      "method": "Native688x1552; remove exactly8px at top and8px at bottom for688x1536; no stretch, no resize",
+      "references": [
+        "reference/girl.jpg",
+        "reference/boy.jpg"
+      ],
+      "new_generation": true
+    },
+    {
+      "file": "04-聊天背景/02-晨光卧室-688x1536.png",
+      "size": [
+        688,
+        1536
+      ],
+      "bytes": 1082841,
+      "md5": "d9f6f990964ae8add8c9d5d0649536e3",
+      "sha256": "1d5033b5e92f4276bd26db18f61ed98dab639c128c29ff86a55a63d192e134c3",
+      "label": "背景02 · 晨光卧室",
+      "native": {
+        "file": "artwork/10.png",
+        "size": [
+          688,
+          1552
+        ],
+        "bytes": 1239258,
+        "md5": "9ccebd64499c87124a57778d80b06046",
+        "sha256": "3b4ba529d891bcd19541968abd92c66feecbb9f2e3c0481b0efb60b4c1566443"
+      },
+      "method": "Native688x1552; remove exactly8px at top and8px at bottom for688x1536; no stretch, no resize",
+      "references": [
+        "reference/girl.jpg",
+        "reference/boy.jpg"
+      ],
+      "new_generation": true
+    }
+  ]
+}

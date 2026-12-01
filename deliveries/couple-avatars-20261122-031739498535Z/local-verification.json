@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "source_count": 3,
+  "source_bytes_matched": true,
+  "new_generations": 10,
+  "unique_native": 10,
+  "unique_final": 10,
+  "avatars": 8,
+  "avatar_size": [
+    1024,
+    1024
+  ],
+  "avatars_exact_native_bytes": true,
+  "backgrounds": 2,
+  "background_size": [
+    688,
+    1536
+  ],
+  "background_crop": [
+    0,
+    8,
+    688,
+    1544
+  ],
+  "previews": 3,
+  "no_collage_slicing": true,
+  "no_old_image_counted_as_new": true
+}

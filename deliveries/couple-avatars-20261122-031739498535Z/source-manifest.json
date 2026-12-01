@@ -1,0 +1,44 @@
+{
+  "original_folder_id": "1Mu9DhAmLHxDA2SyliT0gTMggt4bwYT9m",
+  "original_folder_name": "王者荣耀-少司缘x大司命-R2清透漫感壁纸10张-20261127",
+  "windows_path_mapping": "H: drive itself not mounted; resolved matching paths via connected Google Drive and downloaded the actual named files",
+  "generation_reference": "User-selected06.png is the previously generated source image; local pre-adaptation native from its original creation session not available in this checkout. Downloaded06.png used directly, not a screenshot or preview.",
+  "download_method": "Google Drive connector; no external image search or CDN request",
+  "all_three_visually_viewed_before_generation": true,
+  "all_original_files_unchanged": true,
+  "files": [
+    {
+      "file": "reference/06.png",
+      "size": [
+        688,
+        1536
+      ],
+      "bytes": 1580071,
+      "md5": "7062cb1342c0d1e26eaa3f6406980138",
+      "sha256": "ebe382be3827fbd4f3878ebf2e53864b49b70978f6076d29c8017d3a7ec4cb14",
+      "drive_id": "12DuS18ybhimSUV03Pkd8q0ZgNdYAAAIG"
+    },
+    {
+      "file": "reference/girl.jpg",
+      "size": [
+        1362,
+        1280
+      ],
+      "bytes": 113360,
+      "md5": "ca655c800a40aa790a58d45f5a4644d8",
+      "sha256": "a9e6423dd1bfb3c8d7daa11871df9451133038af0d5976c3401461bb87a837a5",
+      "drive_id": "19ets6vCratunvXLf-kr49VDeObjCHakd"
+    },
+    {
+      "file": "reference/boy.jpg",
+      "size": [
+        796,
+        809
+      ],
+      "bytes": 58871,
+      "md5": "a3b026ba69ade21050ac34e1281882dc",
+      "sha256": "3701e28a388cc2dc4d0b5cf875f1626be302581a76e4e8a8d6432ec23e2ebb74",
+      "drive_id": "14-ipNMMCy5vgTi4Dr1jV-_uAP8wZdAb9"
+    }
+  ]
+}
