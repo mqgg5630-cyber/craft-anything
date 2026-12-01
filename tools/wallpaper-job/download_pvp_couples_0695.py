@@ -90,10 +90,10 @@ COUPLE_ROSTER = [
     {
         'couple_key': 'zhouyu_xiaoqiao',
         'couple_title': '周瑜 × 小乔',
-        'relationship': '江东官配夫妻 · 音你心动 / 真爱花嫁情侣皮肤',
+        'relationship': '江东官配夫妻 · 音你心动 / 真爱花嫁 / 原画情侣',
         'variants': [
             (('周瑜', '音你心动'), ('小乔', '音你心动'), '音你心动（520情侣皮肤）'),
-            (('周瑜', '真爱至上'), ('小乔', '纯白花嫁'), '真爱至上 × 纯白花嫁（花嫁情侣皮肤）'),
+            (('周瑜', '铁血都督'), ('小乔', '恋之微风'), '铁血都督 × 恋之微风（官配独立原画）'),
         ],
     },
     {
@@ -407,7 +407,7 @@ def main() -> None:
                 if meta_a['sha256'] in used_hashes or meta_b['sha256'] in used_hashes:
                     continue
                 pdiff = perceptual_distance(data_a, data_b)
-                if pdiff < 10.0:
+                if pdiff < 28.0:
                     print(f'Skipping {hero_a}-{skin_a} / {hero_b}-{skin_b}: near-identical splash (diff={pdiff:.2f})', flush=True)
                     continue
                 chosen_variant = (
