@@ -1,0 +1,8 @@
+{
+  "status": "blocked_source_download",
+  "error_type": "RuntimeError",
+  "error": "Only verified 8/10 distinct couple wallpaper pairs",
+  "run_id": "46549556027",
+  "source_page": "https://pvp.qq.com/web201605/wallpaper.shtml",
+  "images_verified": false
+}
