@@ -1,0 +1,538 @@
+{
+  "schema_version": 1,
+  "gallery_source_url": "https://pvp.qq.com/web201605/wallpaper.shtml",
+  "source_couple_count": 10,
+  "source_individual_wallpaper_count": 20,
+  "generated_clean_count": 10,
+  "generated_ui_preview_count": 10,
+  "target_dimensions": [
+    688,
+    1536
+  ],
+  "aspect_ratio_note": "Matches deliveries/tom-jerry, tom-jerry-dream, and tom-jerry-remix exact 688x1536 (~9:20) smartphone proportion; 9 of 10 are untouched native 688x1536 bytes and item 10 is pure 8px vertical trim from 688x1552 with zero interpolation.",
+  "visual_review": {
+    "status": "passed",
+    "inspected_sources": 20,
+    "inspected_clean_finals": 10,
+    "inspected_overview_boards": [
+      "00-总预览.jpg",
+      "00-原片总预览.jpg",
+      "00-10张成品总预览.jpg",
+      "00-10张锁屏UI总预览.jpg"
+    ]
+  },
+  "files": [
+    {
+      "file": "images/01.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 2547363,
+      "md5": "a80e53ef3f0dbf54e04c614c40f443d0",
+      "sha256": "47e40a0f3fa54eab2e3d7293410d95a39de31a9248fe7c49304c2d9a06a8e72f",
+      "index": 1,
+      "code": "01",
+      "title": "少司缘×大司命·云梦结缘",
+      "couple_title": "少司缘 × 大司命",
+      "theme_label": "聆愿之祝 × 肃归之戈（英雄伴生原画）",
+      "cloud_filename": "01-少司缘×大司命·云梦结缘.png",
+      "source_references": [
+        "source/01a.jpg",
+        "source/01b.jpg"
+      ],
+      "source_prod_names": [
+        "少司缘-聆愿之祝",
+        "大司命-肃归之戈"
+      ],
+      "scene_description": "云梦泽盛放桃树与荧光溪畔，少司缘与大司命执手牵起金粉红线，缘小桃与怨小水环绕",
+      "aspect_ratio_standard": "Tom & Jerry (猫和老鼠) mobile wallpaper standard: 688x1536 (~9:20)",
+      "adaptation_method": "native_688x1536_zero_interpolation",
+      "interpolated_upscale": false,
+      "ui_overlay": false,
+      "native_artwork": {
+        "file": "artwork/01.png",
+        "format": "png",
+        "width": 688,
+        "height": 1536,
+        "bytes": 2547363,
+        "md5": "a80e53ef3f0dbf54e04c614c40f443d0",
+        "sha256": "47e40a0f3fa54eab2e3d7293410d95a39de31a9248fe7c49304c2d9a06a8e72f"
+      }
+    },
+    {
+      "file": "images/02.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 2380712,
+      "md5": "7a300f636108c96c0a04140b3388395b",
+      "sha256": "855877e7c6ef6daff4bd24285ff30c715ddf1b29e5eef9e15a47caa728402093",
+      "index": 2,
+      "code": "02",
+      "title": "朵莉亚×海诺·星海命途",
+      "couple_title": "朵莉亚 × 海诺",
+      "theme_label": "人鱼之歌 × 命运之引（官配原画）",
+      "cloud_filename": "02-朵莉亚×海诺·星海命途.png",
+      "source_references": [
+        "source/02a.jpg",
+        "source/02b.jpg"
+      ],
+      "source_prod_names": [
+        "人鱼之歌-朵莉亚",
+        "海诺-命运之引"
+      ],
+      "scene_description": "星夜海都水晶珊瑚礁与白玉水阶，人鱼朵莉亚与海诺执手凝望，金色命运光环与海泡交织",
+      "aspect_ratio_standard": "Tom & Jerry (猫和老鼠) mobile wallpaper standard: 688x1536 (~9:20)",
+      "adaptation_method": "native_688x1536_zero_interpolation",
+      "interpolated_upscale": false,
+      "ui_overlay": false,
+      "native_artwork": {
+        "file": "artwork/02.png",
+        "format": "png",
+        "width": 688,
+        "height": 1536,
+        "bytes": 2380712,
+        "md5": "7a300f636108c96c0a04140b3388395b",
+        "sha256": "855877e7c6ef6daff4bd24285ff30c715ddf1b29e5eef9e15a47caa728402093"
+      }
+    },
+    {
+      "file": "images/03.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 2211253,
+      "md5": "96511c5f67e04f7646dc9d9c7e3e0923",
+      "sha256": "9212ba99626d65c508a39fbcb28470e8cdf66cf4ab21bb327b471286f7f93075",
+      "index": 3,
+      "code": "03",
+      "title": "云缨×赵怀真·长安秋风",
+      "couple_title": "云缨 × 赵怀真",
+      "theme_label": "燎原之心 × 自在之心（官配原画）",
+      "cloud_filename": "03-云缨×赵怀真·长安秋风.png",
+      "source_references": [
+        "source/03a.jpg",
+        "source/03b.jpg"
+      ],
+      "source_prod_names": [
+        "燎原之心-云缨",
+        "赵怀真-自在之心"
+      ],
+      "scene_description": "暖金银杏飞舞的长安庭院，红缨掠火枪少女云缨与太极清风少年赵怀真并肩相视而笑",
+      "aspect_ratio_standard": "Tom & Jerry (猫和老鼠) mobile wallpaper standard: 688x1536 (~9:20)",
+      "adaptation_method": "native_688x1536_zero_interpolation",
+      "interpolated_upscale": false,
+      "ui_overlay": false,
+      "native_artwork": {
+        "file": "artwork/03.png",
+        "format": "png",
+        "width": 688,
+        "height": 1536,
+        "bytes": 2211253,
+        "md5": "96511c5f67e04f7646dc9d9c7e3e0923",
+        "sha256": "9212ba99626d65c508a39fbcb28470e8cdf66cf4ab21bb327b471286f7f93075"
+      }
+    },
+    {
+      "file": "images/04.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 2411328,
+      "md5": "60076a1c20627427725fc260d0a245ce",
+      "sha256": "fba1b1ffc5ffbf634becc5311c77965184281e824d940c29cc63dd3102145144",
+      "index": 4,
+      "code": "04",
+      "title": "李白×王昭君·凤求凰鸣",
+      "couple_title": "李白 × 王昭君",
+      "theme_label": "凤求凰 × 凤凰于飞（经典情侣皮肤）",
+      "cloud_filename": "04-李白×王昭君·凤求凰鸣.png",
+      "source_references": [
+        "source/04a.jpg",
+        "source/04b.jpg"
+      ],
+      "source_prod_names": [
+        "李白-凤求凰",
+        "王昭君-凤凰于飞"
+      ],
+      "scene_description": "朝霞云海仙境，白发剑仙凤求凰李白与金冠凤凰于飞王昭君执手同立，白凤金凰翱翔天际",
+      "aspect_ratio_standard": "Tom & Jerry (猫和老鼠) mobile wallpaper standard: 688x1536 (~9:20)",
+      "adaptation_method": "native_688x1536_zero_interpolation",
+      "interpolated_upscale": false,
+      "ui_overlay": false,
+      "native_artwork": {
+        "file": "artwork/04.png",
+        "format": "png",
+        "width": 688,
+        "height": 1536,
+        "bytes": 2411328,
+        "md5": "60076a1c20627427725fc260d0a245ce",
+        "sha256": "fba1b1ffc5ffbf634becc5311c77965184281e824d940c29cc63dd3102145144"
+      }
+    },
+    {
+      "file": "images/05.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 2419724,
+      "md5": "d4015e99ecd42c6b8370b24f0582d444",
+      "sha256": "640d5b67d1623b3c987cba08a177659040d5b32ede8b0342ae95a091dd42cd3f",
+      "index": 5,
+      "code": "05",
+      "title": "孙悟空×露娜·月光紫霞",
+      "couple_title": "孙悟空 × 露娜",
+      "theme_label": "至尊宝 × 紫霞仙子（情人节情侣皮肤）",
+      "cloud_filename": "05-孙悟空×露娜·月光紫霞.png",
+      "source_references": [
+        "source/05a.jpg",
+        "source/05b.jpg"
+      ],
+      "source_prod_names": [
+        "孙悟空-至尊宝",
+        "紫霞仙子·露娜"
+      ],
+      "scene_description": "皓月当空的桃花古阁露台，手执月光棒的至尊宝与佩紫青宝剑银铃的紫霞仙子深情凝望",
+      "aspect_ratio_standard": "Tom & Jerry (猫和老鼠) mobile wallpaper standard: 688x1536 (~9:20)",
+      "adaptation_method": "native_688x1536_zero_interpolation",
+      "interpolated_upscale": false,
+      "ui_overlay": false,
+      "native_artwork": {
+        "file": "artwork/05.png",
+        "format": "png",
+        "width": 688,
+        "height": 1536,
+        "bytes": 2419724,
+        "md5": "d4015e99ecd42c6b8370b24f0582d444",
+        "sha256": "640d5b67d1623b3c987cba08a177659040d5b32ede8b0342ae95a091dd42cd3f"
+      }
+    },
+    {
+      "file": "images/06.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 2141739,
+      "md5": "071dc03adf8afd6408b9820e65e7addf",
+      "sha256": "fb53db8a06d1da4654eeb0aa5c63bc0789899997c6eff5c9db84bb9701ff1e0f",
+      "index": 6,
+      "code": "06",
+      "title": "周瑜×小乔·樱桥暖焰",
+      "couple_title": "周瑜 × 小乔",
+      "theme_label": "铁血都督 × 恋之微风（官配独立原画）",
+      "cloud_filename": "06-周瑜×小乔·樱桥暖焰.png",
+      "source_references": [
+        "source/06a.jpg",
+        "source/06b.jpg"
+      ],
+      "source_prod_names": [
+        "周瑜-铁血都督",
+        "小乔-恋之微风"
+      ],
+      "scene_description": "落樱纷飞的江东石拱桥，掌心燃起暖金火光的周瑜轻揽手执樱花巨扇欢笑的小乔",
+      "aspect_ratio_standard": "Tom & Jerry (猫和老鼠) mobile wallpaper standard: 688x1536 (~9:20)",
+      "adaptation_method": "native_688x1536_zero_interpolation",
+      "interpolated_upscale": false,
+      "ui_overlay": false,
+      "native_artwork": {
+        "file": "artwork/06.png",
+        "format": "png",
+        "width": 688,
+        "height": 1536,
+        "bytes": 2141739,
+        "md5": "071dc03adf8afd6408b9820e65e7addf",
+        "sha256": "fb53db8a06d1da4654eeb0aa5c63bc0789899997c6eff5c9db84bb9701ff1e0f"
+      }
+    },
+    {
+      "file": "images/07.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 2433070,
+      "md5": "6ca1f9b7bafe59dd7c765d4ab759cd0a",
+      "sha256": "4dea935efc6a751096a66f20b58ebc89f5bd33aaccd824403e0e0b38a4390b82",
+      "index": 7,
+      "code": "07",
+      "title": "孙策×大乔·挚爱花嫁",
+      "couple_title": "孙策 × 大乔",
+      "theme_label": "挚爱之约 × 挚爱花嫁（520婚礼情侣皮肤）",
+      "cloud_filename": "07-孙策×大乔·挚爱花嫁.png",
+      "source_references": [
+        "source/07a.jpg",
+        "source/07b.jpg"
+      ],
+      "source_prod_names": [
+        "孙策-挚爱之约壁纸",
+        "大乔-挚爱花嫁壁纸"
+      ],
+      "scene_description": "青鸟飞舞的天际白城露台，水晶羽饰礼服孙策与纯白紫纱捧花新娘大乔浪漫牵手共舞",
+      "aspect_ratio_standard": "Tom & Jerry (猫和老鼠) mobile wallpaper standard: 688x1536 (~9:20)",
+      "adaptation_method": "native_688x1536_zero_interpolation",
+      "interpolated_upscale": false,
+      "ui_overlay": false,
+      "native_artwork": {
+        "file": "artwork/07.png",
+        "format": "png",
+        "width": 688,
+        "height": 1536,
+        "bytes": 2433070,
+        "md5": "6ca1f9b7bafe59dd7c765d4ab759cd0a",
+        "sha256": "4dea935efc6a751096a66f20b58ebc89f5bd33aaccd824403e0e0b38a4390b82"
+      }
+    },
+    {
+      "file": "images/08.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 2540707,
+      "md5": "d266826b66a25defce8ac637fb1622b2",
+      "sha256": "7fb6a39dd7544058f5f7f4f04d0592f20392b20b3bb39efdad01b6dc1565b394",
+      "index": 8,
+      "code": "08",
+      "title": "瑶×云中君·神鹿纤云",
+      "couple_title": "瑶 × 云中君",
+      "theme_label": "遇见神鹿 × 纤云弄巧",
+      "cloud_filename": "08-瑶×云中君·神鹿纤云.png",
+      "source_references": [
+        "source/08a.jpg",
+        "source/08b.jpg"
+      ],
+      "source_prod_names": [
+        "瑶-遇见神鹿",
+        "云中君-纤云弄巧"
+      ],
+      "scene_description": "满月星河幽林，九色白鹿相伴的遇见神鹿瑶与青鸟环绕的纤云弄巧云中君温柔依偎",
+      "aspect_ratio_standard": "Tom & Jerry (猫和老鼠) mobile wallpaper standard: 688x1536 (~9:20)",
+      "adaptation_method": "native_688x1536_zero_interpolation",
+      "interpolated_upscale": false,
+      "ui_overlay": false,
+      "native_artwork": {
+        "file": "artwork/08.png",
+        "format": "png",
+        "width": 688,
+        "height": 1536,
+        "bytes": 2540707,
+        "md5": "d266826b66a25defce8ac637fb1622b2",
+        "sha256": "7fb6a39dd7544058f5f7f4f04d0592f20392b20b3bb39efdad01b6dc1565b394"
+      }
+    },
+    {
+      "file": "images/09.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 2521583,
+      "md5": "40f3bb574465fb5a2cdd6bea0ea0d27b",
+      "sha256": "d4c64c4061e319ec68309d7a96411e944906728ecab97d1bb0dfc47a038cf7c8",
+      "index": 9,
+      "code": "09",
+      "title": "后羿×嫦娥·日月同辉",
+      "couple_title": "后羿 × 嫦娥",
+      "theme_label": "半神之弓 × 寒月公主（官配原画）",
+      "cloud_filename": "09-后羿×嫦娥·日月同辉.png",
+      "source_references": [
+        "source/09a.jpg",
+        "source/09b.jpg"
+      ],
+      "source_prod_names": [
+        "后羿-半神之弓",
+        "寒月公主·嫦娥"
+      ],
+      "scene_description": "金晖与银月交融的天宫玉台，金甲神弓后羿与怀抱发光玉兔的寒月公主嫦娥并立相望",
+      "aspect_ratio_standard": "Tom & Jerry (猫和老鼠) mobile wallpaper standard: 688x1536 (~9:20)",
+      "adaptation_method": "native_688x1536_zero_interpolation",
+      "interpolated_upscale": false,
+      "ui_overlay": false,
+      "native_artwork": {
+        "file": "artwork/09.png",
+        "format": "png",
+        "width": 688,
+        "height": 1536,
+        "bytes": 2521583,
+        "md5": "40f3bb574465fb5a2cdd6bea0ea0d27b",
+        "sha256": "d4c64c4061e319ec68309d7a96411e944906728ecab97d1bb0dfc47a038cf7c8"
+      }
+    },
+    {
+      "file": "images/10.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 1406353,
+      "md5": "c05b69731db7912e18421f0ef5f58121",
+      "sha256": "3d80640fe92c00c0d36b07400bae81271d0e8a9a77d166839ff37cc12c0839a9",
+      "index": 10,
+      "code": "10",
+      "title": "刘备×孙尚香·时之重逢",
+      "couple_title": "刘备 × 孙尚香",
+      "theme_label": "时之恋人（520情侣皮肤）",
+      "cloud_filename": "10-刘备×孙尚香·时之重逢.png",
+      "source_references": [
+        "source/10a.jpg",
+        "source/10b.jpg"
+      ],
+      "source_prod_names": [
+        "刘备-时之恋人",
+        "孙尚香-时之恋人"
+      ],
+      "scene_description": "夕阳漫天晚霞的复古火车站台，手持信封的时之恋人刘备与双马尾孙尚香跨越时光重逢",
+      "aspect_ratio_standard": "Tom & Jerry (猫和老鼠) mobile wallpaper standard: 688x1536 (~9:20)",
+      "adaptation_method": "pure_vertical_crop_8px_zero_interpolation",
+      "interpolated_upscale": false,
+      "ui_overlay": false,
+      "native_artwork": {
+        "file": "artwork/10.png",
+        "format": "png",
+        "width": 688,
+        "height": 1552,
+        "bytes": 2399483,
+        "md5": "b6021933691a66470dcb50d02e4bd0d8",
+        "sha256": "a7d31eb3b3b10ca39af2bf6483655da4e4cba6203ec6c1d8f4cd64c322375c48"
+      }
+    }
+  ],
+  "ui_preview_files": [
+    {
+      "file": "images-ui/01.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 1614374,
+      "md5": "d8a91a5cec64114a951261ca27b6764a",
+      "sha256": "0c89dc4dd83402252ee87d6bea6d567e4808aa3e07292ffd0c864fe30dc303e2",
+      "index": 1,
+      "code": "01",
+      "title": "少司缘×大司命·云梦结缘-锁屏示意",
+      "cloud_filename": "01-少司缘×大司命·云梦结缘-锁屏示意.png",
+      "ui_overlay": "Illustrative 09:41 lock-screen overlay (not an actual phone screenshot)"
+    },
+    {
+      "file": "images-ui/02.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 1590628,
+      "md5": "264c5dcf30f283e051628d6be9fd8363",
+      "sha256": "e14a7dd68a59137951653f2b2290656821b54425926111d8604463976ca5be9b",
+      "index": 2,
+      "code": "02",
+      "title": "朵莉亚×海诺·星海命途-锁屏示意",
+      "cloud_filename": "02-朵莉亚×海诺·星海命途-锁屏示意.png",
+      "ui_overlay": "Illustrative 09:41 lock-screen overlay (not an actual phone screenshot)"
+    },
+    {
+      "file": "images-ui/03.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 1531075,
+      "md5": "a7d96cbe0aca8daea88d131d8bc8633e",
+      "sha256": "d5afa2621d91e05e9e15d9c6eab1b624134a8b8086c75bee4341845d404ac756",
+      "index": 3,
+      "code": "03",
+      "title": "云缨×赵怀真·长安秋风-锁屏示意",
+      "cloud_filename": "03-云缨×赵怀真·长安秋风-锁屏示意.png",
+      "ui_overlay": "Illustrative 09:41 lock-screen overlay (not an actual phone screenshot)"
+    },
+    {
+      "file": "images-ui/04.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 1517517,
+      "md5": "a8aa6febdeb151fac4282d72a704df69",
+      "sha256": "cce528fdf2ba6d25e9275d004cb02c078a4a2716218b41a1cfa2e9267033cb97",
+      "index": 4,
+      "code": "04",
+      "title": "李白×王昭君·凤求凰鸣-锁屏示意",
+      "cloud_filename": "04-李白×王昭君·凤求凰鸣-锁屏示意.png",
+      "ui_overlay": "Illustrative 09:41 lock-screen overlay (not an actual phone screenshot)"
+    },
+    {
+      "file": "images-ui/05.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 1599739,
+      "md5": "a9a413c562dcbeac6f9bcb5a1984b23e",
+      "sha256": "963e509e62e9228f403f145d000ebbc4489a5093bb85f402d83e4c7b71f4c3e1",
+      "index": 5,
+      "code": "05",
+      "title": "孙悟空×露娜·月光紫霞-锁屏示意",
+      "cloud_filename": "05-孙悟空×露娜·月光紫霞-锁屏示意.png",
+      "ui_overlay": "Illustrative 09:41 lock-screen overlay (not an actual phone screenshot)"
+    },
+    {
+      "file": "images-ui/06.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 1404283,
+      "md5": "f817c8a08ac64a0b6f007306d623ce23",
+      "sha256": "ac7be58d733d3240dbe71e8a4b9b4494281a55daeeaa6fa408593ff7e52d2d0a",
+      "index": 6,
+      "code": "06",
+      "title": "周瑜×小乔·樱桥暖焰-锁屏示意",
+      "cloud_filename": "06-周瑜×小乔·樱桥暖焰-锁屏示意.png",
+      "ui_overlay": "Illustrative 09:41 lock-screen overlay (not an actual phone screenshot)"
+    },
+    {
+      "file": "images-ui/07.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 1471504,
+      "md5": "fcffcd5d5254c5d4978ec197fa89cb1b",
+      "sha256": "9b27cd6845b4b095d263b272570fb8ff51a12d1903503c444d71fd53ed6d0b53",
+      "index": 7,
+      "code": "07",
+      "title": "孙策×大乔·挚爱花嫁-锁屏示意",
+      "cloud_filename": "07-孙策×大乔·挚爱花嫁-锁屏示意.png",
+      "ui_overlay": "Illustrative 09:41 lock-screen overlay (not an actual phone screenshot)"
+    },
+    {
+      "file": "images-ui/08.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 1685564,
+      "md5": "73e0c6063e1f5a21068409ff33e76fa5",
+      "sha256": "d786e6081e0fadd9c4be7184b5f4b43b89d235d7909e73a83606d4ba27aba8ed",
+      "index": 8,
+      "code": "08",
+      "title": "瑶×云中君·神鹿纤云-锁屏示意",
+      "cloud_filename": "08-瑶×云中君·神鹿纤云-锁屏示意.png",
+      "ui_overlay": "Illustrative 09:41 lock-screen overlay (not an actual phone screenshot)"
+    },
+    {
+      "file": "images-ui/09.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 1565890,
+      "md5": "b8120d60e30ceb4456c9a5271da32a53",
+      "sha256": "bfe2fde3f67d046c5cebbac8a3c755dd281854c5631d50beb93ba590ee9fd8f7",
+      "index": 9,
+      "code": "09",
+      "title": "后羿×嫦娥·日月同辉-锁屏示意",
+      "cloud_filename": "09-后羿×嫦娥·日月同辉-锁屏示意.png",
+      "ui_overlay": "Illustrative 09:41 lock-screen overlay (not an actual phone screenshot)"
+    },
+    {
+      "file": "images-ui/10.png",
+      "format": "png",
+      "width": 688,
+      "height": 1536,
+      "bytes": 1418041,
+      "md5": "9b7195af5a2fad80ca9d1d63971a97e2",
+      "sha256": "fb01a509c113a7b01cd37723f1421129f9edf0a2a1b7833fed204e22a3911f4d",
+      "index": 10,
+      "code": "10",
+      "title": "刘备×孙尚香·时之重逢-锁屏示意",
+      "cloud_filename": "10-刘备×孙尚香·时之重逢-锁屏示意.png",
+      "ui_overlay": "Illustrative 09:41 lock-screen overlay (not an actual phone screenshot)"
+    }
+  ]
+}

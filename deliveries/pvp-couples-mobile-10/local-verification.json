@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "source_wallpaper_count": 20,
+  "clean_couple_wallpaper_count": 10,
+  "ui_couple_wallpaper_count": 10,
+  "overview_board_count": 4,
+  "exact_dimensions": [
+    688,
+    1536
+  ],
+  "zero_interpolation": true,
+  "source_bytes_untouched": true,
+  "originals_and_results_separated": true,
+  "previews": [
+    {
+      "file": "00-总预览.jpg",
+      "format": "jpeg",
+      "width": 1346,
+      "height": 2574,
+      "bytes": 1438614,
+      "md5": "00af9411b34d689685115226418bb317",
+      "sha256": "e41db94e69df100ae98bb07e4292ef7108503a0a478a0f3698ddc8ccb7e41960"
+    },
+    {
+      "file": "00-原片总预览.jpg",
+      "format": "jpeg",
+      "width": 1450,
+      "height": 1410,
+      "bytes": 1020821,
+      "md5": "642abd949c52a7df6c5c4cabe16ba101",
+      "sha256": "f07284d13a6f2204778c27cff71fef28903fbc8bc2975832c4fa19dc4a2a0546"
+    },
+    {
+      "file": "00-10张成品总预览.jpg",
+      "format": "jpeg",
+      "width": 1380,
+      "height": 1362,
+      "bytes": 826115,
+      "md5": "0a4e88d4b8edad4018f7d7ddf723109d",
+      "sha256": "fde7ca390a0a6a8603b13057ec91e8dbbd0fff7d1ca2068a707db08bd5e81c7f"
+    },
+    {
+      "file": "00-10张锁屏UI总预览.jpg",
+      "format": "jpeg",
+      "width": 1380,
+      "height": 1362,
+      "bytes": 868221,
+      "md5": "bd2a00257814c1c054ee055c02686559",
+      "sha256": "9888f45cecdb5ca2eedb8dc1e408a934f53d8787cf0b8cde1b0744de5945f591"
+    }
+  ]
+}
