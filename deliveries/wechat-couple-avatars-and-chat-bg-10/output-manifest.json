@@ -1,0 +1,186 @@
+{
+  "project": "微信情侣头像（1:1 1024x1024）与专属聊天背景图（688x1536）定制套装",
+  "ai_generated_count": 10,
+  "total_deliverable_png_count": 14,
+  "avatar_spec": {
+    "width": 1024,
+    "height": 1024,
+    "ratio": "1:1"
+  },
+  "chat_background_spec": {
+    "width": 688,
+    "height": 1536,
+    "ratio": "9:20"
+  },
+  "sources": [
+    {
+      "file": "source/r2_06.png",
+      "width": 688,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 1580071,
+      "md5": "7062cb1342c0d1e26eaa3f6406980138",
+      "sha256": "ebe382be3827fbd4f3878ebf2e53864b49b70978f6076d29c8017d3a7ec4cb14"
+    },
+    {
+      "file": "source/女生.jpg",
+      "width": 1362,
+      "height": 1280,
+      "format": "JPEG",
+      "bytes": 113360,
+      "md5": "ca655c800a40aa790a58d45f5a4644d8",
+      "sha256": "a9e6423dd1bfb3c8d7daa11871df9451133038af0d5976c3401461bb87a837a5"
+    },
+    {
+      "file": "source/男生.jpg",
+      "width": 796,
+      "height": 809,
+      "format": "JPEG",
+      "bytes": 58871,
+      "md5": "a3b026ba69ade21050ac34e1281882dc",
+      "sha256": "3701e28a388cc2dc4d0b5cf875f1626be302581a76e4e8a8d6432ec23e2ebb74"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "images/01-祈缘06微信情头/A1_双人比心款_女头_少司缘_1024x1024.png",
+      "category": "01-祈缘06微信情头",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG",
+      "bytes": 1562213,
+      "md5": "0be3e89f1352850bb35309688bf154c8",
+      "sha256": "b15d5572dfe2ed64d11a354339c4e7d9eb725bbaff2095b3b69b44d3b63ba5b4"
+    },
+    {
+      "file": "images/01-祈缘06微信情头/A2_双人比心款_男头_大司命_1024x1024.png",
+      "category": "01-祈缘06微信情头",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG",
+      "bytes": 1561365,
+      "md5": "74621c6c7c0707417b0a28e9375997db",
+      "sha256": "c999b6912a393e6d615ee168ba56fec33785fb8150d5dd4d6f6c6f1d165a551e"
+    },
+    {
+      "file": "images/01-祈缘06微信情头/B1_星云趴云大头款_女头_少司缘_1024x1024.png",
+      "category": "01-祈缘06微信情头",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG",
+      "bytes": 1513860,
+      "md5": "8ff49c6a04d44215959d1659eafa9704",
+      "sha256": "e3f9cbed2f75d17c17d3e6c29abe51c7c51720df81a240a6877383def48e4232"
+    },
+    {
+      "file": "images/01-祈缘06微信情头/B2_星云趴云大头款_男头_大司命_1024x1024.png",
+      "category": "01-祈缘06微信情头",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG",
+      "bytes": 1505386,
+      "md5": "b37f50e7e8253eda40d9aa7eb17464f1",
+      "sha256": "96c391223aef6700d1f79cdcf1449c7c92bb4394cd86167b8fc95986d6f2b57d"
+    },
+    {
+      "file": "images/01-祈缘06微信情头/C0_单手半心备选_男头_大司命_1024x1024.png",
+      "category": "01-祈缘06微信情头",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG",
+      "bytes": 1518252,
+      "md5": "e837dbca0d9bc937089b931449f3a49e",
+      "sha256": "947c96c8578a2fa3ec361eaa15e8af521a55a5acde50236dba7046b6bf9aa819"
+    },
+    {
+      "file": "images/01-祈缘06微信情头/D1_06原图直裁款_女头_少司缘_1024x1024.png",
+      "category": "01-祈缘06微信情头",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG",
+      "bytes": 1335493,
+      "md5": "3cb22f92e19fb2c7bed9ad7f769cd4c4",
+      "sha256": "be4d6999385259e4a3fbe51c3f232e8315560d43be45340f2f8711c6769ab238"
+    },
+    {
+      "file": "images/01-祈缘06微信情头/D2_06原图直裁款_男头_大司命_1024x1024.png",
+      "category": "01-祈缘06微信情头",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG",
+      "bytes": 1266328,
+      "md5": "38047e74619cf1ab67862a7043d35194",
+      "sha256": "8e2e2c0186fb0cb0e480b61cfcfea5b67f1d57947354f0af72aec31fcafd05d6"
+    },
+    {
+      "file": "images/02-奶杏被窝配对情头/00_女生原图_1比1无裁切方图_1024x1024.png",
+      "category": "02-奶杏被窝配对情头",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG",
+      "bytes": 562259,
+      "md5": "0c2e7a5563fb94ce9ec8095f5ad09cd0",
+      "sha256": "471e5bfcf3c9d065d0bbff50405fd4f6923b25b53cfb63612969714272bf5823"
+    },
+    {
+      "file": "images/02-奶杏被窝配对情头/01_配对男头A_灰棕狼犬耳侧眸对称款_1024x1024.png",
+      "category": "02-奶杏被窝配对情头",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG",
+      "bytes": 1183453,
+      "md5": "6de9dccca7619ae4163b368fca8babfc",
+      "sha256": "bacc06f905701184811e25c7edf3f517a330ddf79a855274ce26196ee0c691fe"
+    },
+    {
+      "file": "images/02-奶杏被窝配对情头/02_配对男头B_暖杏狐犬耳正脸温柔款_1024x1024.png",
+      "category": "02-奶杏被窝配对情头",
+      "width": 1024,
+      "height": 1024,
+      "format": "PNG",
+      "bytes": 1256442,
+      "md5": "9bb78d6fdfe00e24a05831e4226a7776",
+      "sha256": "f60ca9852b82e86472c425a87fa62bb474af71a411e8ddb6fa0d0e6364715f32"
+    },
+    {
+      "file": "images/03-微信聊天背景-688x1536/01_聊天背景_奶杏被窝双人探头贴贴_688x1536.png",
+      "category": "03-微信聊天背景-688x1536",
+      "width": 688,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 970490,
+      "md5": "82630594749c8ce597209eaf7ad0ffd2",
+      "sha256": "db5d6d4817df1780055001bf238076e08ace067f406ab2f4784961c97affbd6e"
+    },
+    {
+      "file": "images/03-微信聊天背景-688x1536/02_聊天背景_晨光白纱窗裹被摸头杀_688x1536.png",
+      "category": "03-微信聊天背景-688x1536",
+      "width": 688,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 1236726,
+      "md5": "f46fc22341bf950682c8cb46a6b0c0d9",
+      "sha256": "8f83aff98c0507163de8eb4c134be9553316d9b1eb92f827af7db880a4652ae9"
+    },
+    {
+      "file": "images/03-微信聊天背景-688x1536/03_聊天背景_祈缘06星云红线双心款_688x1536.png",
+      "category": "03-微信聊天背景-688x1536",
+      "width": 688,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 1619424,
+      "md5": "a1da4892319641d46f5d5a955654b899",
+      "sha256": "597f27039fc841c358c37edc21b0ab0f912fee785340831dfe0d8fad26615c6c"
+    },
+    {
+      "file": "images/03-微信聊天背景-688x1536/04_聊天背景_祈缘06柔雾浅底护眼版_688x1536.png",
+      "category": "03-微信聊天背景-688x1536",
+      "width": 688,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 1415940,
+      "md5": "746ca44c9696065c10eb2904660a6de0",
+      "sha256": "99467873542fab99232b1d39be5bc96847164f130fb14c086aefda83f97944d7"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "status": "passed",
+  "provider": "google_drive",
+  "root_folder": {
+    "id": "1GM4ttehF74QHlVwURvSG_IAHjunflSu6",
+    "name": "微信情头与聊天背景套装-祈缘06与奶杏被窝款-20261127",
+    "web_view_link": "https://drive.google.com/drive/folders/1GM4ttehF74QHlVwURvSG_IAHjunflSu6"
+  },
+  "separated_subfolders": {
+    "sources": {
+      "id": "1BU-nGM60INNHjYqZ7gAIZnPGkI7e-8FP",
+      "name": "00-输入参考原片归档",
+      "web_view_link": "https://drive.google.com/drive/folders/1BU-nGM60INNHjYqZ7gAIZnPGkI7e-8FP"
+    },
+    "qiyuan_avatars": {
+      "id": "15BDQW3oSeOeSLCrRcN5kPfKegZDxhFwl",
+      "name": "01-祈缘06微信情头-1024x1024",
+      "web_view_link": "https://drive.google.com/drive/folders/15BDQW3oSeOeSLCrRcN5kPfKegZDxhFwl"
+    },
+    "duvet_avatars": {
+      "id": "1mRnU7IFtTsSOl6dbmQqgOHaGaXQsguM5",
+      "name": "02-奶杏被窝配对情头-1024x1024",
+      "web_view_link": "https://drive.google.com/drive/folders/1mRnU7IFtTsSOl6dbmQqgOHaGaXQsguM5"
+    },
+    "chat_backgrounds": {
+      "id": "1Lh6xma_TvTHNReBRgffAXerkgKt9F2Yv",
+      "name": "03-微信聊天背景图-688x1536",
+      "web_view_link": "https://drive.google.com/drive/folders/1Lh6xma_TvTHNReBRgffAXerkgKt9F2Yv"
+    }
+  },
+  "verified_file_count": 22,
+  "pending_file_count": 0,
+  "total_expected_file_count": 22,
+  "files": [
+    {
+      "section": "root",
+      "parent_id": "1GM4ttehF74QHlVwURvSG_IAHjunflSu6",
+      "cloud_name": "00-微信情头配对效果总预览.jpg",
+      "local_file": "00-微信情头配对效果总预览.jpg",
+      "file_id": "1xOsKzeKheaWhWXvrgW6p0_XdwFXS-HC7",
+      "bytes": 619336,
+      "md5": "78c600b0ff73f9e69969e6d13c4ba733",
+      "web_view_link": "https://drive.google.com/file/d/1xOsKzeKheaWhWXvrgW6p0_XdwFXS-HC7/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "root",
+      "parent_id": "1GM4ttehF74QHlVwURvSG_IAHjunflSu6",
+      "cloud_name": "00-微信聊天背景实机UI效果总预览.jpg",
+      "local_file": "00-微信聊天背景实机UI效果总预览.jpg",
+      "file_id": "1u-tCroVwHui385p870YFzSrTHSqtYcaz",
+      "bytes": 555196,
+      "md5": "a6c03d930649153a32204c6c7b21cc3b",
+      "web_view_link": "https://drive.google.com/file/d/1u-tCroVwHui385p870YFzSrTHSqtYcaz/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "root",
+      "parent_id": "1GM4ttehF74QHlVwURvSG_IAHjunflSu6",
+      "cloud_name": "00-总预览.jpg",
+      "local_file": "00-总预览.jpg",
+      "file_id": "1vPH5rFEintHxWP3uZaYIkkehjrLmYjDF",
+      "bytes": 846117,
+      "md5": "5bf989e6f3378d2f5b5b589970e183ce",
+      "web_view_link": "https://drive.google.com/file/d/1vPH5rFEintHxWP3uZaYIkkehjrLmYjDF/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "root",
+      "parent_id": "1GM4ttehF74QHlVwURvSG_IAHjunflSu6",
+      "cloud_name": "output-manifest.json",
+      "local_file": "output-manifest.json",
+      "file_id": "1PyILmTk0PwMbjWYQ_ac0idqrFaK-Z-xW",
+      "bytes": 6636,
+      "md5": "9caa0d1d1215d77dbded5a17e3d56c87",
+      "web_view_link": "https://drive.google.com/file/d/1PyILmTk0PwMbjWYQ_ac0idqrFaK-Z-xW/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "root",
+      "parent_id": "1GM4ttehF74QHlVwURvSG_IAHjunflSu6",
+      "cloud_name": "README.md",
+      "local_file": "README.md",
+      "file_id": "1A6Xd-0TXzL3cZ-NcsqTF2Cd1ssGzFcLZ",
+      "bytes": 3105,
+      "md5": "232f0ddd538348d8c666323330cce78a",
+      "web_view_link": "https://drive.google.com/file/d/1A6Xd-0TXzL3cZ-NcsqTF2Cd1ssGzFcLZ/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "sources",
+      "parent_id": "1BU-nGM60INNHjYqZ7gAIZnPGkI7e-8FP",
+      "cloud_name": "r2_06.png",
+      "local_file": "source/r2_06.png",
+      "file_id": "1-8B5dMmk8jNlPQCcdMboqsOEVT8mrp1q",
+      "bytes": 1580071,
+      "md5": "7062cb1342c0d1e26eaa3f6406980138",
+      "web_view_link": "https://drive.google.com/file/d/1-8B5dMmk8jNlPQCcdMboqsOEVT8mrp1q/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "sources",
+      "parent_id": "1BU-nGM60INNHjYqZ7gAIZnPGkI7e-8FP",
+      "cloud_name": "女生.jpg",
+      "local_file": "source/女生.jpg",
+      "file_id": "1ETcRmvqorNw2rGXTlYdfmwH0Lbne6Jn0",
+      "bytes": 113360,
+      "md5": "ca655c800a40aa790a58d45f5a4644d8",
+      "web_view_link": "https://drive.google.com/file/d/1ETcRmvqorNw2rGXTlYdfmwH0Lbne6Jn0/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "sources",
+      "parent_id": "1BU-nGM60INNHjYqZ7gAIZnPGkI7e-8FP",
+      "cloud_name": "男生.jpg",
+      "local_file": "source/男生.jpg",
+      "file_id": "13M9apX3B2PVPRnE5H0pQYy0wasEwHA2U",
+      "bytes": 58871,
+      "md5": "a3b026ba69ade21050ac34e1281882dc",
+      "web_view_link": "https://drive.google.com/file/d/13M9apX3B2PVPRnE5H0pQYy0wasEwHA2U/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "qiyuan_avatars",
+      "parent_id": "15BDQW3oSeOeSLCrRcN5kPfKegZDxhFwl",
+      "cloud_name": "A1_双人比心款_女头_少司缘_1024x1024.png",
+      "local_file": "images/01-祈缘06微信情头/A1_双人比心款_女头_少司缘_1024x1024.png",
+      "file_id": "1D2t7em8H9tIRZwHugtZZhV1-arAXdNqe",
+      "bytes": 1562213,
+      "md5": "0be3e89f1352850bb35309688bf154c8",
+      "web_view_link": "https://drive.google.com/file/d/1D2t7em8H9tIRZwHugtZZhV1-arAXdNqe/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "qiyuan_avatars",
+      "parent_id": "15BDQW3oSeOeSLCrRcN5kPfKegZDxhFwl",
+      "cloud_name": "A2_双人比心款_男头_大司命_1024x1024.png",
+      "local_file": "images/01-祈缘06微信情头/A2_双人比心款_男头_大司命_1024x1024.png",
+      "file_id": "1N5jUrFuH_Y4Ahc-zpNXWTgeJo0gq44iP",
+      "bytes": 1561365,
+      "md5": "74621c6c7c0707417b0a28e9375997db",
+      "web_view_link": "https://drive.google.com/file/d/1N5jUrFuH_Y4Ahc-zpNXWTgeJo0gq44iP/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "qiyuan_avatars",
+      "parent_id": "15BDQW3oSeOeSLCrRcN5kPfKegZDxhFwl",
+      "cloud_name": "B1_星云趴云大头款_女头_少司缘_1024x1024.png",
+      "local_file": "images/01-祈缘06微信情头/B1_星云趴云大头款_女头_少司缘_1024x1024.png",
+      "file_id": "1eKMXfEZ2nofcwlOv_J54CVCb5WpTyNA8",
+      "bytes": 1513860,
+      "md5": "8ff49c6a04d44215959d1659eafa9704",
+      "web_view_link": "https://drive.google.com/file/d/1eKMXfEZ2nofcwlOv_J54CVCb5WpTyNA8/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "qiyuan_avatars",
+      "parent_id": "15BDQW3oSeOeSLCrRcN5kPfKegZDxhFwl",
+      "cloud_name": "B2_星云趴云大头款_男头_大司命_1024x1024.png",
+      "local_file": "images/01-祈缘06微信情头/B2_星云趴云大头款_男头_大司命_1024x1024.png",
+      "file_id": "1qgRstJvGlXvOyAw5qPkJ4sQrykgDoiR1",
+      "bytes": 1505386,
+      "md5": "b37f50e7e8253eda40d9aa7eb17464f1",
+      "web_view_link": "https://drive.google.com/file/d/1qgRstJvGlXvOyAw5qPkJ4sQrykgDoiR1/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "qiyuan_avatars",
+      "parent_id": "15BDQW3oSeOeSLCrRcN5kPfKegZDxhFwl",
+      "cloud_name": "C0_单手半心备选_男头_大司命_1024x1024.png",
+      "local_file": "images/01-祈缘06微信情头/C0_单手半心备选_男头_大司命_1024x1024.png",
+      "file_id": "1c9nmRGaAi1pkBAQ5EjiOdfuhTsFhBFKq",
+      "bytes": 1518252,
+      "md5": "e837dbca0d9bc937089b931449f3a49e",
+      "web_view_link": "https://drive.google.com/file/d/1c9nmRGaAi1pkBAQ5EjiOdfuhTsFhBFKq/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "qiyuan_avatars",
+      "parent_id": "15BDQW3oSeOeSLCrRcN5kPfKegZDxhFwl",
+      "cloud_name": "D1_06原图直裁款_女头_少司缘_1024x1024.png",
+      "local_file": "images/01-祈缘06微信情头/D1_06原图直裁款_女头_少司缘_1024x1024.png",
+      "file_id": "1kJiwndN_dgviJfNFmOCjGQ2tcpnijOpR",
+      "bytes": 1335493,
+      "md5": "3cb22f92e19fb2c7bed9ad7f769cd4c4",
+      "web_view_link": "https://drive.google.com/file/d/1kJiwndN_dgviJfNFmOCjGQ2tcpnijOpR/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "qiyuan_avatars",
+      "parent_id": "15BDQW3oSeOeSLCrRcN5kPfKegZDxhFwl",
+      "cloud_name": "D2_06原图直裁款_男头_大司命_1024x1024.png",
+      "local_file": "images/01-祈缘06微信情头/D2_06原图直裁款_男头_大司命_1024x1024.png",
+      "file_id": "1QI1QPmKGUUgoWOezjh_0PxbBh985X0Nb",
+      "bytes": 1266328,
+      "md5": "38047e74619cf1ab67862a7043d35194",
+      "web_view_link": "https://drive.google.com/file/d/1QI1QPmKGUUgoWOezjh_0PxbBh985X0Nb/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "duvet_avatars",
+      "parent_id": "1mRnU7IFtTsSOl6dbmQqgOHaGaXQsguM5",
+      "cloud_name": "00_女生原图_1比1无裁切方图_1024x1024.png",
+      "local_file": "images/02-奶杏被窝配对情头/00_女生原图_1比1无裁切方图_1024x1024.png",
+      "file_id": "1-zk7ugxsGx7vugCnfmX9Turg37-V91hG",
+      "bytes": 562259,
+      "md5": "0c2e7a5563fb94ce9ec8095f5ad09cd0",
+      "web_view_link": "https://drive.google.com/file/d/1-zk7ugxsGx7vugCnfmX9Turg37-V91hG/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "duvet_avatars",
+      "parent_id": "1mRnU7IFtTsSOl6dbmQqgOHaGaXQsguM5",
+      "cloud_name": "01_配对男头A_灰棕狼犬耳侧眸对称款_1024x1024.png",
+      "local_file": "images/02-奶杏被窝配对情头/01_配对男头A_灰棕狼犬耳侧眸对称款_1024x1024.png",
+      "file_id": "1fK-nblM1baRvQIiqiBjD1nltpT3VAKiD",
+      "bytes": 1183453,
+      "md5": "6de9dccca7619ae4163b368fca8babfc",
+      "web_view_link": "https://drive.google.com/file/d/1fK-nblM1baRvQIiqiBjD1nltpT3VAKiD/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "duvet_avatars",
+      "parent_id": "1mRnU7IFtTsSOl6dbmQqgOHaGaXQsguM5",
+      "cloud_name": "02_配对男头B_暖杏狐犬耳正脸温柔款_1024x1024.png",
+      "local_file": "images/02-奶杏被窝配对情头/02_配对男头B_暖杏狐犬耳正脸温柔款_1024x1024.png",
+      "file_id": "1vVty62baLrisIXr9bk-LOFVIDysuDxLm",
+      "bytes": 1256442,
+      "md5": "9bb78d6fdfe00e24a05831e4226a7776",
+      "web_view_link": "https://drive.google.com/file/d/1vVty62baLrisIXr9bk-LOFVIDysuDxLm/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "chat_backgrounds",
+      "parent_id": "1Lh6xma_TvTHNReBRgffAXerkgKt9F2Yv",
+      "cloud_name": "01_聊天背景_奶杏被窝双人探头贴贴_688x1536.png",
+      "local_file": "images/03-微信聊天背景-688x1536/01_聊天背景_奶杏被窝双人探头贴贴_688x1536.png",
+      "file_id": "1MXf-10EpIKpgc6EBpE9zGKV4bcguEU6S",
+      "bytes": 970490,
+      "md5": "82630594749c8ce597209eaf7ad0ffd2",
+      "web_view_link": "https://drive.google.com/file/d/1MXf-10EpIKpgc6EBpE9zGKV4bcguEU6S/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "chat_backgrounds",
+      "parent_id": "1Lh6xma_TvTHNReBRgffAXerkgKt9F2Yv",
+      "cloud_name": "02_聊天背景_晨光白纱窗裹被摸头杀_688x1536.png",
+      "local_file": "images/03-微信聊天背景-688x1536/02_聊天背景_晨光白纱窗裹被摸头杀_688x1536.png",
+      "file_id": "1Ev_gT7jtF4GsRDML6YgkayXjxO4EmgUt",
+      "bytes": 1236726,
+      "md5": "f46fc22341bf950682c8cb46a6b0c0d9",
+      "web_view_link": "https://drive.google.com/file/d/1Ev_gT7jtF4GsRDML6YgkayXjxO4EmgUt/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "chat_backgrounds",
+      "parent_id": "1Lh6xma_TvTHNReBRgffAXerkgKt9F2Yv",
+      "cloud_name": "03_聊天背景_祈缘06星云红线双心款_688x1536.png",
+      "local_file": "images/03-微信聊天背景-688x1536/03_聊天背景_祈缘06星云红线双心款_688x1536.png",
+      "file_id": "16K7v0gT0OnKP1A-m_Co7FA_NHrMpShPJ",
+      "bytes": 1619424,
+      "md5": "a1da4892319641d46f5d5a955654b899",
+      "web_view_link": "https://drive.google.com/file/d/16K7v0gT0OnKP1A-m_Co7FA_NHrMpShPJ/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    },
+    {
+      "section": "chat_backgrounds",
+      "parent_id": "1Lh6xma_TvTHNReBRgffAXerkgKt9F2Yv",
+      "cloud_name": "04_聊天背景_祈缘06柔雾浅底护眼版_688x1536.png",
+      "local_file": "images/03-微信聊天背景-688x1536/04_聊天背景_祈缘06柔雾浅底护眼版_688x1536.png",
+      "file_id": "1fL4L4oTC5pc2id0-EiRkcEFjjaZZaXcM",
+      "bytes": 1415940,
+      "md5": "746ca44c9696065c10eb2904660a6de0",
+      "web_view_link": "https://drive.google.com/file/d/1fL4L4oTC5pc2id0-EiRkcEFjjaZZaXcM/view?usp=drivesdk",
+      "verified_by": "fresh_list_files_post_upload"
+    }
+  ]
+}
