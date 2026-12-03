@@ -1,66 +1,72 @@
 {
   "delivery": "hok-couples-4k-pindou-013910",
   "generated": "2026-12-03",
+  "note": "4K channel fix + clear pindou diagrams",
   "files": [
     {
       "path": "00-总预览.jpg",
-      "md5": "2e1fc509e44d39555b07b5b40b67c1e3",
-      "size": 1111592
+      "md5": "5a77c56acacfdda78102b74f673ce40b",
+      "size": 1224602
     },
     {
       "path": "4k/01-少司缘x大司命-聆愿之祝x肃归之戈.jpg",
-      "md5": "f3b9a3f498e31adeef097b0db21904df",
-      "size": 1958436
+      "md5": "ef54bc338b77f83d6315b7f323751ae1",
+      "size": 1952647
     },
     {
       "path": "4k/02-朵莉亚x海诺-人鱼之歌x命运之引.jpg",
-      "md5": "14eb5bbb58fffc6cca5186f810ebd6b6",
-      "size": 2207622
+      "md5": "cd9b00eea99e21cdd7223d204a843427",
+      "size": 2219502
     },
     {
       "path": "4k/03-露娜x孙悟空-紫霞仙子x至尊宝.jpg",
-      "md5": "6d22d2802c84e667f25529c41a9255ef",
-      "size": 2154883
+      "md5": "f62afae8bfb048b572624e58eb954edf",
+      "size": 2132173
     },
     {
       "path": "4k/04-王昭君x李白-凤凰于飞x凤求凰.jpg",
-      "md5": "525cd3d90c4a6cc22d785e4ae4a7ad7f",
-      "size": 2133788
+      "md5": "d303170e93e66f623ff70bf84f77406a",
+      "size": 2147963
     },
     {
       "path": "4k/05-孙尚香x刘备-时之恋人.jpg",
-      "md5": "4c3ed95aa240b4c81ef5483f5b5ff167",
-      "size": 1509241
+      "md5": "84bf1946c122e0464210c03379280594",
+      "size": 1546627
     },
     {
       "path": "4k/06-花木兰x兰陵王-水晶猎龙者x暗隐猎兽者.jpg",
-      "md5": "9a946f37f35aaeaf1d8ae95f553ef490",
-      "size": 2217973
+      "md5": "7ad82cadd06d004b5d2da029b40c982f",
+      "size": 2231372
     },
     {
       "path": "4k/07-安琪拉x亚瑟-心灵骇客x心灵战警.jpg",
-      "md5": "2aaeaca37c2d6be32689236ddfbd0952",
-      "size": 2323998
+      "md5": "41505571a179051d6515905f1315e9b6",
+      "size": 2249667
     },
     {
       "path": "4k/08-瑶x云中君-遇见神鹿x纤云弄巧.jpg",
-      "md5": "48b5c85410796d2e4ea5418052f348b2",
-      "size": 2131403
+      "md5": "a09c94a100e57b07d27ba504bf951f1a",
+      "size": 2140496
     },
     {
       "path": "4k/09-大乔x孙策-挚爱花嫁x挚爱之约.jpg",
-      "md5": "71bf21e6a6652518c9b6bc95b644b427",
-      "size": 1848179
+      "md5": "90ee7fe15212ddeb49a23647d24c6b5c",
+      "size": 1875415
     },
     {
       "path": "4k/10-云缨x赵怀真-燎原之心x自在之心.jpg",
-      "md5": "f7dcdf2c4ea1fdb45dca39f757afe7f8",
-      "size": 1983630
+      "md5": "245e729aa4008caaa5aa07f53bf584df",
+      "size": 2011833
     },
     {
       "path": "README.md",
-      "md5": "2b01979720b65ec126f45ee5c5600449",
-      "size": 2482
+      "md5": "c38978abe045046b9bb57d4262180454",
+      "size": 3239
+    },
+    {
+      "path": "output-manifest.json",
+      "md5": "fdb20ae520e57a5b6079cc619a1b803c",
+      "size": 9842
     },
     {
       "path": "pindou/01-少司缘x大司命-聆愿之祝x肃归之戈.json",
@@ -69,18 +75,23 @@
     },
     {
       "path": "pindou/01-少司缘x大司命-聆愿之祝x肃归之戈_legend.png",
-      "md5": "cc5874eed100728289ef6d459e0924c8",
-      "size": 46819
+      "md5": "59fe1dc363f1435d7ff5f502d832d2f9",
+      "size": 70041
     },
     {
       "path": "pindou/01-少司缘x大司命-聆愿之祝x肃归之戈_pattern.png",
-      "md5": "ca2356b2a4b4ed7099b828a630301e7b",
-      "size": 355584
+      "md5": "fa82a823ee9d39ac66ad4f2d5e181584",
+      "size": 1021394
+    },
+    {
+      "path": "pindou/01-少司缘x大司命-聆愿之祝x肃归之戈_pattern_code.png",
+      "md5": "89b1ebfb306f9dbb5b64cf684f6b74c1",
+      "size": 570892
     },
     {
       "path": "pindou/01-少司缘x大司命-聆愿之祝x肃归之戈_preview.png",
-      "md5": "f417052042923985f877f3d694312651",
-      "size": 21112
+      "md5": "ba4409d5fe1b9712100ab72268e03b6c",
+      "size": 203519
     },
     {
       "path": "pindou/02-朵莉亚x海诺-人鱼之歌x命运之引.json",
@@ -89,18 +100,23 @@
     },
     {
       "path": "pindou/02-朵莉亚x海诺-人鱼之歌x命运之引_legend.png",
-      "md5": "a54c73fc41cae651be1afd3d49525a71",
-      "size": 35670
+      "md5": "395e8c18426857b81cd34f619b5ddb01",
+      "size": 59332
     },
     {
       "path": "pindou/02-朵莉亚x海诺-人鱼之歌x命运之引_pattern.png",
-      "md5": "ab08b64b25232163f4d7880b2909c26f",
-      "size": 323264
+      "md5": "d1fb5ca5da7ee92e5162a05ad77ce498",
+      "size": 936190
+    },
+    {
+      "path": "pindou/02-朵莉亚x海诺-人鱼之歌x命运之引_pattern_code.png",
+      "md5": "3b6c9dc435200a45bac1af9b5ad93540",
+      "size": 546860
     },
     {
       "path": "pindou/02-朵莉亚x海诺-人鱼之歌x命运之引_preview.png",
-      "md5": "f476c58219533a28a5087fef29a4fd2b",
-      "size": 20380
+      "md5": "d98e4a9343578a520ca95350076dee5e",
+      "size": 189228
     },
     {
       "path": "pindou/03-露娜x孙悟空-紫霞仙子x至尊宝.json",
@@ -109,18 +125,23 @@
     },
     {
       "path": "pindou/03-露娜x孙悟空-紫霞仙子x至尊宝_legend.png",
-      "md5": "e758f5624af01a17078a9dcee4d19770",
-      "size": 36713
+      "md5": "8a8574327b23611a5907d9272df63a77",
+      "size": 60039
     },
     {
       "path": "pindou/03-露娜x孙悟空-紫霞仙子x至尊宝_pattern.png",
-      "md5": "08abe22d82a3f17e4c84d0beb4ffce6d",
-      "size": 341975
+      "md5": "7a26b7420f7b28219bc8fe891f95adc9",
+      "size": 983868
+    },
+    {
+      "path": "pindou/03-露娜x孙悟空-紫霞仙子x至尊宝_pattern_code.png",
+      "md5": "5d15fba0e727d7601da00013191ff9d7",
+      "size": 611191
     },
     {
       "path": "pindou/03-露娜x孙悟空-紫霞仙子x至尊宝_preview.png",
-      "md5": "3325196c65d206633ac3a0dbd55b9cfe",
-      "size": 21234
+      "md5": "265eb09c02885bd22dd28c9a04d4edf0",
+      "size": 208893
     },
     {
       "path": "pindou/04-王昭君x李白-凤凰于飞x凤求凰.json",
@@ -129,18 +150,23 @@
     },
     {
       "path": "pindou/04-王昭君x李白-凤凰于飞x凤求凰_legend.png",
-      "md5": "aa28604b1575248d92e927ff658488b1",
-      "size": 53648
+      "md5": "65d9b089299937b4a8a46d7a054d9c5e",
+      "size": 74452
     },
     {
       "path": "pindou/04-王昭君x李白-凤凰于飞x凤求凰_pattern.png",
-      "md5": "eeba79b4c9770dd06cbeef2f519dde81",
-      "size": 417316
+      "md5": "a769946a7712a978c5ae5a3f69aac185",
+      "size": 1187607
+    },
+    {
+      "path": "pindou/04-王昭君x李白-凤凰于飞x凤求凰_pattern_code.png",
+      "md5": "ba1fd0e1195c13ef68554c949f006a5b",
+      "size": 658626
     },
     {
       "path": "pindou/04-王昭君x李白-凤凰于飞x凤求凰_preview.png",
-      "md5": "af1c2e391a3bf5ead1283e4d20b36e80",
-      "size": 22850
+      "md5": "535f7b8e02773cffe1bd94331c205bd4",
+      "size": 236920
     },
     {
       "path": "pindou/05-孙尚香x刘备-时之恋人.json",
@@ -149,18 +175,23 @@
     },
     {
       "path": "pindou/05-孙尚香x刘备-时之恋人_legend.png",
-      "md5": "550b2d1a3137cfbb9ed0341fddbf8f17",
-      "size": 48324
+      "md5": "2edb8260a3cc1c93570f673f2827d6f9",
+      "size": 72856
     },
     {
       "path": "pindou/05-孙尚香x刘备-时之恋人_pattern.png",
-      "md5": "48a6c8fda0875fe946b89476ff6e9432",
-      "size": 331359
+      "md5": "769d61281a07b5278fcf217760984d54",
+      "size": 956224
+    },
+    {
+      "path": "pindou/05-孙尚香x刘备-时之恋人_pattern_code.png",
+      "md5": "c199718c5d865e79e30a0ad6109e6a0b",
+      "size": 572736
     },
     {
       "path": "pindou/05-孙尚香x刘备-时之恋人_preview.png",
-      "md5": "d9b82591e1a90ca449b6e84454694278",
-      "size": 20801
+      "md5": "002734efe0e65764d5eced45a1bb4760",
+      "size": 192875
     },
     {
       "path": "pindou/06-花木兰x兰陵王-水晶猎龙者x暗隐猎兽者.json",
@@ -169,18 +200,23 @@
     },
     {
       "path": "pindou/06-花木兰x兰陵王-水晶猎龙者x暗隐猎兽者_legend.png",
-      "md5": "d04a5a24b7e0019f6462e7934c45ff72",
-      "size": 46991
+      "md5": "c7d2dd3b780b1f049bc14cd228f1373a",
+      "size": 70048
     },
     {
       "path": "pindou/06-花木兰x兰陵王-水晶猎龙者x暗隐猎兽者_pattern.png",
-      "md5": "3db9f67849760229a535baf9c75a5240",
-      "size": 439534
+      "md5": "6881804732ce912e576348144adc0048",
+      "size": 1275279
+    },
+    {
+      "path": "pindou/06-花木兰x兰陵王-水晶猎龙者x暗隐猎兽者_pattern_code.png",
+      "md5": "5a7f0c69b04d9f18c8aaddbf46466826",
+      "size": 716743
     },
     {
       "path": "pindou/06-花木兰x兰陵王-水晶猎龙者x暗隐猎兽者_preview.png",
-      "md5": "91afe334277239189caae68f333c72b8",
-      "size": 22471
+      "md5": "66bd022754f920e6aeaf248fa6db040b",
+      "size": 242352
     },
     {
       "path": "pindou/07-安琪拉x亚瑟-心灵骇客x心灵战警.json",
@@ -189,18 +225,23 @@
     },
     {
       "path": "pindou/07-安琪拉x亚瑟-心灵骇客x心灵战警_legend.png",
-      "md5": "cd52011f9aeccacf77e79e5853d812b1",
-      "size": 37416
+      "md5": "c0f8b47e410c01c90608aa6078f50c7e",
+      "size": 61353
     },
     {
       "path": "pindou/07-安琪拉x亚瑟-心灵骇客x心灵战警_pattern.png",
-      "md5": "9e3dbae88103ede7d0b0a794c5ca7c82",
-      "size": 343861
+      "md5": "43949fcd9e075369f0ecfd72b1710b08",
+      "size": 977852
+    },
+    {
+      "path": "pindou/07-安琪拉x亚瑟-心灵骇客x心灵战警_pattern_code.png",
+      "md5": "1b46929d03a874b79f487f8bce04a42c",
+      "size": 549345
     },
     {
       "path": "pindou/07-安琪拉x亚瑟-心灵骇客x心灵战警_preview.png",
-      "md5": "2432f8851b8ac1fb78ca74a5b69949d2",
-      "size": 20583
+      "md5": "1b7f5e451315c7154b626b14ab021903",
+      "size": 198446
     },
     {
       "path": "pindou/08-瑶x云中君-遇见神鹿x纤云弄巧.json",
@@ -209,18 +250,23 @@
     },
     {
       "path": "pindou/08-瑶x云中君-遇见神鹿x纤云弄巧_legend.png",
-      "md5": "660cc3f5670a05622e05609b5170f532",
-      "size": 44166
+      "md5": "6a1ceccced49160414e5f04856fbc7e0",
+      "size": 65403
     },
     {
       "path": "pindou/08-瑶x云中君-遇见神鹿x纤云弄巧_pattern.png",
-      "md5": "c2e7628f403cb0005ccaca270ec5453f",
-      "size": 379123
+      "md5": "fab0026e54bec118bfe91a85006f3ef3",
+      "size": 1077834
+    },
+    {
+      "path": "pindou/08-瑶x云中君-遇见神鹿x纤云弄巧_pattern_code.png",
+      "md5": "66e43f9876bce53507b8dadbc7a9b3bb",
+      "size": 634233
     },
     {
       "path": "pindou/08-瑶x云中君-遇见神鹿x纤云弄巧_preview.png",
-      "md5": "3190d16b9f66e86b8f7286d244e1ac8a",
-      "size": 22505
+      "md5": "c9f88975990e38a2331d86586504c4fd",
+      "size": 232972
     },
     {
       "path": "pindou/09-大乔x孙策-挚爱花嫁x挚爱之约.json",
@@ -229,18 +275,23 @@
     },
     {
       "path": "pindou/09-大乔x孙策-挚爱花嫁x挚爱之约_legend.png",
-      "md5": "bf5dcc6cf174c6bd59b684abae3a2e11",
-      "size": 40357
+      "md5": "6f02b8aee220572e1bab8c2e509e826d",
+      "size": 65792
     },
     {
       "path": "pindou/09-大乔x孙策-挚爱花嫁x挚爱之约_pattern.png",
-      "md5": "fe48fb0acd5d1d938aba8e49349ab2cd",
-      "size": 383647
+      "md5": "0ce25f57198e7ec0a79874edd8b59c83",
+      "size": 1115610
+    },
+    {
+      "path": "pindou/09-大乔x孙策-挚爱花嫁x挚爱之约_pattern_code.png",
+      "md5": "c0dae2b100b9190121efa53430eac04b",
+      "size": 658361
     },
     {
       "path": "pindou/09-大乔x孙策-挚爱花嫁x挚爱之约_preview.png",
-      "md5": "6d18b695b698c81e1f51d83985367508",
-      "size": 22229
+      "md5": "e8c95876ff43245a26382239b891195b",
+      "size": 241192
     },
     {
       "path": "pindou/10-云缨x赵怀真-燎原之心x自在之心.json",
@@ -249,18 +300,23 @@
     },
     {
       "path": "pindou/10-云缨x赵怀真-燎原之心x自在之心_legend.png",
-      "md5": "52cf398d6ffa0e37e712480c7708be61",
-      "size": 45364
+      "md5": "758c804f2d0c3357a5bf1b592e58ad29",
+      "size": 67067
     },
     {
       "path": "pindou/10-云缨x赵怀真-燎原之心x自在之心_pattern.png",
-      "md5": "ed087e94fe030c06cdb88ce85d6fab30",
-      "size": 372421
+      "md5": "adb2f4af806189a927bb70c4745f1e81",
+      "size": 1066830
+    },
+    {
+      "path": "pindou/10-云缨x赵怀真-燎原之心x自在之心_pattern_code.png",
+      "md5": "0f2e70583ce05e16ad349cde95f3761f",
+      "size": 612434
     },
     {
       "path": "pindou/10-云缨x赵怀真-燎原之心x自在之心_preview.png",
-      "md5": "c34c0682e728d7894cd86535c096fdb7",
-      "size": 22059
+      "md5": "ab707014789b7a12c7e7ef7f1f08f3eb",
+      "size": 223110
     },
     {
       "path": "source/01-少司缘x大司命-聆愿之祝x肃归之戈.jpg",
