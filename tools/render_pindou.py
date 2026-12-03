@@ -1,187 +1,135 @@
 #!/usr/bin/env python3
-"""Render perler-bead (拼豆) pattern outputs in the style of clear, printable
-Xiaohongshu-style bead diagrams.
+"""清晰简洁的拼豆图纸渲染器（小红书风格）。
 
-For each JSON produced by perler-pattern (grid of color codes + colors table),
-render four files (overwriting the originals in place):
+读取 perler_pattern.py 生成的 JSON，输出四张图：
+  _pattern.png      彩色大格图纸，每格填色并居中标注色号，粗黑网格
+  _pattern_code.png 黑白编号图，白底黑格，仅标色号（打印友好）
+  _preview.png      圆豆立体预览
+  _legend.png       色号图例（色块+色号+用量）
 
-  _pattern.png       color pattern with big cells + code labels (main diagram)
-  _pattern_code.png  black-and-white code diagram (white cells, black lines,
-                     codes only -- the classic printable bead chart)
-  _preview.png       3D-look bead preview (round beads with highlights)
-  _legend.png        color legend: code swatch + RGB + bead count
+设计目标：格子大、网格清晰、色号可读，人物轮廓干净。
 """
 import argparse
 import json
 import os
+import sys
 
 from PIL import Image, ImageDraw, ImageFont
 
-FONT = 'assets/fonts/cjk/NotoSansCJKsc-Regular.otf'
+GRID_LINE = (20, 20, 20)
+WHITE = (255, 255, 255)
 
 
-def load(json_path):
-    d = json.load(open(json_path))
-    grid = d['grid']           # list of rows, each row = list of color codes
-    colors = d['colors']       # code -> {rgb, name, count}
-    rows = len(grid)
-    cols = len(grid[0]) if rows else 0
-    return d, grid, colors, rows, cols
+def load_font(size):
+    for name in (
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    ):
+        if os.path.exists(name):
+            return ImageFont.truetype(name, size)
+    return ImageFont.load_default()
 
 
-def font(size):
-    return ImageFont.truetype(FONT, size)
+def draw_round_beads(grid, colors, cell, r_ratio=0.42, gap_c=2, gap_r=2):
+    """圆豆预览：每个格子画一个带高光的圆豆。"""
+    rows, cols = len(grid), len(grid[0])
+    cw, ch = cell - gap_c, cell - gap_r
+    r = min(cw, ch) * r_ratio
+    W, H = cols * cell, rows * cell
+    img = Image.new("RGB", (W, H), WHITE)
+    d = ImageDraw.Draw(img, "RGBA")
+    for y, row in enumerate(grid):
+        for x, code in enumerate(row):
+            if not code:
+                continue
+            rgb = tuple(colors[code]["rgb"])
+            cx = x * cell + cell // 2
+            cy = y * cell + cell // 2
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=rgb)
+            # 高光
+            hr = r * 0.32
+            d.ellipse([cx - r * 0.3, cy - r * 0.5, cx + hr, cy - r * 0.15],
+                      fill=tuple(min(255, c + 60) for c in rgb))
+    return img
 
 
-def text_color_for(rgb):
-    r, g, b = rgb
-    lum = 0.299 * r + 0.587 * g + 0.114 * b
-    return (255, 255, 255) if lum < 140 else (20, 20, 20)
+def draw_pattern(grid, colors, cell, mode):
+    """mode: 'color' 彩色图纸 | 'code' 黑白编号图"""
+    rows, cols = len(grid), len(grid[0])
+    W, H = cols * cell, rows * cell
+    img = Image.new("RGB", (W, H), WHITE)
+    d = ImageDraw.Draw(img)
+    # 字号根据格子大小自适应
+    fsize = max(10, int(cell * 0.42))
+    font = load_font(fsize)
+    for y, row in enumerate(grid):
+        for x, code in enumerate(row):
+            if not code:
+                continue
+            x0, y0 = x * cell, y * cell
+            if mode == "color":
+                rgb = tuple(colors[code]["rgb"])
+                d.rectangle([x0, y0, x0 + cell - 1, y0 + cell - 1], fill=rgb)
+            # 网格线（所有格子都画，保证结构清晰）
+            d.rectangle([x0, y0, x0 + cell - 1, y0 + cell - 1], outline=GRID_LINE, width=1)
+            # 色号居中
+            if len(code) <= 4:
+                tb = d.textbbox((0, 0), code, font=font)
+                tw, th = tb[2] - tb[0], tb[3] - tb[1]
+                d.text((x0 + (cell - tw) / 2 - tb[0], y0 + (cell - th) / 2 - tb[1]),
+                       code, fill=(255, 255, 255) if mode == "color" else (20, 20, 20), font=font)
+    return img
 
 
-def draw_code(draw, box, code, rgb, fnt):
-    """Draw a color code centered in a box, with stroke for readability."""
-    x0, y0, x1, y1 = box
-    tc = text_color_for(rgb)
-    bbox = draw.textbbox((0, 0), code, font=fnt)
-    tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
-    tx = x0 + (x1 - x0 - tw) / 2 - bbox[0]
-    ty = y0 + (y1 - y0 - th) / 2 - bbox[1]
-    draw.text((tx, ty), code, font=fnt, fill=tc,
-              stroke_width=max(1, fnt.size // 10), stroke_fill=tc)
-
-
-def render_pattern(grid, colors, rows, cols, out_path, title):
-    """Color diagram: big cells filled with color + code label, black grid."""
-    cell, line, pad, tpad = 44, 3, 48, 90
-    W = pad * 2 + cols * cell + (cols - 1) * line
-    H = tpad + rows * cell + (rows - 1) * line + pad
-    img = Image.new('RGB', (W, H), (250, 250, 250))
-    dr = ImageDraw.Draw(img)
-    f_title = font(34)
-    f_code = font(17)
-    dr.text((pad, 24), title, font=f_title, fill=(20, 20, 20))
-    info = f'{cols} 列 x {rows} 行 · 共 {sum(len(r) for r in grid)} 颗豆'
-    dr.text((pad, 62), info, font=font(20), fill=(90, 90, 90))
-    y = tpad
-    for r in grid:
-        x = pad
-        for code in r:
-            rgb = tuple(colors[code]['rgb'])
-            dr.rectangle([x, y, x + cell - 1, y + cell - 1], fill=rgb,
-                         outline=(20, 20, 20))
-            draw_code(dr, (x, y, x + cell, y + cell), code, rgb, f_code)
-            x += cell + line
-        y += cell + line
-    img.save(out_path)
-    return img.size
-
-
-def render_pattern_code(grid, colors, rows, cols, out_path, title):
-    """Black-and-white code diagram: white cells, black lines, codes only."""
-    cell, line, pad, tpad = 44, 3, 48, 90
-    W = pad * 2 + cols * cell + (cols - 1) * line
-    H = tpad + rows * cell + (rows - 1) * line + pad
-    img = Image.new('RGB', (W, H), (250, 250, 250))
-    dr = ImageDraw.Draw(img)
-    f_title = font(34)
-    dr.text((pad, 24), title, font=f_title, fill=(20, 20, 20))
-    info = f'黑白编号图 · {cols} 列 x {rows} 行 · 对照色号图使用'
-    dr.text((pad, 62), info, font=font(20), fill=(90, 90, 90))
-    y = tpad
-    f_code = font(17)
-    for r in grid:
-        x = pad
-        for code in r:
-            dr.rectangle([x, y, x + cell - 1, y + cell - 1],
-                         fill=(255, 255, 255), outline=(20, 20, 20))
-            draw_code(dr, (x, y, x + cell, y + cell), code, (255, 255, 255), f_code)
-            x += cell + line
-        y += cell + line
-    img.save(out_path)
-    return img.size
-
-
-def render_preview(grid, colors, rows, cols, out_path, title):
-    """Round-bead preview with highlights on a dark background."""
-    cell, pad, tpad = 20, 40, 80
-    W = pad * 2 + cols * cell
-    H = tpad + rows * cell + pad
-    img = Image.new('RGB', (W, H), (30, 32, 38))
-    dr = ImageDraw.Draw(img)
-    dr.text((pad, 20), title, font=font(30), fill=(240, 240, 240))
-    dr.text((pad, 56), '豆子成品效果模拟', font=font(18), fill=(160, 160, 170))
-    R = cell * 0.42
-    for j, r in enumerate(grid):
-        yc = tpad + j * cell + cell / 2
-        for i, code in enumerate(r):
-            rgb = tuple(colors[code]['rgb'])
-            xc = pad + i * cell + cell / 2
-            dr.ellipse([xc - R, yc - R, xc + R, yc + R],
-                       fill=rgb, outline=(0, 0, 0))
-            # highlight
-            hr = R * 0.32
-            dr.ellipse([xc - R * 0.38, yc - R * 0.42,
-                        xc - R * 0.38 + hr * 2, yc - R * 0.42 + hr * 2],
-                       fill=(255, 255, 255, 0))
-    img.save(out_path)
-    return img.size
-
-
-def render_legend(colors, out_path, title):
-    """Color legend: code swatch + RGB + bead count, sorted by code."""
-    items = sorted(colors.items(), key=lambda kv: kv[0])
-    cols_n = 4
-    swatch, gap, pad, tpad = 90, 24, 48, 120
-    f_code = font(22)
-    f_rgb = font(17)
-    row_h = swatch + 16
-    W = pad * 2 + cols_n * (swatch + 40) + (cols_n - 1) * gap
-    rows_n = (len(items) + cols_n - 1) // cols_n
-    H = tpad + rows_n * row_h + pad
-    img = Image.new('RGB', (W, H), (250, 250, 250))
-    dr = ImageDraw.Draw(img)
-    dr.text((pad, 28), title, font=font(34), fill=(20, 20, 20))
-    dr.text((pad, 68), f'共 {len(items)} 色 · 按色号排序', font=font(20),
-            fill=(90, 90, 90))
-    for idx, (code, info) in enumerate(items):
-        rr, cc = divmod(idx, cols_n)
-        x = pad + cc * (swatch + 40 + gap)
-        y = tpad + rr * row_h
-        rgb = tuple(info['rgb'])
-        dr.rectangle([x, y, x + swatch - 8, y + swatch - 8], fill=rgb,
-                     outline=(20, 20, 20))
-        draw_code(dr, (x, y, x + swatch, y + swatch), code, rgb, f_code)
-        dr.text((x + swatch + 8, y + 14), f'RGB {rgb[0]},{rgb[1]},{rgb[2]}',
-                font=f_rgb, fill=(40, 40, 40))
-        dr.text((x + swatch + 8, y + 44), f'{info["count"]} 颗',
-                font=f_rgb, fill=(90, 90, 90))
-    img.save(out_path)
-    return img.size
+def draw_legend(colors, cell=44):
+    items = sorted(colors.items(), key=lambda kv: kv[1]["count"], reverse=True)
+    total = sum(v["count"] for v in colors.values())
+    title_font = load_font(22)
+    body_font = load_font(18)
+    scratch = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+    label_w = max(scratch.textlength(f"{c}  {colors[c]['rgb']}", font=body_font) for c, _ in items)
+    count_w = max(scratch.textlength(f"{v['count']} 颗 ({v['count']/total*100:.1f}%)", font=body_font)
+                  for c, v in items)
+    W = int(24 + cell + 16 + label_w + 40 + count_w + 24)
+    H = 60 + (cell + 12) * len(items) + 20
+    img = Image.new("RGB", (W, H), WHITE)
+    d = ImageDraw.Draw(img)
+    d.text((24, 18), f"拼豆色号图例  |  共 {total} 颗", fill=(20, 20, 20), font=title_font)
+    y = 60
+    for code, v in items:
+        rgb = tuple(v["rgb"])
+        d.rectangle([24, y, 24 + cell, y + cell], fill=rgb, outline=(120, 120, 120))
+        d.text((24 + cell + 16, y + (cell - 20) // 2), f"{code}", fill=(20, 20, 20), font=body_font)
+        d.text((24 + cell + 16 + scratch.textlength(code, font=body_font) + 14,
+               y + (cell - 20) // 2),
+               f"{v['count']} 颗 ({v['count']/total*100:.1f}%)", fill=(90, 90, 90), font=body_font)
+        y += cell + 12
+    return img
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('json_path')
-    ap.add_argument('--out-dir', default=None,
-                    help='directory to write outputs (default: same as json)')
-    ap.add_argument('--title', default='')
+    ap.add_argument("json_path")
+    ap.add_argument("--cell", type=int, default=40, help="格子像素大小（默认 40，越大越清晰）")
+    ap.add_argument("--outdir", default=None)
     args = ap.parse_args()
-
+    with open(args.json_path, encoding="utf-8") as f:
+        data = json.load(f)
+    grid = data["grid"]
+    colors = data["colors"]
     base = os.path.splitext(os.path.basename(args.json_path))[0]
-    out_dir = args.out_dir or os.path.dirname(args.json_path)
-    title = args.title or os.path.basename(base)
+    outdir = args.outdir or os.path.dirname(os.path.abspath(args.json_path))
+    os.makedirs(outdir, exist_ok=True)
+    p = draw_pattern(grid, colors, args.cell, "color")
+    p.save(os.path.join(outdir, f"{base}_pattern.png"))
+    c = draw_pattern(grid, colors, args.cell, "code")
+    c.save(os.path.join(outdir, f"{base}_pattern_code.png"))
+    v = draw_round_beads(grid, colors, args.cell)
+    v.save(os.path.join(outdir, f"{base}_preview.png"))
+    l = draw_legend(colors)
+    l.save(os.path.join(outdir, f"{base}_legend.png"))
+    print(f"OK {base}: pattern {p.size}, code {c.size}, preview {v.size}, legend {l.size}")
 
-    d, grid, colors, rows, cols = load(args.json_path)
-    s1 = render_pattern(grid, colors, rows, cols,
-                        os.path.join(out_dir, base + '_pattern.png'), title)
-    s2 = render_pattern_code(grid, colors, rows, cols,
-                             os.path.join(out_dir, base + '_pattern_code.png'), title)
-    s3 = render_preview(grid, colors, rows, cols,
-                        os.path.join(out_dir, base + '_preview.png'), title)
-    s4 = render_legend(colors, os.path.join(out_dir, base + '_legend.png'), title)
-    print(f'{base}: pattern {s1} code {s2} preview {s3} legend {s4}')
 
-
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()
