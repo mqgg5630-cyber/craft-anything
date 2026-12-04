@@ -1,0 +1,117 @@
+{
+  "count": 10,
+  "source_identity": "需要复刻.jpg",
+  "source_style": "复刻成这种风格.jpg",
+  "couple": false,
+  "process": "10 new reference-conditioned AI images; native resolution retained",
+  "files": [
+    {
+      "file": "01-卷发日常.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "a0251943b4f7ce84c2628cd4fca116dd"
+    },
+    {
+      "file": "02-挥手你好.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "bb4c8aef9dd1ac5d5e297c31592582f8"
+    },
+    {
+      "file": "03-开心比耶.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "8e22aa2e8e67cd6d29ff9a8cbb0a0841"
+    },
+    {
+      "file": "04-委屈掉泪.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "0d850adabb311b9c62b069b51fea82d0"
+    },
+    {
+      "file": "05-气鼓鼓.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "9d1ff012655fa51cb9b28b53d91a9745"
+    },
+    {
+      "file": "06-困困揉眼.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "a84da76fa0dc8a6a46bcb5a66a82f14f"
+    },
+    {
+      "file": "07-惊讶捂嘴.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "a266f69953ed64b7a14cd2252a1c47f9"
+    },
+    {
+      "file": "08-托腮思考.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "1fd996cfe8febfb7598410e492a01b9f"
+    },
+    {
+      "file": "09-捧杯喝茶.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "885026a2c526b4ed3cf3bf6d3de449d7"
+    },
+    {
+      "file": "10-抱枕贴贴.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "b7db12557db228f0b1de42d8d0d4225b"
+    }
+  ],
+  "source_files": [
+    {
+      "name": "需要复刻.jpg",
+      "drive_id": "1rO8MwPegYwvy90YfaIP8qSkddPD_7EPe",
+      "size": [
+        1279,
+        1280
+      ],
+      "md5": "65b94611360c480802c6740861493407"
+    },
+    {
+      "name": "复刻成这种风格.jpg",
+      "drive_id": "1wTqrIY-X54fGITiFMYr954osDHIyvHUJ",
+      "size": [
+        1280,
+        1300
+      ],
+      "md5": "64c0de2a580aea084db643e329834d04"
+    }
+  ],
+  "size": [
+    1024,
+    1024
+  ],
+  "native_4k": false,
+  "background": "white paper texture; opaque, not transparent",
+  "review": "All10 viewed in overview; identity anchors preserved with minor generated hair/eye/line variations; pose-specific framing varies slightly. No numeric similarity claim.",
+  "cloud_folder": "19bbKYfX2evD56rnGUlNs96KELtsYwyuB"
+}

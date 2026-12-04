@@ -1,0 +1,32 @@
+{
+  "folder_id": "19bbKYfX2evD56rnGUlNs96KELtsYwyuB",
+  "method": "Fresh Drive search after blocked uploads; no next_page_token and incomplete_search=false; local MD5 compared",
+  "verified": 2,
+  "files": [
+    {
+      "file": "01-卷发日常.png",
+      "cloud_md5": "a0251943b4f7ce84c2628cd4fca116dd",
+      "match": true
+    },
+    {
+      "file": "02-挥手你好.png",
+      "cloud_md5": "bb4c8aef9dd1ac5d5e297c31592582f8",
+      "match": true
+    }
+  ],
+  "pending_images": [
+    "03-开心比耶.png",
+    "04-委屈掉泪.png",
+    "05-气鼓鼓.png",
+    "06-困困揉眼.png",
+    "07-惊讶捂嘴.png",
+    "08-托腮思考.png",
+    "09-捧杯喝茶.png",
+    "10-抱枕贴贴.png"
+  ],
+  "pending_extras": [
+    "00-十张总览.jpg",
+    "README-说明与清单.md"
+  ],
+  "status": "PARTIAL: all10 generated locally; only01/02 uploaded;03/04 rate-limited and not sent; stopped all subsequent uploads as instructed; may retry after at least15seconds in a later reply"
+}
