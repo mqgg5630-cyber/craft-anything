@@ -8,6 +8,7 @@ corpus/
 /dist/
 .DS_Store
 .claude/worktrees/
+.claude/skills/
 # Secrets and local settings (`cargo xtask secrets` refuses them too)
 .env
 .env.*
@@ -62,6 +63,10 @@ __pycache__/
 /deliveries/xiaowen-xiaogan-ip-4k-skills-and-assets/02-微信动态表情包GIF-240x240/
 /deliveries/xiaowen-xiaogan-ip-4k-skills-and-assets/03-小文小感多幕微动漫短片/
 /deliveries/xiaowen-xiaogan-ip-4k-skills-and-assets/04-Skills与下轮10张4K规划/*.zip
+
+/deliveries/xiaowen-xiaogan-10-couple-stickers/raw/
+/deliveries/xiaowen-xiaogan-10-couple-stickers/小文小感-10张新动作情侣对应表情包/*.png
+
 
 
 

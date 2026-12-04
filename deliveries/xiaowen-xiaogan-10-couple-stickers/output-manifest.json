@@ -1,0 +1,198 @@
+{
+  "project": "xiaowen-xiaogan-10-couple-stickers",
+  "title": "小文 × 小感 · 全新 10 张情侣对应静态表情包（5对呼应 · 1600×1600 统一规格）",
+  "installed_skills": [
+    "skills/xiaowen-xiaogan-tongkuan/SKILL.md",
+    "skills/fixed-ip-4k-sticker-pack/SKILL.md",
+    "skills/fixed-ip-4k-anime-video/SKILL.md"
+  ],
+  "reference_size_source": "小感*-body.png (1600x1600, 1:1)",
+  "uniform_resolution_px": [
+    1600,
+    1600
+  ],
+  "folder": "小文小感-10张新动作情侣对应表情包",
+  "count": 10,
+  "items": [
+    {
+      "id": "01",
+      "filename": "01-小文递草莓蛋糕.png",
+      "character": "小文（男）",
+      "pair": "第 1 对 · 甜蜜投喂呼应",
+      "action_description": "双手端草莓小蛋糕温柔递向右方",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 2267952,
+      "md5": "df68686b7a5f37e06b594702f5d6cb12"
+    },
+    {
+      "id": "02",
+      "filename": "02-小感握勺等投喂.png",
+      "character": "小感（女）",
+      "pair": "第 1 对 · 甜蜜投喂呼应",
+      "action_description": "举小银勺星星眼张嘴期待投喂",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 2509632,
+      "md5": "20674f4f1574ab7b4c45ffd974edb701"
+    },
+    {
+      "id": "03",
+      "filename": "03-小文举奶茶干杯.png",
+      "character": "小文（男）",
+      "pair": "第 2 对 · 奶茶干杯呼应",
+      "action_description": "举黑糖珍珠奶茶朝右侧碰杯干杯",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 2357321,
+      "md5": "fa53356eb655017e365b23f788772252"
+    },
+    {
+      "id": "04",
+      "filename": "04-小感捧奶昔吸溜.png",
+      "character": "小感（女）",
+      "pair": "第 2 对 · 奶茶干杯呼应",
+      "action_description": "双手捧草莓奶昔鼓起腮帮吸溜",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 2475613,
+      "md5": "412cbebe5c306132958c9af4cd4a94c2"
+    },
+    {
+      "id": "05",
+      "filename": "05-小文拿糖哄你.png",
+      "character": "小文（男）",
+      "pair": "第 3 对 · 宠溺哄好呼应",
+      "action_description": "手拿粉色水果糖伸手温柔安抚",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 2416960,
+      "md5": "915edc31b7422d7b1bbd73affcf62abe"
+    },
+    {
+      "id": "06",
+      "filename": "06-小感抱枕求安慰.png",
+      "character": "小感（女）",
+      "pair": "第 3 对 · 宠溺哄好呼应",
+      "action_description": "耷拉狐耳抱白云抱枕泪眼求哄",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 2496917,
+      "md5": "cd35bf3354d2c785d46097eb121fd2c9"
+    },
+    {
+      "id": "07",
+      "filename": "07-小文献玫瑰花束.png",
+      "character": "小文（男）",
+      "pair": "第 4 对 · 惊喜送花呼应",
+      "action_description": "脸红羞涩递出丝带玫瑰花束",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 2428562,
+      "md5": "80a6e13c3a43dd9754d2f4ff42f9d229"
+    },
+    {
+      "id": "08",
+      "filename": "08-小感合十星星眼.png",
+      "character": "小感（女）",
+      "pair": "第 4 对 · 惊喜送花呼应",
+      "action_description": "胸前双手合十闪烁星星眼惊喜",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 2561522,
+      "md5": "22d85856d1d00624ecd43626def331d8"
+    },
+    {
+      "id": "09",
+      "filename": "09-小文乖巧敬礼.png",
+      "character": "小文（男）",
+      "pair": "第 5 对 · 报备查岗呼应",
+      "action_description": "端正抬手至狐耳旁乖巧敬礼报告",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 2279731,
+      "md5": "8cbaf2f685c8ba746c1ea3f37bb4eb1c"
+    },
+    {
+      "id": "10",
+      "filename": "10-小感举放大镜盯.png",
+      "character": "小感（女）",
+      "pair": "第 5 对 · 报备查岗呼应",
+      "action_description": "举木柄圆放大镜俏皮好奇盯看",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 2582395,
+      "md5": "f5c8aa3ebe44012276146eb1c4dd673a"
+    }
+  ]
+}
