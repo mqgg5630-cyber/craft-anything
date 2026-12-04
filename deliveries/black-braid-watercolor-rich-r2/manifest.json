@@ -1,0 +1,95 @@
+{
+  "count": 10,
+  "couple": false,
+  "native_size": [
+    1024,
+    1024
+  ],
+  "process": "10 new AI images with both original references; style, large-head layout, sage leaves/coral hearts/panda/dots/ground wash background",
+  "files": [
+    {
+      "file": "01-双手比心.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "243cbcbec9466b7c12bbba0516d8529f"
+    },
+    {
+      "file": "02-点赞认可.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "98fd1e0b8f832553f86d4a24253e5a9d"
+    },
+    {
+      "file": "03-抱臂得意.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "f46fc32140668840a69f7c66bd27fdad"
+    },
+    {
+      "file": "04-捂脸害羞.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "6e5afdd571a8a62ec96c4166eb46e988"
+    },
+    {
+      "file": "05-双手合十.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "5a3b04224273909caaf4b99c00d9f896"
+    },
+    {
+      "file": "06-加油握拳.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "c19529cca0c2a1f31a17447e1789269a"
+    },
+    {
+      "file": "07-认真记笔记.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "9b25351b009f042f757fdfceab40f1cd"
+    },
+    {
+      "file": "08-开心吃饼干.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "105260305ed8a456964615bdeba18488"
+    },
+    {
+      "file": "09-打电话聊天.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "f5ff581a7556415cfd80be04d7a31c9a"
+    },
+    {
+      "file": "10-递出小礼物.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "md5": "13b231e7d56b5731719aa25df0d23548"
+    }
+  ],
+  "identity_source": "../black-braid-watercolor-stickers/source/需要复刻.jpg",
+  "style_layout_background_source": "../black-braid-watercolor-stickers/source/复刻成这种风格.jpg",
+  "cloud_folder": "1q8VB6gVVWXpvstbNUwSIUaoK3y1QzD7_",
+  "review": "All10 viewed together; leafy branch, peach hearts, small panda, scattered color dots and sage wash present throughout. Minor face/hair/eye variations remain. Single person, not couple; white paper base is opaque."
+}
