@@ -1,0 +1,21 @@
+skill 根目录：/home/user/craft-anything/.agents/skills/manman-ai-sticker
+
+[1/4] 运行环境
+  OK  Python                      3.11.2（/home/user/craft-anything/.venv/bin/python）
+  OK  numpy                       2.4.6
+  OK  Pillow                      13.0.0
+  --  scipy（可选）                   未安装，会自动走纯 numpy 实现，不影响结果
+
+[2/4] 文件完整性
+  OK  SKILL.md                    位于仓库根目录，frontmatter 含 name / description
+  OK  scripts/                    6 个脚本齐全
+  OK  references/                 6 篇规范文档
+
+[3/4] 中文字体（只影响品牌预览卡的标题）
+  --  中文字体                        未找到，预览卡标题可能显示方框；用 --font <字体文件> 指定，不影响 GIF
+
+[4/4] 生图后端
+  --  生图能力                        由 Agent 在运行时探测，本 skill 不绑定任何模型；没有内置能力时会给 A/B/C 备选
+
+结论：PASS —— 环境已就绪，可以直接说「用这张图帮我做一套动态表情包」。
+      想零成本验证脚本链路，见 README 的「零成本复现」一节。

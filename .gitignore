@@ -43,3 +43,6 @@ __pycache__/
 
 # Native PNGs retained locally; lossless WebP copies tracked to avoid duplicates.
 /deliveries/little-prince-4k-r7/masters/
+
+# Discarded local retouch experiment, not part of delivery
+/deliveries/xiaowen-xiaogan-static-r1/corrections/

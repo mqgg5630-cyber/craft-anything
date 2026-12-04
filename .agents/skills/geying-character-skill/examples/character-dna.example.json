@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "name": "Aster",
+  "identity_lock": {
+    "type": "human",
+    "age": "early twenties",
+    "face": "soft oval face, narrow chin, straight small nose",
+    "eyes": "wide-set almond-shaped dark gray eyes",
+    "hair": "short silver bob with blunt ends and a clean left side part",
+    "body": "slim build, slightly narrow shoulders, long legs",
+    "base_colors": ["silver", "deep navy", "cool gray"],
+    "signature": ["small crescent-shaped hair clip above the left temple"]
+  },
+  "controlled": {
+    "outfit": "deep navy utility jacket over a light gray inner layer",
+    "accessories": "crescent hair clip only",
+    "makeup": "minimal"
+  },
+  "free": {
+    "expression": "neutral and alert",
+    "pose": "relaxed standing",
+    "scene": "plain cool-gray studio",
+    "camera": "eye-level medium full shot",
+    "lighting": "soft neutral studio light"
+  }
+}

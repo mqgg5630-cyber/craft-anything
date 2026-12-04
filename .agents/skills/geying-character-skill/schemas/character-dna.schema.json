@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Geying Character DNA",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "locked": {
+      "type": "object"
+    },
+    "preferred": {
+      "type": "object"
+    },
+    "variables": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "locked",
+    "variables"
+  ]
+}

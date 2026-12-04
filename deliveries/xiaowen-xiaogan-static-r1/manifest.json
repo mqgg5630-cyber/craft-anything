@@ -1,0 +1,211 @@
+{
+  "count": 10,
+  "approved_without_material_accessory_issue": 9,
+  "pending": [
+    4
+  ],
+  "background": "opaque peach, NOT transparent",
+  "process": "10 new AI generations; contain with matching background; Lanczos exports not native4K",
+  "files": [
+    {
+      "file": "01-小文飞吻.png",
+      "pair": 1,
+      "character": "小文",
+      "native_size": [
+        1136,
+        944
+      ],
+      "chat_size": [
+        533,
+        442
+      ],
+      "export_4k": [
+        4096,
+        3397
+      ],
+      "md5": "f2d8da5dfd42600b68b8768a2e5810e9",
+      "md5_4k": "1406ac48580e0b1e115d26bd7ebf8bd2",
+      "review": "目视同IP可辨识；有轻微生成差异，非像素级相同"
+    },
+    {
+      "file": "02-小感飞吻.png",
+      "pair": 1,
+      "character": "小感",
+      "native_size": [
+        1024,
+        1024
+      ],
+      "chat_size": [
+        533,
+        442
+      ],
+      "export_4k": [
+        4096,
+        3397
+      ],
+      "md5": "03f51d9802a363d4243edbf879d7c8ea",
+      "md5_4k": "2af67555969377dc188aed739240f8d8",
+      "review": "目视同IP可辨识；有轻微生成差异，非像素级相同"
+    },
+    {
+      "file": "03-小文比心.png",
+      "pair": 2,
+      "character": "小文",
+      "native_size": [
+        1136,
+        944
+      ],
+      "chat_size": [
+        533,
+        442
+      ],
+      "export_4k": [
+        4096,
+        3397
+      ],
+      "md5": "3ceb982c4fccc271e6e23a62a539adfc",
+      "md5_4k": "a6f867bca0ffe7dc65b8e78f9a11a136",
+      "review": "目视同IP可辨识；有轻微生成差异，非像素级相同"
+    },
+    {
+      "file": "04-小感比心.png",
+      "pair": 2,
+      "character": "小感",
+      "native_size": [
+        1136,
+        944
+      ],
+      "chat_size": [
+        533,
+        442
+      ],
+      "export_4k": [
+        4096,
+        3397
+      ],
+      "md5": "0e0fd73029763f07dc32c76e0ae72bbc",
+      "md5_4k": "112899a505e5ddd5325e3f9b50250612",
+      "review": "待修：额外皇冠，不符合原IP"
+    },
+    {
+      "file": "05-小文挥手打招呼.png",
+      "pair": 3,
+      "character": "小文",
+      "native_size": [
+        1136,
+        944
+      ],
+      "chat_size": [
+        533,
+        442
+      ],
+      "export_4k": [
+        4096,
+        3397
+      ],
+      "md5": "76133e59a7e29c91d58b0d2ea6aa5580",
+      "md5_4k": "9dc635adb082ecba405b03991cc57998",
+      "review": "目视同IP可辨识；有轻微生成差异，非像素级相同"
+    },
+    {
+      "file": "06-小感挥手打招呼.png",
+      "pair": 3,
+      "character": "小感",
+      "native_size": [
+        1024,
+        1024
+      ],
+      "chat_size": [
+        533,
+        442
+      ],
+      "export_4k": [
+        4096,
+        3397
+      ],
+      "md5": "c4976b738555ad22e3bcf02735038b25",
+      "md5_4k": "f3bf732a87d14a1f2302763f556579b2",
+      "review": "目视同IP可辨识；有轻微生成差异，非像素级相同"
+    },
+    {
+      "file": "07-小文开心大笑.png",
+      "pair": 4,
+      "character": "小文",
+      "native_size": [
+        1136,
+        944
+      ],
+      "chat_size": [
+        533,
+        442
+      ],
+      "export_4k": [
+        4096,
+        3397
+      ],
+      "md5": "b51078922cea0490d25c2581f85b3044",
+      "md5_4k": "c6d5764be9ed11209aca87912912ac77",
+      "review": "目视同IP可辨识；有轻微生成差异，非像素级相同"
+    },
+    {
+      "file": "08-小感开心大笑.png",
+      "pair": 4,
+      "character": "小感",
+      "native_size": [
+        1024,
+        1024
+      ],
+      "chat_size": [
+        533,
+        442
+      ],
+      "export_4k": [
+        4096,
+        3397
+      ],
+      "md5": "8660ca77b47683afb5d8e752acf6e057",
+      "md5_4k": "67c8a7fe76590f48f1fd6cd4986e98e6",
+      "review": "目视同IP可辨识；有轻微生成差异，非像素级相同"
+    },
+    {
+      "file": "09-小文点头赞同.png",
+      "pair": 5,
+      "character": "小文",
+      "native_size": [
+        1136,
+        944
+      ],
+      "chat_size": [
+        533,
+        442
+      ],
+      "export_4k": [
+        4096,
+        3397
+      ],
+      "md5": "7d0b8d0d1e89d6c2f42376bdbe3ff1de",
+      "md5_4k": "69173235328272eb2ef133b3cee7a681",
+      "review": "目视同IP可辨识；有轻微生成差异，非像素级相同"
+    },
+    {
+      "file": "10-小感点头赞同.png",
+      "pair": 5,
+      "character": "小感",
+      "native_size": [
+        1136,
+        944
+      ],
+      "chat_size": [
+        533,
+        442
+      ],
+      "export_4k": [
+        4096,
+        3397
+      ],
+      "md5": "5727ad108dc2f61789bf94b038ebd583",
+      "md5_4k": "93d80ea18868927b81a36f913c5c0177",
+      "review": "目视同IP可辨识；有轻微生成差异，非像素级相同"
+    }
+  ]
+}

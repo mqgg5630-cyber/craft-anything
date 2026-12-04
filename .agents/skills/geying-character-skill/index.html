@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Geying Character — 为 AI 漫剧、动画和视频建立可复用的 Character DNA，让同一个角色穿过每一个镜头。">
+  <meta name="theme-color" content="#f7f6f3">
+  <title>Geying Character — AI 角色一致性系统</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="container nav">
+    <a class="brand" href="#">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>GEYING <small>/ CHARACTER</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#workflow">工作流</a>
+      <a href="#dna">Character DNA</a>
+      <a href="#composer">Prompt Composer</a>
+      <a class="nav-github" href="https://github.com/baicuya/geying-character-skill" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div>
+        <div class="eyebrow"><i></i> OPEN SOURCE · FROM GEYING STUDIO</div>
+        <h1>同一个角色，<span>穿过每一个镜头。</span></h1>
+        <p class="hero-copy">为 AI 漫剧、动画与视频建立可复用的 Character DNA。剧情、服装、情绪和光线可以变化，角色身份不漂移。</p>
+        <div class="actions">
+          <a class="btn dark" href="#compare">查看一致性效果 →</a>
+          <a class="btn" href="#composer">试用 Prompt Composer</a>
+        </div>
+        <div class="micro-proof">
+          <span><b>⌁</b> 100% 开源</span>
+          <span><b>◇</b> Agent Skill</span>
+          <span><b>↗</b> 与 Geying Studio 工作流兼容</span>
+        </div>
+      </div>
+
+      <div class="character-stage" aria-label="同一角色的四种镜头变化">
+        <div class="shot-grid">
+          <article class="shot">
+            <img src="assets/character-1.webp" alt="角色标准设定">
+            <div class="shot-caption"><span class="n">01 / CANONICAL</span><strong>角色设定</strong><em>Identity locked</em></div>
+          </article>
+          <article class="shot">
+            <img src="assets/character-2.webp" alt="角色情绪镜头">
+            <div class="shot-caption"><span class="n">02 / EXPRESSION</span><strong>情绪镜头</strong><em>Same identity</em></div>
+          </article>
+          <article class="shot">
+            <img src="assets/character-3.webp" alt="角色换装镜头">
+            <div class="shot-caption"><span class="n">03 / OUTFIT</span><strong>换装镜头</strong><em>Wardrobe changes</em></div>
+          </article>
+          <article class="shot">
+            <img src="assets/character-4.webp" alt="角色剧情关键帧">
+            <div class="shot-caption"><span class="n">04 / KEYFRAME</span><strong>剧情关键帧</strong><em>Story changes</em></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section" id="compare">
+      <div class="section-head">
+        <h2>角色漂移，还是<span>身份稳定？</span></h2>
+        <p>角色一致性不是“每一张都长得差不多”，而是允许剧情自由变化，同时把那些决定“这个人是谁”的特征锁住。</p>
+      </div>
+      <div class="compare">
+        <div class="compare-title">一眼看出 <b>Character DNA</b> 的价值</div>
+        <div class="compare-cols">
+          <div class="compare-col drift">
+            <div class="compare-label"><span class="dot-icon bad">×</span> 没有 Character DNA</div>
+            <div class="compare-desc">脸型、发型、年龄与气质会在连续镜头中逐渐漂移。</div>
+            <div class="thumbs">
+              <div><div class="thumb"><img src="assets/drift-1.webp" alt=""></div><div class="thumb-name">脸型变化</div></div>
+              <div><div class="thumb"><img src="assets/drift-2.webp" alt=""></div><div class="thumb-name">发型漂移</div></div>
+              <div><div class="thumb"><img src="assets/drift-3.webp" alt=""></div><div class="thumb-name">年龄变化</div></div>
+              <div><div class="thumb"><img src="assets/drift-4.webp" alt=""></div><div class="thumb-name">轮廓不一</div></div>
+              <div><div class="thumb"><img src="assets/drift-5.webp" alt=""></div><div class="thumb-name">风格漂移</div></div>
+            </div>
+          </div>
+          <div class="compare-col">
+            <div class="compare-label"><span class="dot-icon good">✓</span> 使用 Geying Character</div>
+            <div class="compare-desc">表情、角度、服装与光影变化，但身份锚点持续一致。</div>
+            <div class="thumbs">
+              <div><div class="thumb"><img src="assets/stable-1.webp" alt=""></div><div class="thumb-name">不同表情</div></div>
+              <div><div class="thumb"><img src="assets/stable-2.webp" alt=""></div><div class="thumb-name">不同角度</div></div>
+              <div><div class="thumb"><img src="assets/stable-3.webp" alt=""></div><div class="thumb-name">换装造型</div></div>
+              <div><div class="thumb"><img src="assets/stable-4.webp" alt=""></div><div class="thumb-name">不同场景</div></div>
+              <div><div class="thumb"><img src="assets/stable-5.webp" alt=""></div><div class="thumb-name">光影变化</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section" id="dna">
+      <div class="dna-layout">
+        <div class="dna-copy">
+          <div class="eyebrow"><i></i> CHARACTER DNA</div>
+          <h2>锁住“是谁”，<span>释放“发生什么”。</span></h2>
+          <p>Geying Character 将角色拆成稳定身份锚点与可变化叙事层。把三视图、表情、服装、场景和关键帧都建立在同一份角色 DNA 上。</p>
+          <div class="feature-list">
+            <div class="feature"><b>身份锚定</b><small>脸型、五官比例、年龄与签名特征。</small></div>
+            <div class="feature"><b>三视图设定</b><small>正面 / 侧面 / 背面保持结构一致。</small></div>
+            <div class="feature"><b>表情与动作</b><small>允许情绪改变，不让五官重新设计。</small></div>
+            <div class="feature"><b>服装与造型</b><small>换装仍保留人物身份与核心识别点。</small></div>
+            <div class="feature"><b>场景关键帧</b><small>不同环境、机位与光线下保持稳定。</small></div>
+            <div class="feature"><b>视频连续性</b><small>把一致性提示直接带入图生视频流程。</small></div>
+          </div>
+        </div>
+
+        <div class="dna-card">
+          <div class="dna-card-head"><strong>Canonical Character DNA</strong><span class="status">● LOCKED</span></div>
+          <div class="dna-visual">
+            <div class="dna-avatar"><img src="assets/character-avatar.webp" alt="Canonical character"></div>
+            <div class="dna-fields">
+              <div class="dna-field"><small>Face</small><b>soft oval · narrow chin · consistent facial ratio</b></div>
+              <div class="dna-field"><small>Eyes</small><b>violet-grey · almond · stable spacing</b></div>
+              <div class="dna-field"><small>Hair</small><b>long black waves · straight fringe</b></div>
+              <div class="dna-field"><small>Signature</small><b>small violet hair ornament · left side</b></div>
+              <div class="dna-field"><small>Age</small><b>young adult · unchanged across shots</b></div>
+              <div class="dna-field"><small>Variable</small><b>expression · outfit · pose · lighting · scene</b></div>
+            </div>
+          </div>
+          <div class="dna-locks">
+            <span class="lock">facial geometry</span><span class="lock">hair silhouette</span><span class="lock">signature detail</span><span class="lock">age</span><span class="lock">identity</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section" id="workflow">
+      <div class="workflow">
+        <div class="workflow-top">
+          <h2>从角色设定，到视频关键帧。</h2>
+          <p>不是单张图片的“好看”，而是把一个角色变成可长期复用的生产资产。</p>
+        </div>
+        <div class="steps">
+          <article class="step"><span class="num">01 / BRIEF</span><h3>读取角色设定</h3><p>从剧本、人物小传或参考图提取身份特征。</p></article>
+          <article class="step"><span class="num">02 / DNA</span><h3>建立 Character DNA</h3><p>区分必须锁定的身份锚点与允许变化的叙事层。</p></article>
+          <article class="step"><span class="num">03 / ASSETS</span><h3>生成角色资产</h3><p>三视图、头像、表情、动作、服装与风格参考。</p></article>
+          <article class="step"><span class="num">04 / SHOTS</span><h3>生成分镜关键帧</h3><p>把 DNA 注入不同场景、镜头、情绪与动作。</p></article>
+          <article class="step"><span class="num">05 / VIDEO</span><h3>进入视频生成</h3><p>输出稳定提示词与参考建议，减少跨镜头换脸。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section" id="composer">
+      <div class="composer-wrap">
+        <div class="composer-intro">
+          <div class="eyebrow"><i></i> PROMPT COMPOSER</div>
+          <h2>把 Character DNA，<span>带进每个镜头。</span></h2>
+          <p>这是一个完全在浏览器本地运行的轻量工具。输入角色身份和当前镜头变化，生成一段更适合保持人物连续性的提示词。</p>
+        </div>
+        <div class="composer">
+          <div class="composer-head"><b>Character Continuity Prompt</b><span>LOCAL · NO SERVER</span></div>
+          <div class="form-grid">
+            <div class="field full"><label>Identity / 角色 DNA</label><textarea id="identity">Young woman, soft oval face, narrow chin, violet-grey almond eyes, long black wavy hair with straight fringe, small violet ornament on the left side.</textarea></div>
+            <div class="field"><label>Expression / 表情</label><input id="expression" value="calm, slightly determined"></div>
+            <div class="field"><label>Outfit / 服装</label><input id="outfit" value="black modern jacket, minimal accessories"></div>
+            <div class="field"><label>Shot / 镜头</label><select id="shot"><option>medium close-up, 3/4 angle</option><option>full body, front</option><option>close-up, profile</option><option>cinematic wide shot</option></select></div>
+            <div class="field"><label>Action / 动作</label><input id="action" value="turning back toward camera"></div>
+            <div class="field full"><label>Scene / 场景</label><input id="scene" value="rainy city street at night, soft neon reflections"></div>
+          </div>
+          <div class="output"><small>Generated prompt</small><button class="copy-btn" id="copyPrompt">复制</button><span id="promptOutput"></span></div>
+          <div class="composer-actions"><button class="btn purple" id="generatePrompt">重新生成 Prompt</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="oss">
+        <div>
+          <div class="eyebrow"><i></i> OPEN SOURCE</div>
+          <h2>开源、可复用、<span>即装即用。</span></h2>
+          <p>Geying Character 是 Geying Studio 的开源 Agent Skill。Skill 与网站都不依赖后台服务，可直接从 GitHub 安装或 Fork。</p>
+          <div class="actions" style="margin-top:22px">
+            <a class="btn dark" href="https://github.com/baicuya/geying-character-skill" target="_blank" rel="noreferrer">GitHub 仓库 ↗</a>
+            <a class="btn" href="https://geying.net/" target="_blank" rel="noreferrer">Geying Studio ↗</a>
+          </div>
+        </div>
+        <div class="install">
+          <div class="install-label">Install skill</div>
+          <div class="install-row"><code>npx skills@latest add baicuya/geying-character-skill</code><button id="copyInstall">复制</button></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <div>© 2026 Geying Studio · Geying Character · MIT License</div>
+    <div class="footer-links">
+      <a href="https://github.com/baicuya/geying-character-skill/blob/main/SKILL.md">SKILL.md</a>
+      <a href="https://github.com/baicuya/geying-character-skill">GitHub</a>
+      <a href="https://geying.net/">geying.net</a>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
