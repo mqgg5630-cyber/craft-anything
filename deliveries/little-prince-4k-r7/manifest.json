@@ -1,0 +1,156 @@
+{
+  "new_paintings": 10,
+  "native_4k": false,
+  "reference_ratio": [
+    905,
+    2048
+  ],
+  "output_size": [
+    1810,
+    4096
+  ],
+  "files": [
+    {
+      "file": "images/01-星光是你.png",
+      "quote": "星光是你",
+      "native_size": [
+        688,
+        1552
+      ],
+      "export_size": [
+        1810,
+        4096
+      ],
+      "method": "center aspect fit + Pillow Lanczos resampling; not native 4K; Chinese text rendered at export size",
+      "md5": "5c4f24c767fbda1fdc6638d90c7a4469"
+    },
+    {
+      "file": "images/02-月下有你.png",
+      "quote": "月下有你",
+      "native_size": [
+        688,
+        1552
+      ],
+      "export_size": [
+        1810,
+        4096
+      ],
+      "method": "center aspect fit + Pillow Lanczos resampling; not native 4K; Chinese text rendered at export size",
+      "md5": "ed81b0e2557db0fd4cefd5cda6bb7cf5"
+    },
+    {
+      "file": "images/03-与你同游.png",
+      "quote": "与你同游",
+      "native_size": [
+        688,
+        1552
+      ],
+      "export_size": [
+        1810,
+        4096
+      ],
+      "method": "center aspect fit + Pillow Lanczos resampling; not native 4K; Chinese text rendered at export size",
+      "md5": "05d8e5a471fafd2943a76e39d3f5ec4b"
+    },
+    {
+      "file": "images/04-梦里相拥.png",
+      "quote": "梦里相拥",
+      "native_size": [
+        688,
+        1552
+      ],
+      "export_size": [
+        1810,
+        4096
+      ],
+      "method": "center aspect fit + Pillow Lanczos resampling; not native 4K; Chinese text rendered at export size",
+      "md5": "b2e094c49b754453f07c6b1f0ca25c6b"
+    },
+    {
+      "file": "images/05-偏爱予你.png",
+      "quote": "偏爱予你",
+      "native_size": [
+        688,
+        1552
+      ],
+      "export_size": [
+        1810,
+        4096
+      ],
+      "method": "center aspect fit + Pillow Lanczos resampling; not native 4K; Chinese text rendered at export size",
+      "md5": "c8c62aaf050d77dfb0068c7261c4fc4b"
+    },
+    {
+      "file": "images/06-暮色共你.png",
+      "quote": "暮色共你",
+      "native_size": [
+        688,
+        1552
+      ],
+      "export_size": [
+        1810,
+        4096
+      ],
+      "method": "center aspect fit + Pillow Lanczos resampling; not native 4K; Chinese text rendered at export size",
+      "md5": "773ac98e14634506a0da230446dc4b93"
+    },
+    {
+      "file": "images/07-一眼心动.png",
+      "quote": "一眼心动",
+      "native_size": [
+        688,
+        1552
+      ],
+      "export_size": [
+        1810,
+        4096
+      ],
+      "method": "center aspect fit + Pillow Lanczos resampling; not native 4K; Chinese text rendered at export size",
+      "md5": "21fada83a8d49cafa4d234547c262e55"
+    },
+    {
+      "file": "images/08-晨光与你.png",
+      "quote": "晨光与你",
+      "native_size": [
+        688,
+        1552
+      ],
+      "export_size": [
+        1810,
+        4096
+      ],
+      "method": "center aspect fit + Pillow Lanczos resampling; not native 4K; Chinese text rendered at export size",
+      "md5": "6d446343a8d836012ab66e36b92b6dfc"
+    },
+    {
+      "file": "images/09-相拥岁月.png",
+      "quote": "相拥岁月",
+      "native_size": [
+        688,
+        1552
+      ],
+      "export_size": [
+        1810,
+        4096
+      ],
+      "method": "center aspect fit + Pillow Lanczos resampling; not native 4K; Chinese text rendered at export size",
+      "md5": "79c69cd073c45bd3760336da1ab39c4c"
+    },
+    {
+      "file": "images/10-一路有你.png",
+      "quote": "一路有你",
+      "native_size": [
+        688,
+        1552
+      ],
+      "export_size": [
+        1810,
+        4096
+      ],
+      "method": "center aspect fit + Pillow Lanczos resampling; not native 4K; Chinese text rendered at export size",
+      "md5": "9afd963ece67cb6208dbffa2faa98490"
+    }
+  ],
+  "native_archive": "native-archive/01.webp through 10.webp; lossless pixel-identical WebP copies of original PNG masters",
+  "cloud_folder": "https://drive.google.com/drive/folders/1_288YuczSp7PQJhgF8mwdg8UubEb4icw"
+}

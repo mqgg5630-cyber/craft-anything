@@ -40,3 +40,6 @@ __pycache__/
 /deliveries/sakura-native-suite-v3/images/
 
 /deliveries/tom-one-input-suite/images/
+
+# Native PNGs retained locally; lossless WebP copies tracked to avoid duplicates.
+/deliveries/little-prince-4k-r7/masters/

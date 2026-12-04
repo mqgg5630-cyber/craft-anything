@@ -1,0 +1,72 @@
+{
+  "folder_id": "1_288YuczSp7PQJhgF8mwdg8UubEb4icw",
+  "method": "Fresh Drive search after all uploads; next_page_token null; incomplete_search false; 13 cloud MD5 values compared to local bytes",
+  "verified": 13,
+  "files": [
+    {
+      "local": "images/01-星光是你.png",
+      "cloud_md5": "5c4f24c767fbda1fdc6638d90c7a4469",
+      "match": true
+    },
+    {
+      "local": "images/02-月下有你.png",
+      "cloud_md5": "ed81b0e2557db0fd4cefd5cda6bb7cf5",
+      "match": true
+    },
+    {
+      "local": "images/03-与你同游.png",
+      "cloud_md5": "05d8e5a471fafd2943a76e39d3f5ec4b",
+      "match": true
+    },
+    {
+      "local": "images/04-梦里相拥.png",
+      "cloud_md5": "b2e094c49b754453f07c6b1f0ca25c6b",
+      "match": true
+    },
+    {
+      "local": "images/05-偏爱予你.png",
+      "cloud_md5": "c8c62aaf050d77dfb0068c7261c4fc4b",
+      "match": true
+    },
+    {
+      "local": "images/06-暮色共你.png",
+      "cloud_md5": "773ac98e14634506a0da230446dc4b93",
+      "match": true
+    },
+    {
+      "local": "images/07-一眼心动.png",
+      "cloud_md5": "21fada83a8d49cafa4d234547c262e55",
+      "match": true
+    },
+    {
+      "local": "images/08-晨光与你.png",
+      "cloud_md5": "6d446343a8d836012ab66e36b92b6dfc",
+      "match": true
+    },
+    {
+      "local": "images/09-相拥岁月.png",
+      "cloud_md5": "79c69cd073c45bd3760336da1ab39c4c",
+      "match": true
+    },
+    {
+      "local": "images/10-一路有你.png",
+      "cloud_md5": "9afd963ece67cb6208dbffa2faa98490",
+      "match": true
+    },
+    {
+      "local": "00-十张总览.jpg",
+      "cloud_md5": "f73affb5e035a6a70866ceb80211f214",
+      "match": true
+    },
+    {
+      "local": "manifest.json",
+      "cloud_md5": "4cb47075a1e6f70bf14e42925f6eee1f",
+      "match": true
+    },
+    {
+      "local": "README.md",
+      "cloud_md5": "da3a407622a294bd344323a1a3e57d35",
+      "match": true
+    }
+  ]
+}
