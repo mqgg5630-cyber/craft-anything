@@ -1,0 +1,136 @@
+{
+  "count": 10,
+  "backend": "RealESR-AnimeVideo-v3_x4_ONNX",
+  "items": [
+    {
+      "file": "01.png",
+      "native_size": [
+        688,
+        1552
+      ],
+      "master_4k_size": [
+        1810,
+        4096
+      ],
+      "backend": "RealESR-AnimeVideo-v3_x4_ONNX",
+      "md5": "3d5c7858ebf4d8b15842e63a30ee15f7"
+    },
+    {
+      "file": "02.png",
+      "native_size": [
+        688,
+        1552
+      ],
+      "master_4k_size": [
+        1810,
+        4096
+      ],
+      "backend": "RealESR-AnimeVideo-v3_x4_ONNX",
+      "md5": "10a94e8b1b479dd1c4befb6755c9c20c"
+    },
+    {
+      "file": "03.png",
+      "native_size": [
+        688,
+        1552
+      ],
+      "master_4k_size": [
+        1810,
+        4096
+      ],
+      "backend": "RealESR-AnimeVideo-v3_x4_ONNX",
+      "md5": "026298cde4ed2adf6ac284917716e7c1"
+    },
+    {
+      "file": "04.png",
+      "native_size": [
+        688,
+        1552
+      ],
+      "master_4k_size": [
+        1810,
+        4096
+      ],
+      "backend": "RealESR-AnimeVideo-v3_x4_ONNX",
+      "md5": "e9c14cdbb6f3cc8f62ed05151c987974"
+    },
+    {
+      "file": "05.png",
+      "native_size": [
+        688,
+        1552
+      ],
+      "master_4k_size": [
+        1810,
+        4096
+      ],
+      "backend": "RealESR-AnimeVideo-v3_x4_ONNX",
+      "md5": "7c11532ca9c07b0202cadd5536df1120"
+    },
+    {
+      "file": "06.png",
+      "native_size": [
+        688,
+        1552
+      ],
+      "master_4k_size": [
+        1810,
+        4096
+      ],
+      "backend": "RealESR-AnimeVideo-v3_x4_ONNX",
+      "md5": "f53cbd91ad53b4c80679a5f251049da7"
+    },
+    {
+      "file": "07.png",
+      "native_size": [
+        688,
+        1552
+      ],
+      "master_4k_size": [
+        1810,
+        4096
+      ],
+      "backend": "RealESR-AnimeVideo-v3_x4_ONNX",
+      "md5": "ac6f4d8968a6fd297b57c99a4fac1792"
+    },
+    {
+      "file": "08.png",
+      "native_size": [
+        688,
+        1552
+      ],
+      "master_4k_size": [
+        1810,
+        4096
+      ],
+      "backend": "RealESR-AnimeVideo-v3_x4_ONNX",
+      "md5": "4c9ba57a5bdb39581c5784e720a990eb"
+    },
+    {
+      "file": "09.png",
+      "native_size": [
+        688,
+        1552
+      ],
+      "master_4k_size": [
+        1810,
+        4096
+      ],
+      "backend": "RealESR-AnimeVideo-v3_x4_ONNX",
+      "md5": "a8a9bb2fd9e38eae2829919a1a417ba1"
+    },
+    {
+      "file": "10.png",
+      "native_size": [
+        688,
+        1552
+      ],
+      "master_4k_size": [
+        1810,
+        4096
+      ],
+      "backend": "RealESR-AnimeVideo-v3_x4_ONNX",
+      "md5": "59d25380918e2414ecdd398017580810"
+    }
+  ]
+}

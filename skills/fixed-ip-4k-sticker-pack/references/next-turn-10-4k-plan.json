@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "plan_name": "xiaowen-xiaogan-next-turn-10-4k",
+  "description": "下一轮 10 张 generate_image 额度专用：小文 ♥ 小感 固定 IP 多场景真 4K 贴纸 + 4K 漫剧分镜生成清单（图上严禁出现任何文字）",
+  "budget_images": 10,
+  "post_processing": {
+    "stickers_01_to_08": "RealESR-AnimeVideo-v3 4x neural upscale -> 2048x2048 RGBA transparent die-cut PNG + 240x240 WeChat dynamic GIF",
+    "anime_scenes_09_to_10": "RealESR-AnimeVideo-v3 4x neural upscale -> 1810x4096 True 4K vertical anime episode keyframes (matching couple-wallpaper.jpg 905:2048 ratio)"
+  },
+  "jobs": [
+    {
+      "id": "01",
+      "name": "双人共享草莓奶茶贴贴",
+      "kind": "couple_multi_scene_sticker_4k",
+      "refs": ["source/xiaowen.jpg", "source/xiaogan.jpg", "source/couple-wallpaper.jpg"],
+      "target_master_size": [2048, 2048],
+      "prompt": "Single standalone cute chibi 2D soft pastel watercolor anime die-cut sticker on solid clean pale cream background (#FDF4EC), thick crisp white sticker border around the characters, ABSOLUTELY NO TEXT, NO LETTERS, NO SPEECH BUBBLES. Two fox-ear couple characters from the reference images: on the left, boy Xiaowen (fluffy messy ash-brown short hair, orange-tipped white inner-fluff fox ears, gentle grey-blue eyes, white hoodie); on the right, girl Xiaogan (soft golden-blonde long hair with airy bangs, white-and-orange fox ears, big warm light-amber eyes, rosy cheeks, cream hoodie). Both holding one oversized pastel pink strawberry bubble tea cup together with two straws, cheeks squished happily together sipping boba. Crisp 5-finger hands, delicate watercolor shading."
+    },
+    {
+      "id": "02",
+      "name": "双人背后熊抱举高高转圈",
+      "kind": "couple_multi_scene_sticker_4k",
+      "refs": ["source/xiaowen.jpg", "source/xiaogan.jpg", "source/couple-wallpaper.jpg"],
+      "target_master_size": [2048, 2048],
+      "prompt": "Single standalone cute chibi 2D soft pastel watercolor anime die-cut sticker on solid clean pale cream background (#FDF4EC), thick crisp white sticker border, ABSOLUTELY NO TEXT OR SYMBOLS WITH LETTERS. Boy Xiaowen (messy ash-brown hair, orange-and-white fox ears, grey-blue eyes, cosy cream sweater) hugging girl Xiaogan (golden-blonde long hair with airy bangs, white-and-orange fox ears, bright happy smile) warmly from behind, wrapping both arms around her waist while both fox ears perk up joyfully with tiny pastel watercolor hearts floating beside them."
+    },
+    {
+      "id": "03",
+      "name": "双人裹同一条红围巾捧热可可",
+      "kind": "couple_multi_scene_sticker_4k",
+      "refs": ["source/xiaowen.jpg", "source/xiaogan.jpg", "source/couple-wallpaper.jpg"],
+      "target_master_size": [2048, 2048],
+      "prompt": "Single standalone cute chibi 2D soft pastel watercolor anime die-cut sticker on solid clean pale cream background (#FDF4EC), thick crisp white sticker border, ABSOLUTELY NO TEXT. Winter cosy scene: boy Xiaowen (messy ash-brown short hair, orange-white fox ears, grey-blue eyes) and girl Xiaogan (golden-blonde long hair with airy bangs, white-orange fox ears) wrapped side-by-side inside the same long fluffy pastel-coral knit scarf, each holding a warm mug of hot cocoa with tiny steam curls and rosy winter blushes."
+    },
+    {
+      "id": "04",
+      "name": "双人委屈抱抱摸头哄好",
+      "kind": "couple_multi_scene_sticker_4k",
+      "refs": ["source/xiaowen.jpg", "source/xiaogan.jpg", "source/couple-wallpaper.jpg"],
+      "target_master_size": [2048, 2048],
+      "prompt": "Single standalone cute chibi 2D soft pastel watercolor anime die-cut sticker on solid clean pale cream background (#FDF4EC), thick crisp white sticker border, ABSOLUTELY NO TEXT. Girl Xiaogan (golden-blonde long hair, white-orange drooping fox ears, misty cute pouty eyes) burying her face into boy Xiaowen's chest, while Xiaowen (messy ash-brown short hair, orange-white fox ears, gentle doting grey-blue eyes) hugs her and gently pats the top of her head to comfort her."
+    },
+    {
+      "id": "05",
+      "name": "双人联机打游戏赢啦击掌",
+      "kind": "couple_multi_scene_sticker_4k",
+      "refs": ["source/xiaowen.jpg", "source/xiaogan.jpg", "source/couple-wallpaper.jpg"],
+      "target_master_size": [2048, 2048],
+      "prompt": "Single standalone cute chibi 2D soft pastel watercolor anime die-cut sticker on solid clean pale cream background (#FDF4EC), thick crisp white sticker border, ABSOLUTELY NO TEXT. Boy Xiaowen (ash-brown messy hair, orange-white fox ears) and girl Xiaogan (golden-blonde long hair with airy bangs, white-orange fox ears) sitting side-by-side holding cute pastel handheld game controllers and giving each other an excited high-five with sparkling eyes."
+    },
+    {
+      "id": "06",
+      "name": "小文比心-body",
+      "kind": "xiaowen_upper_body_sticker_4k",
+      "refs": ["source/xiaowen.jpg", "source/小感比心-body.png"],
+      "target_master_size": [2048, 2048],
+      "prompt": "Single standalone cute chibi 2D soft pastel watercolor anime upper-body die-cut sticker on solid clean pale cream background (#FDF4EC), thick crisp white sticker border, matching the exact chibi proportion and watercolor lineart style of the second reference image, ABSOLUTELY NO TEXT. Boy Xiaowen from the first reference image (fluffy messy ash-brown short hair, orange-and-white fox ears, gentle grey-blue eyes, soft blush, cream hoodie) making a sweet two-hand heart gesture in front of his chest with a warm smile. Accurate 5 fingers on each hand."
+    },
+    {
+      "id": "07",
+      "name": "小文宠溺摸头招呼-body",
+      "kind": "xiaowen_upper_body_sticker_4k",
+      "refs": ["source/xiaowen.jpg", "source/小感挥手打招呼-body.png"],
+      "target_master_size": [2048, 2048],
+      "prompt": "Single standalone cute chibi 2D soft pastel watercolor anime upper-body die-cut sticker on solid clean pale cream background (#FDF4EC), thick crisp white sticker border, matching the exact chibi proportion and watercolor style of the second reference image, ABSOLUTELY NO TEXT. Boy Xiaowen from the first reference image (fluffy messy ash-brown short hair, orange-and-white fox ears, gentle grey-blue eyes, cream hoodie) waving one hand warmly with a gentle affectionate smile and slightly tilted head."
+    },
+    {
+      "id": "08",
+      "name": "小文端草莓蛋糕投喂-body",
+      "kind": "xiaowen_upper_body_sticker_4k",
+      "refs": ["source/xiaowen.jpg", "source/小感开心大笑-body.png"],
+      "target_master_size": [2048, 2048],
+      "prompt": "Single standalone cute chibi 2D soft pastel watercolor anime upper-body die-cut sticker on solid clean pale cream background (#FDF4EC), thick crisp white sticker border, matching the exact chibi proportion and watercolor style of the second reference image, ABSOLUTELY NO TEXT. Boy Xiaowen from the first reference image (fluffy messy ash-brown short hair, orange-and-white fox ears, doting grey-blue eyes, cream hoodie) holding a small plate of pastel strawberry shortcake and extending a forkful forward to feed his partner."
+    },
+    {
+      "id": "09",
+      "name": "漫剧分镜01_樱花飘窗晨光早安吻额头",
+      "kind": "anime_keyframe_4k_1810x4096",
+      "refs": ["source/xiaowen.jpg", "source/xiaogan.jpg", "source/couple-wallpaper.jpg"],
+      "target_master_size": [1810, 4096],
+      "prompt": "Ultra-tall vertical 2D soft pastel watercolor anime keyframe illustration (aspect ratio 9:20.4, matching the exact delicate watercolor anime art style and character designs of the reference images, ABSOLUTELY NO TEXT OR WATERMARK). Sunlit morning bay-window bedroom bathed in dreamy cream-white sunlight and drifting sakura petals (top 25% airy sunlit curtain glow): boy Xiaowen (ash-brown fluffy short hair, orange-white fox ears, grey-blue eyes, soft white knit loungewear) gently holds a fluffy white duvet around girl Xiaogan (golden-blonde long hair with airy bangs, white-orange fox ears, rosy cheeks) and leans in to kiss her forehead as both smile tenderly."
+    },
+    {
+      "id": "10",
+      "name": "漫剧分镜02_星空露台烟花下十指紧扣",
+      "kind": "anime_keyframe_4k_1810x4096",
+      "refs": ["source/xiaowen.jpg", "source/xiaogan.jpg", "source/couple-wallpaper.jpg"],
+      "target_master_size": [1810, 4096],
+      "prompt": "Ultra-tall vertical 2D soft pastel watercolor anime keyframe illustration (aspect ratio 9:20.4, preserving the exact soft pastel watercolor anime style, hair colors, eye colors, and fox ears of the reference images, ABSOLUTELY NO TEXT OR WATERMARK). Dreamy pastel starry night terrace with soft golden-pink watercolor fireworks blooming high in the airy upper sky (top 25% pastel starlight): boy Xiaowen (ash-brown messy hair, orange-white fox ears, grey-blue eyes) and girl Xiaogan (golden-blonde long hair with airy bangs, white-orange fox ears, sparkling light-amber eyes) stand close waist-up with fingers interlocked, gazing warmly at each other under golden lantern glow."
+    }
+  ]
+}

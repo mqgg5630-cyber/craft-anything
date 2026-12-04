@@ -1,0 +1,35 @@
+{
+  "schema_version": 3,
+  "skill": "hok-couple-wallpapers-10",
+  "version": "3.0.0",
+  "default_4k_mode": {
+    "enabled": true,
+    "long_edge_px": 4096,
+    "reference_aspect_source": {
+      "drive_name": "couple-wallpaper.jpg",
+      "drive_file_id": "1Ug7ktYB0W12FLzYvAipBYfU0AZAsW81M",
+      "source_width": 905,
+      "source_height": 2048,
+      "source_md5": "7481563c436139591c3cfa15bfb612e5",
+      "aspect_ratio_exact": "905:2048",
+      "aspect_ratio_decimal": 0.44189453125
+    },
+    "target_4k_dimensions": {
+      "width": 1810,
+      "height": 4096,
+      "scale_vs_reference": 2.0,
+      "aspect_ratio_error": 0.0,
+      "format": "PNG"
+    },
+    "super_resolution_pipeline": {
+      "model": "RealESR-AnimeVideo-v3_x4 (ONNX Runtime CPU/GPU)",
+      "tiling": {
+        "tile_size": 384,
+        "overlap": 32,
+        "blending": "2D raised-cosine feathering"
+      },
+      "crop_and_downsample": "Uniform aspect-locked centered crop from 4x neural canvas (~2752x6208) followed by Lanczos supersampling to 1810x4096; anisotropic stretching is strictly forbidden.",
+      "honest_pixel_reporting": "Preserve model-native outputs in artwork-native/ and record both model-native dimensions (e.g. 688x1552) and 4K neural super-resolved dimensions (1810x4096) in output-manifest.json."
+    }
+  }
+}

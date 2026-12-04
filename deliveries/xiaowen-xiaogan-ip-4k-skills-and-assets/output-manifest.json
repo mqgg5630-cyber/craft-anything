@@ -1,0 +1,176 @@
+{
+  "project": "xiaowen-xiaogan-ip-4k-skills-and-assets",
+  "generate_image_calls_used": 0,
+  "next_turn_10_4k_plan": "04-Skills与下轮10张4K规划/next-turn-10-4k-plan.json",
+  "super_resolution_engine": "RealESR-AnimeVideo-v3_x4_ONNX",
+  "outputs": [
+    {
+      "path": "01-4K超分重制母版/couple-wallpaper-4K-1810x4096.png",
+      "bytes": 3683899,
+      "md5": "f3d6ae79aafdf7af8481dcdd891bf1e7",
+      "sha256": "a1aad23c03d1221eef27f36fe041e543e70886849e87dee952f1629b4039cc10",
+      "width": 1810,
+      "height": 4096,
+      "mode": "RGB"
+    },
+    {
+      "path": "01-4K超分重制母版/xiaowen-4K-2048x2048.png",
+      "bytes": 4153240,
+      "md5": "68c9876b54f08e8950a4af1edb16b8f2",
+      "sha256": "5f3e70949b317adf877282c9a0817a21dabdc8f7b9be7fa8d4a9cf0af048c4da",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGB"
+    },
+    {
+      "path": "01-4K超分重制母版/xiaogan-4K-2048x2048.png",
+      "bytes": 4106789,
+      "md5": "9d2cbc2dec6685552236ac78959c52b9",
+      "sha256": "68f1da254a8074ebc7425b971ec727b4af40c016e5cc764993b751db659cfa22",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGB"
+    },
+    {
+      "path": "01-4K超分重制母版/stickers-4k-rgba/双人一起探头_4K透明底.png",
+      "bytes": 3076879,
+      "md5": "642e5044ba35d1e435ee3972f8e39836",
+      "sha256": "da9cfe5fdd8c4ec53a3d5ed3440843ac2e543e59db0fa0de93384d6b5e208b1e",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA"
+    },
+    {
+      "path": "01-4K超分重制母版/stickers-4k-rgba/双人碰头_4K透明底.png",
+      "bytes": 3188203,
+      "md5": "1df6de087bed70f1a4797e50eba1b6b2",
+      "sha256": "794080b030afc574170ae8f480ab56f5228111c79752f90300a4cf99e4c71eed",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA"
+    },
+    {
+      "path": "01-4K超分重制母版/stickers-4k-rgba/双人贴贴微笑_4K透明底.png",
+      "bytes": 2987919,
+      "md5": "0ac967277bea490385434ff565fdd1ac",
+      "sha256": "c4c68227486b892d77dd474c7823e413d1c9851fe8038b6ed2b94cf4ff4e82fd",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA"
+    },
+    {
+      "path": "01-4K超分重制母版/stickers-4k-rgba/小文比心_4K透明底.png",
+      "bytes": 3554701,
+      "md5": "709547965bbf528e6e977552255f1be7",
+      "sha256": "3058a3c42984dc681fffc7834d6710a59d682d0718b8ad64f3880951645b700b",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA"
+    },
+    {
+      "path": "01-4K超分重制母版/stickers-4k-rgba/小感比心-body_4K透明底.png",
+      "bytes": 3410478,
+      "md5": "f3a3764a9557852c871d6ebd075ac313",
+      "sha256": "546eca9053ce86d4365e02f39e8e985856f76807ba9386e95bae27cb1d366260",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA"
+    },
+    {
+      "path": "01-4K超分重制母版/stickers-4k-rgba/小文飞吻_4K透明底.png",
+      "bytes": 3401906,
+      "md5": "0e184c9a2f31df80a685ba99122142c7",
+      "sha256": "7a97e44a919b5140f18eff25bd0e9bfd7ed3e0840e93ee520bf17c4144c0ab29",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA"
+    },
+    {
+      "path": "01-4K超分重制母版/stickers-4k-rgba/小感飞吻-body_4K透明底.png",
+      "bytes": 3522365,
+      "md5": "606d14e066ad9c949fcf55a05cda1164",
+      "sha256": "5fed2aba24103e8492b35736da884f311b90ba65d078f99a8164280d002bc20d",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA"
+    },
+    {
+      "path": "01-4K超分重制母版/stickers-4k-rgba/小文困困揉眼_4K透明底.png",
+      "bytes": 3088287,
+      "md5": "804634057f4c5d273b52c377bd3ae319",
+      "sha256": "a924ed36500d3fed22602bc7b6cac5d645d7a40618e191078ef0aa777c08109f",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGBA"
+    },
+    {
+      "path": "02-微信动态表情包GIF-240x240/双人一起探头_微信动态.gif",
+      "bytes": 443481,
+      "md5": "47bb38100b8d14c63c82dd5f8a4aca2d",
+      "sha256": "18c43a98e7a6ecbad36445e796464c95d7d7b0a32c34b6585e744ed54f8a54a6",
+      "width": 240,
+      "height": 240,
+      "mode": "P"
+    },
+    {
+      "path": "02-微信动态表情包GIF-240x240/双人碰头_微信动态.gif",
+      "bytes": 452182,
+      "md5": "d1548b2b22961c615f84b7ce4cc98230",
+      "sha256": "fbb719ac37dba9993bcaf8cf2e945f6741fa20ce24dd6672e5d67ea7cb191d49",
+      "width": 240,
+      "height": 240,
+      "mode": "P"
+    },
+    {
+      "path": "02-微信动态表情包GIF-240x240/双人贴贴微笑_微信动态.gif",
+      "bytes": 418434,
+      "md5": "180226671ede9dadc2d6f2bdd7b30c82",
+      "sha256": "821842dce9e27d9df7df460d67fd33e92fa4db233131d74e145725427ebcc6d8",
+      "width": 240,
+      "height": 240,
+      "mode": "P"
+    },
+    {
+      "path": "02-微信动态表情包GIF-240x240/小文比心_微信动态.gif",
+      "bytes": 496579,
+      "md5": "8c16f732f10d65fcd5642406b0ab49e5",
+      "sha256": "e7eaf949201a92e542cfbc422808cbbed5ef5c2eea776676af0eb079d4923649",
+      "width": 240,
+      "height": 240,
+      "mode": "P"
+    },
+    {
+      "path": "02-微信动态表情包GIF-240x240/小感比心-body_微信动态.gif",
+      "bytes": 501060,
+      "md5": "ae2ccc49eb7aaff11b3f4df094ff3631",
+      "sha256": "f43e8e7732e713c8824e844cb09c65940335c92dbac5fc44452049df2a7c66f1",
+      "width": 240,
+      "height": 240,
+      "mode": "P"
+    },
+    {
+      "path": "02-微信动态表情包GIF-240x240/小文飞吻_微信动态.gif",
+      "bytes": 487592,
+      "md5": "7b6b20c50d290a98ce8dfb66d4c05696",
+      "sha256": "00a4b408d527edc3bbb34b1af36665b010df2072b29e9c789aeff6da40b0dec8",
+      "width": 240,
+      "height": 240,
+      "mode": "P"
+    },
+    {
+      "path": "03-小文小感多幕微动漫短片/xiaowen-xiaogan-ep01-晨光被窝与心动日常.mp4",
+      "bytes": 6320678,
+      "md5": "9b953d749d58cbdc6eba0b35371ae49c",
+      "sha256": "7033a71e1bbf01c53472d59af3fe0ee8abcac48980ba4477dc81e261f697f3f4"
+    },
+    {
+      "path": "00-小文小感4K技能与成果总预览.jpg",
+      "bytes": 730372,
+      "md5": "4ad7d86e89bdde661871bcf41b20eca6",
+      "sha256": "17df9536fdef4eb8d564d1cdaf78566c87c7552d5f7b2fc6aaf59daee0113a20",
+      "width": 2160,
+      "height": 1980,
+      "mode": "RGB"
+    }
+  ]
+}

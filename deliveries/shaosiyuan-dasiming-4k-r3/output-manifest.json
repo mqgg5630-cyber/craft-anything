@@ -1,0 +1,405 @@
+{
+  "project": "shaosiyuan-dasiming-4k-r3",
+  "title": "王者荣耀 少司缘 × 大司命 第三轮真4K（1810×4096）超清浪漫壁纸交付包",
+  "skill_used": "skills/hok-couple-wallpapers-10/SKILL.md (v3.0)",
+  "size_reference": {
+    "drive_file_name": "couple-wallpaper.jpg",
+    "drive_file_id": "1Ug7ktYB0W12FLzYvAipBYfU0AZAsW81M",
+    "local_archived_path": "source/ref-size/couple-wallpaper.jpg",
+    "source_dimensions": [
+      905,
+      2048
+    ],
+    "source_aspect_ratio": 0.44189453125,
+    "target_4k_dimensions": [
+      1810,
+      4096
+    ],
+    "target_aspect_ratio": 0.44189453125,
+    "scale_factor": 2.0,
+    "aspect_ratio_error": 0.0,
+    "md5": "7481563c436139591c3cfa15bfb612e5",
+    "sha256": "8f461b7159ff46c7e59d511e4442375d260f71bde46a3fd38dbeb2965fa4e3d0"
+  },
+  "honest_pixel_disclosure": "10 distinct wallpapers were generated natively at 688x1552 via generate_image (anchored strictly to official pvp skin references), then super-resolved 4x to 2752x6208 using RealESR-AnimeVideo-v3_x4 (ONNX 2D anime neural super-resolution with 2D cosine tile feathering) and uniformly center-cropped (<0.32% horizontal trim, zero stretching) + Lanczos-supersampled to exact 1810x4096 True 4K PNG.",
+  "count": 10,
+  "items": [
+    {
+      "id": "01",
+      "skins": "涂山红红 × 东方月初",
+      "category": "七夕限定情侣皮 · 4K新篇",
+      "scene": "雪霁落花 · 共披红氅暖手",
+      "style": "清透二次元细线水彩胸上特写",
+      "caption": "苦情树飘起初雪花雨，他解下红金大氅裹住她的肩，把微凉十指拢进掌心。",
+      "pvp_reference_files": [
+        "deliveries/shaosiyuan-dasiming-mobile-10/source/pvp/shaosiyuan_02.jpg"
+      ],
+      "native_artwork": {
+        "path": "artwork-native/01.png",
+        "width": 688,
+        "height": 1552,
+        "bytes": 1977877,
+        "md5": "abfd1d81563e7c0632ea279dd468c250",
+        "sha256": "065ba785a4d0d1099101a02bc4e727be628732bc2938bbb5b31928ca5f5d172c"
+      },
+      "final_4k_wallpaper": {
+        "path": "images/01.png",
+        "width": 1810,
+        "height": 4096,
+        "aspect_ratio": 0.441895,
+        "super_resolution_engine": "RealESR-AnimeVideo-v3_x4_ONNX + Lanczos supersampling",
+        "bytes": 8144414,
+        "md5": "3d5c7858ebf4d8b15842e63a30ee15f7",
+        "sha256": "426be64cda9f347f7777f1666f2877ca0caa98590ae272588201dfac8dc8d1fd"
+      },
+      "lockscreen_ui_4k_preview": {
+        "path": "images-ui/01.png",
+        "width": 1810,
+        "height": 4096,
+        "bytes": 8191508,
+        "md5": "795d8778f79500841252b9941ffc7d0b",
+        "sha256": "e7a38a83116943cba3af566d260f7452ffb70ad62bab82678a5295580a171401"
+      }
+    },
+    {
+      "id": "02",
+      "skins": "涂山红红 × 东方月初",
+      "category": "七夕限定情侣皮 · 4K新篇",
+      "scene": "晴昼木廊 · 倚膝撩发喂糖",
+      "style": "高明度春光水彩半身近景",
+      "caption": "午后暖阳漏过花影，妖仙姐姐轻拨他额前碎发，少年举着糖葫芦笑得比蜜还甜。",
+      "pvp_reference_files": [
+        "deliveries/shaosiyuan-dasiming-mobile-10/source/pvp/wp_05.jpg"
+      ],
+      "native_artwork": {
+        "path": "artwork-native/02.png",
+        "width": 688,
+        "height": 1552,
+        "bytes": 1965930,
+        "md5": "e8eae8df73571c7f370723b173279869",
+        "sha256": "0959559a939d0ef76497128815b9433edca5fc1447f7b58d2a939eb6effd85cc"
+      },
+      "final_4k_wallpaper": {
+        "path": "images/02.png",
+        "width": 1810,
+        "height": 4096,
+        "aspect_ratio": 0.441895,
+        "super_resolution_engine": "RealESR-AnimeVideo-v3_x4_ONNX + Lanczos supersampling",
+        "bytes": 8273853,
+        "md5": "10a94e8b1b479dd1c4befb6755c9c20c",
+        "sha256": "0813878203bd069ea80b15ba5a1364c414a477ec16faf404e36f992f13d42d85"
+      },
+      "lockscreen_ui_4k_preview": {
+        "path": "images-ui/02.png",
+        "width": 1810,
+        "height": 4096,
+        "bytes": 8308814,
+        "md5": "811606d8e1f83869d749604416406280",
+        "sha256": "d095bbbc7ad27a2f5190a59fd56f7e2b37b0153827d15b1ff8bace0166bb58fb"
+      }
+    },
+    {
+      "id": "03",
+      "skins": "涂山红红 × 东方月初",
+      "category": "七夕限定情侣皮 · 4K新篇",
+      "scene": "河灯星夜 · 鼻尖相触勾指",
+      "style": "暖金河灯逆光韩漫近景特写",
+      "caption": "万千莲灯顺水漂向星河，尾指绕着同一缕红线，连呼吸都染上绯红。",
+      "pvp_reference_files": [
+        "deliveries/shaosiyuan-dasiming-mobile-10/source/pvp/shaosiyuan_02.jpg"
+      ],
+      "native_artwork": {
+        "path": "artwork-native/03.png",
+        "width": 688,
+        "height": 1552,
+        "bytes": 2255743,
+        "md5": "e614ea62aee6a154b11a3795447bfd66",
+        "sha256": "1b6ae0eebca15fa24c23849d131bcad99ebbba75c8f5c1df84641dc3e98bc354"
+      },
+      "final_4k_wallpaper": {
+        "path": "images/03.png",
+        "width": 1810,
+        "height": 4096,
+        "aspect_ratio": 0.441895,
+        "super_resolution_engine": "RealESR-AnimeVideo-v3_x4_ONNX + Lanczos supersampling",
+        "bytes": 8558068,
+        "md5": "026298cde4ed2adf6ac284917716e7c1",
+        "sha256": "e22acea689bd9f8d138ea304651e4a5e53947697ca4e07f43ef38928c036a075"
+      },
+      "lockscreen_ui_4k_preview": {
+        "path": "images-ui/03.png",
+        "width": 1810,
+        "height": 4096,
+        "bytes": 8573753,
+        "md5": "fc2e9429984ef767b6525ab747a6414f",
+        "sha256": "007713d956e6c12cf037e7d78830a839600bd1444938903b5792ef2ff71a89bf"
+      }
+    },
+    {
+      "id": "04",
+      "skins": "聆愿之祝 × 肃归之戈",
+      "category": "原皮宿命青梅款（全露脸神颜）",
+      "scene": "云梦春雨 · 倾伞护肩凝眸",
+      "style": "烟雨青瓷水彩细线半身特写",
+      "caption": "油纸伞悄悄偏向她那一侧，缘崽趴在伞沿偷笑，清冷司命湿了半边衣肩却浑然不觉。",
+      "pvp_reference_files": [
+        "deliveries/shaosiyuan-dasiming-mobile-10/source/pvp/shaosiyuan_01.jpg",
+        "deliveries/shaosiyuan-dasiming-mobile-10/source/pvp/dasiming_01.jpg"
+      ],
+      "native_artwork": {
+        "path": "artwork-native/04.png",
+        "width": 688,
+        "height": 1552,
+        "bytes": 2230508,
+        "md5": "9031a13d988eb4ec0ab8f3081eaebb7e",
+        "sha256": "864d83bdd5c28f1e0cb6f301fbb189afd3b56955d70a2961afb2ad8e43c27b73"
+      },
+      "final_4k_wallpaper": {
+        "path": "images/04.png",
+        "width": 1810,
+        "height": 4096,
+        "aspect_ratio": 0.441895,
+        "super_resolution_engine": "RealESR-AnimeVideo-v3_x4_ONNX + Lanczos supersampling",
+        "bytes": 9133559,
+        "md5": "e9c14cdbb6f3cc8f62ed05151c987974",
+        "sha256": "b381c9eb1a3a00bb25aaa18fac23e1b797000d756d5c5ddbd5c263622aed1700"
+      },
+      "lockscreen_ui_4k_preview": {
+        "path": "images-ui/04.png",
+        "width": 1810,
+        "height": 4096,
+        "bytes": 9137667,
+        "md5": "0eb6fccf88e0a5e68e18440a1467d4f4",
+        "sha256": "bdbb25a2fdab2ebb1466f6a37051a32d11e13633f8b9183d26214ec8ca8bc2db"
+      }
+    },
+    {
+      "id": "05",
+      "skins": "聆愿之祝 × 肃归之戈",
+      "category": "原皮宿命青梅款（全露脸神颜）",
+      "scene": "司缘晨光 · 替簪红莲回眸",
+      "style": "晨曦暖杏国漫神颜胸上特写",
+      "caption": "他站在晨风花影里替她簪上一朵红莲缘签，她回眸那一瞬，万千红绳皆有了归处。",
+      "pvp_reference_files": [
+        "deliveries/shaosiyuan-dasiming-mobile-10/source/pvp/shaosiyuan_01.jpg",
+        "deliveries/shaosiyuan-dasiming-mobile-10/source/pvp/dasiming_01.jpg"
+      ],
+      "native_artwork": {
+        "path": "artwork-native/05.png",
+        "width": 688,
+        "height": 1552,
+        "bytes": 2201369,
+        "md5": "021df148bc1182250e6c00be58fcbd87",
+        "sha256": "d9c6aef476e56d86e6a0570e3cfe75f527d495ae7ad1e1409bb0c122d5abbfd3"
+      },
+      "final_4k_wallpaper": {
+        "path": "images/05.png",
+        "width": 1810,
+        "height": 4096,
+        "aspect_ratio": 0.441895,
+        "super_resolution_engine": "RealESR-AnimeVideo-v3_x4_ONNX + Lanczos supersampling",
+        "bytes": 8263586,
+        "md5": "7c11532ca9c07b0202cadd5536df1120",
+        "sha256": "fd2316bb0cc3392da94e307dc3a6516178ecdfc9cb93f9f3974651c42bfd3e2b"
+      },
+      "lockscreen_ui_4k_preview": {
+        "path": "images-ui/05.png",
+        "width": 1810,
+        "height": 4096,
+        "bytes": 8290560,
+        "md5": "acc25515fde2a629d0a7a53e6ac30386",
+        "sha256": "3772bdb640337825ed6836881970d6f6b92afdf366737de63c5feaba253b9b04"
+      }
+    },
+    {
+      "id": "06",
+      "skins": "巫礼祀神 × 意贯长戈",
+      "category": "十周年限定 × FMVP传说",
+      "scene": "金乌圣树 · 双手共捧灵雀",
+      "style": "流光香槟金青玉水彩近景",
+      "caption": "青铜神鸟衔来千年晨曦，指尖相触捧起金羽灵雀，神女与金发战神眼底尽是流光。",
+      "pvp_reference_files": [
+        "deliveries/shaosiyuan-dasiming-mobile-10/source/pvp/shaosiyuan_04.jpg",
+        "deliveries/shaosiyuan-dasiming-mobile-10/source/pvp/wp_01.jpg"
+      ],
+      "native_artwork": {
+        "path": "artwork-native/06.png",
+        "width": 688,
+        "height": 1552,
+        "bytes": 2193867,
+        "md5": "38ec0ca5d431023f94c8756259cb33e1",
+        "sha256": "1c2c3bc76008a5f406c05928f4cf38462fa474b50a578a4c5cab2db8a13b333e"
+      },
+      "final_4k_wallpaper": {
+        "path": "images/06.png",
+        "width": 1810,
+        "height": 4096,
+        "aspect_ratio": 0.441895,
+        "super_resolution_engine": "RealESR-AnimeVideo-v3_x4_ONNX + Lanczos supersampling",
+        "bytes": 8890800,
+        "md5": "f53cbd91ad53b4c80679a5f251049da7",
+        "sha256": "3983cc4be15799b8944a5e395dc0a86b73e6c8c748cfb81775b7ec20f36eba1d"
+      },
+      "lockscreen_ui_4k_preview": {
+        "path": "images-ui/06.png",
+        "width": 1810,
+        "height": 4096,
+        "bytes": 8924992,
+        "md5": "493a6ef6373f47e87e6ce82b317b4ae9",
+        "sha256": "9a47bbbc96b32abc79556a524d2f70766c9c0de1f544bf7ed53266088615fb8e"
+      }
+    },
+    {
+      "id": "07",
+      "skins": "巫礼祀神 × 意贯长戈",
+      "category": "十周年限定 × FMVP传说",
+      "scene": "月华神坛 · 倚肩闭目听铃",
+      "style": "清透松石绿流萤神颜特写",
+      "caption": "祀神金铃轻响，她安心靠上他温热的肩头，漫天星萤都放轻了脚步。",
+      "pvp_reference_files": [
+        "deliveries/shaosiyuan-dasiming-mobile-10/source/pvp/wp_02.jpg",
+        "deliveries/shaosiyuan-dasiming-mobile-10/source/pvp/wp_01.jpg"
+      ],
+      "native_artwork": {
+        "path": "artwork-native/07.png",
+        "width": 688,
+        "height": 1552,
+        "bytes": 2348250,
+        "md5": "c0e3c1449de728a70f9d0f110e041548",
+        "sha256": "53a24c4e7d9bac281484ade2653a077b4a5be52f3cd82879c733c291c101f3b4"
+      },
+      "final_4k_wallpaper": {
+        "path": "images/07.png",
+        "width": 1810,
+        "height": 4096,
+        "aspect_ratio": 0.441895,
+        "super_resolution_engine": "RealESR-AnimeVideo-v3_x4_ONNX + Lanczos supersampling",
+        "bytes": 9862091,
+        "md5": "ac6f4d8968a6fd297b57c99a4fac1792",
+        "sha256": "1b61790409e577133b3f26503d4240d199af15e0b804aac476e58340aab4fdb6"
+      },
+      "lockscreen_ui_4k_preview": {
+        "path": "images-ui/07.png",
+        "width": 1810,
+        "height": 4096,
+        "bytes": 9870298,
+        "md5": "55d64a55373d2ff33c23ae2f6ab270c1",
+        "sha256": "c214f3f5a444d641d6388d9b8e1f8c270aebc373f5047e8b13813be178e3d46b"
+      }
+    },
+    {
+      "id": "08",
+      "skins": "灵卦秘语 × 暗都幽影",
+      "category": "高颜值单人皮跨皮混搭",
+      "scene": "星牌占卜 · 托腮偷吻手背",
+      "style": "韩漫紫晶星光暧昧近景特写",
+      "caption": "金色塔罗悬浮成恋人与星辰，银紫发贵族倾身轻吻她手背，占卜少女羞红了整张脸。",
+      "pvp_reference_files": [
+        "deliveries/shaosiyuan-dasiming-mobile-10/source/pvp/shaosiyuan_03.jpg",
+        "deliveries/shaosiyuan-dasiming-mobile-10/source/pvp/dasiming_02.jpg"
+      ],
+      "native_artwork": {
+        "path": "artwork-native/08.png",
+        "width": 688,
+        "height": 1552,
+        "bytes": 2386109,
+        "md5": "acf6abbc410719fbc9f6581e627a215a",
+        "sha256": "12241a44251dee459f6f199d48f6af829fd8c31b6b510d9c96f132945c81e320"
+      },
+      "final_4k_wallpaper": {
+        "path": "images/08.png",
+        "width": 1810,
+        "height": 4096,
+        "aspect_ratio": 0.441895,
+        "super_resolution_engine": "RealESR-AnimeVideo-v3_x4_ONNX + Lanczos supersampling",
+        "bytes": 9273157,
+        "md5": "4c9ba57a5bdb39581c5784e720a990eb",
+        "sha256": "5a5492ae851a9436a785b312ac5af772224e229b544624e7644c77fdb017467d"
+      },
+      "lockscreen_ui_4k_preview": {
+        "path": "images-ui/08.png",
+        "width": 1810,
+        "height": 4096,
+        "bytes": 9287188,
+        "md5": "522695136cfe9ada200377a2d5d64b07",
+        "sha256": "ff178c096b1eace63ff2109186131d7e4ff299f1eb80553491592b69fd38a28f"
+      }
+    },
+    {
+      "id": "09",
+      "skins": "灵卦秘语 × 暗都幽影",
+      "category": "高颜值单人皮跨皮混搭",
+      "scene": "暮色露台 · 共披大衣捧星",
+      "style": "晚霞紫粉新月梦幻半身特写",
+      "caption": "弦月初升的晚风里，他敞开深紫风衣将她拢入怀中，掌心星芒映亮彼此的眼眸。",
+      "pvp_reference_files": [
+        "deliveries/shaosiyuan-dasiming-mobile-10/source/pvp/wp_04.jpg",
+        "deliveries/shaosiyuan-dasiming-mobile-10/source/pvp/wp_07.jpg"
+      ],
+      "native_artwork": {
+        "path": "artwork-native/09.png",
+        "width": 688,
+        "height": 1552,
+        "bytes": 1962089,
+        "md5": "743914e7fc7ca14a19b37e5102ecc2b5",
+        "sha256": "c85191da89ceb4fc653e8d5a40f047848b9e69f658f97d870453b4e254504488"
+      },
+      "final_4k_wallpaper": {
+        "path": "images/09.png",
+        "width": 1810,
+        "height": 4096,
+        "aspect_ratio": 0.441895,
+        "super_resolution_engine": "RealESR-AnimeVideo-v3_x4_ONNX + Lanczos supersampling",
+        "bytes": 7866549,
+        "md5": "a8a9bb2fd9e38eae2829919a1a417ba1",
+        "sha256": "08ef27fc17f4157dc40947453270d9b6201e07288ac498fa0de3387017a885be"
+      },
+      "lockscreen_ui_4k_preview": {
+        "path": "images-ui/09.png",
+        "width": 1810,
+        "height": 4096,
+        "bytes": 7892212,
+        "md5": "dfb81cfda84ac6df4f0cf342e72d5468",
+        "sha256": "40428931e36ec6bc693eb9e980aefdd9c3287b95c9c04ffe5acae33ad65af207"
+      }
+    },
+    {
+      "id": "10",
+      "skins": "聆愿之祝 × 死亡执政官",
+      "category": "原皮红绳少女 × 银冕圣神混搭",
+      "scene": "纯白花海 · 公主抱执花对视",
+      "style": "高明度白花晴空水彩半身特写",
+      "caption": "银冕圣神在漫天白花间将她稳稳横抱入怀，两朵红莲相映，神明也有了唯一的偏爱。",
+      "pvp_reference_files": [
+        "deliveries/shaosiyuan-dasiming-mobile-10/source/pvp/shaosiyuan_01.jpg",
+        "deliveries/shaosiyuan-dasiming-mobile-10/source/pvp/dasiming_04.jpg"
+      ],
+      "native_artwork": {
+        "path": "artwork-native/10.png",
+        "width": 688,
+        "height": 1552,
+        "bytes": 1780322,
+        "md5": "10aef22959fd6f214d1b23becf26afe1",
+        "sha256": "6f1aa99e7137bffb269c69943a58b3bf039c2d07b6324598e34f3aad7ca0955a"
+      },
+      "final_4k_wallpaper": {
+        "path": "images/10.png",
+        "width": 1810,
+        "height": 4096,
+        "aspect_ratio": 0.441895,
+        "super_resolution_engine": "RealESR-AnimeVideo-v3_x4_ONNX + Lanczos supersampling",
+        "bytes": 6995719,
+        "md5": "59d25380918e2414ecdd398017580810",
+        "sha256": "d5f7c5896262102b6800b72a4cddf57179a2b8e306cbaf6c740ca12e2516080b"
+      },
+      "lockscreen_ui_4k_preview": {
+        "path": "images-ui/10.png",
+        "width": 1810,
+        "height": 4096,
+        "bytes": 7079139,
+        "md5": "7b750465b0c31f1497652c861fcc0c2a",
+        "sha256": "fb567be07981fb1e483f0b0070e3754cc2e4e72093f0743a1606205e060f09a1"
+      }
+    }
+  ]
+}

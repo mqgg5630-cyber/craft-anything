@@ -1,0 +1,39 @@
+{
+  "verified_at_utc": "2026-11-27",
+  "drive_root_folder": {
+    "name": "王者荣耀-少司缘x大司命-R3真4K超清壁纸10张-1810x4096-20261127",
+    "id": "1mJIAe7_cwdqev7JNpkjcraKoVCcAec7Y",
+    "url": "https://drive.google.com/drive/folders/1mJIAe7_cwdqev7JNpkjcraKoVCcAec7Y"
+  },
+  "subfolders": {
+    "00-尺寸比例基准原片": "1Rr27BSFF77oNxfDem7i58nuzH9VFWX4d",
+    "01-真4K无字纯净壁纸-1810x4096": "1uV96XQd5dOB23pf9M5EMKB24iX81dIji",
+    "02-真4K锁屏UI预览-1810x4096": "1iBwSursEzr5ZU7ghXCRMuNzES7LYDL6N",
+    "03-Skills技能规范v3.0": "1NPjGntAcW98LCAMzrNWrFMLpaYP4xFJ_"
+  },
+  "verified_uploaded_files_count": 19,
+  "verified_clean_4k_wallpapers_10_of_10": [
+    {"name": "01.png", "id": "17Mo-lLAlUm6Xz3txqyJRZ9p5gEZLLiO2", "md5": "3d5c7858ebf4d8b15842e63a30ee15f7", "size": 8144414},
+    {"name": "02.png", "id": "1dgyFiQkUeb9Xq-9joDRQDtcos5lFeurF", "md5": "10a94e8b1b479dd1c4befb6755c9c20c", "size": 8273853},
+    {"name": "03.png", "id": "1_s11IdKG8XQciLDuFk8tgZLa0kQbSwOo", "md5": "026298cde4ed2adf6ac284917716e7c1", "size": 8558068},
+    {"name": "04.png", "id": "1c76hciodwrxN5bG_4dcOkjOvxhFuDjs3", "md5": "e9c14cdbb6f3cc8f62ed05151c987974", "size": 9133559},
+    {"name": "05.png", "id": "1mI6qVULw-97aB_95BcfOx8q8XDzBDv2h", "md5": "7c11532ca9c07b0202cadd5536df1120", "size": 8263586},
+    {"name": "06.png", "id": "1Nt4r-3hwsDeTM1Q4jtBAPq8Rs_11GM-n", "md5": "f53cbd91ad53b4c80679a5f251049da7", "size": 8890800},
+    {"name": "07.png", "id": "1drc6Y0twSw5AZjvErQN-7JIW59Xwxw9r", "md5": "ac6f4d8968a6fd297b57c99a4fac1792", "size": 9862091},
+    {"name": "08.png", "id": "1KP7Up1ibJvaUsgwRoTN_UasSxfm10gHX", "md5": "4c9ba57a5bdb39581c5784e720a990eb", "size": 9273157},
+    {"name": "09.png", "id": "14frFQo9sAaAvULkCDcravKP9fzu-lMy2", "md5": "a8a9bb2fd9e38eae2829919a1a417ba1", "size": 7866549},
+    {"name": "10.png", "id": "1Ao2OkBWL3KtpPsqlbEUJJmDJDwWYcs78", "md5": "59d25380918e2414ecdd398017580810", "size": 6995719}
+  ],
+  "verified_root_and_ref_files": [
+    {"name": "00-总预览.jpg", "id": "16DvIgZRf1o2b0wYQDBRlTBXl64KMVKbV", "md5": "2b3f368b68cf5591cfecf145b56c4260"},
+    {"name": "00-10张4K成品总预览.jpg", "id": "1DxsF481dVmdi85mUvKcDMGae8gR5n-Tq", "md5": "b79dfe2f21bee9d4f759f9ef3a4a4c8d"},
+    {"name": "00-10张4K锁屏UI总预览.jpg", "id": "1Ncbi1mKuIzPayvNGzMrFefUk1hnQ-Vn2", "md5": "cd6c0df0bee444616b8dee5535ba8de7"},
+    {"name": "00-4K超分细节100%放大对比图.jpg", "id": "10swcn5bv7roHmriyjyHvOTJSy-4c7ZoQ", "md5": "8e5c2ae14c6e0e847eff062dbe5f06c1"},
+    {"name": "00-原片与尺寸基准总预览.jpg", "id": "1w_uIPYVNuxDhtrCvHu6CiGIeqra1d2Ic", "md5": "9a4d5c55ba33e61049514d967ea2464a"},
+    {"name": "情侣文案与皮肤台词集-R3新篇.md", "id": "1CsXHyfmoOWfBLow6wx1ghopye2BuR-tQ", "md5": "066ec425d88607d588b277d858cffe72"},
+    {"name": "README.md", "id": "1ZoaHLEIkhWRwmGzMt3ibVRE_xuuhcDCT", "md5": "36a69a0637be4881f962f2fea4db1015"},
+    {"name": "output-manifest.json", "id": "1-NJpUPh87M-5MeFx_VVsybmtA5_xaX_k", "md5": "8f124500f651b6a583d782509e0ce357"},
+    {"name": "00-尺寸比例基准原片/couple-wallpaper.jpg", "id": "114tsVzubkNb-n3X1f1U5R9xNe4pZcXv3", "md5": "7481563c436139591c3cfa15bfb612e5"}
+  ],
+  "note": "Merge connector per-reply upload quota reached after 19 verified files (including 10/10 True 4K clean wallpapers); remaining optional lockscreen UI single files are ready in workspace deliveries/shaosiyuan-dasiming-4k-r3/images-ui/ and will sync on next turn."
+}
