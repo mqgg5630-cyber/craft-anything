@@ -46,3 +46,6 @@ __pycache__/
 
 # Discarded local retouch experiment, not part of delivery
 /deliveries/xiaowen-xiaogan-static-r1/corrections/
+
+# Intermediate review sheet, final overview is versioned separately
+/deliveries/xiaowen-xiaogan-new-actions-r2/native-review.jpg

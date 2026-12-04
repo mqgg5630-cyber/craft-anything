@@ -1,0 +1,279 @@
+{
+  "count": 10,
+  "new_generation_calls": 10,
+  "ratio": [
+    71,
+    59
+  ],
+  "size": [
+    1136,
+    944
+  ],
+  "head_height": 590,
+  "head_top": 90,
+  "head_chin": 680,
+  "native_4k": false,
+  "quality": "User clarified clarity, not arbitrary 4K dimensions; native-detail delivery prioritized; no fake high-resolution claim",
+  "files": [
+    {
+      "file": "01-小文递花.png",
+      "pair": 1,
+      "character": "小文",
+      "native_size": [
+        1136,
+        944
+      ],
+      "delivery_size": [
+        1136,
+        944
+      ],
+      "source_head_anchor": [
+        565,
+        110,
+        790
+      ],
+      "target_head_anchor": [
+        568,
+        90,
+        680
+      ],
+      "uniform_scale": 0.8676470588235294,
+      "method": "Connected outer-background color normalization; uniform affine head-anchor alignment; mild native-size UnsharpMask; no 4K upscale",
+      "md5": "90d874a944f5239595196cea3c66301f"
+    },
+    {
+      "file": "02-小感捧花闻香.png",
+      "pair": 1,
+      "character": "小感",
+      "native_size": [
+        1136,
+        944
+      ],
+      "delivery_size": [
+        1136,
+        944
+      ],
+      "source_head_anchor": [
+        580,
+        65,
+        660
+      ],
+      "target_head_anchor": [
+        568,
+        90,
+        680
+      ],
+      "uniform_scale": 0.9915966386554622,
+      "method": "Connected outer-background color normalization; uniform affine head-anchor alignment; mild native-size UnsharpMask; no 4K upscale",
+      "md5": "d4ecd1b83abfdb299ce079f527bbe87c"
+    },
+    {
+      "file": "03-小文递热饮.png",
+      "pair": 2,
+      "character": "小文",
+      "native_size": [
+        1136,
+        944
+      ],
+      "delivery_size": [
+        1136,
+        944
+      ],
+      "source_head_anchor": [
+        565,
+        110,
+        790
+      ],
+      "target_head_anchor": [
+        568,
+        90,
+        680
+      ],
+      "uniform_scale": 0.8676470588235294,
+      "method": "Connected outer-background color normalization; uniform affine head-anchor alignment; mild native-size UnsharpMask; no 4K upscale",
+      "md5": "4917a7a06278c1159547123090f5ee91"
+    },
+    {
+      "file": "04-小感捧杯暖手.png",
+      "pair": 2,
+      "character": "小感",
+      "native_size": [
+        1136,
+        944
+      ],
+      "delivery_size": [
+        1136,
+        944
+      ],
+      "source_head_anchor": [
+        570,
+        70,
+        650
+      ],
+      "target_head_anchor": [
+        568,
+        90,
+        680
+      ],
+      "uniform_scale": 1.0172413793103448,
+      "method": "Connected outer-background color normalization; uniform affine head-anchor alignment; mild native-size UnsharpMask; no 4K upscale",
+      "md5": "6965ae53084d39e344c579305a47c585"
+    },
+    {
+      "file": "05-小文认真读书.png",
+      "pair": 3,
+      "character": "小文",
+      "native_size": [
+        1136,
+        944
+      ],
+      "delivery_size": [
+        1136,
+        944
+      ],
+      "source_head_anchor": [
+        560,
+        90,
+        670
+      ],
+      "target_head_anchor": [
+        568,
+        90,
+        680
+      ],
+      "uniform_scale": 1.0172413793103448,
+      "method": "Connected outer-background color normalization; uniform affine head-anchor alignment; mild native-size UnsharpMask; no 4K upscale",
+      "md5": "250eaf0a9b0da99b3d8143b32e194618"
+    },
+    {
+      "file": "06-小感托腮倾听.png",
+      "pair": 3,
+      "character": "小感",
+      "native_size": [
+        1136,
+        944
+      ],
+      "delivery_size": [
+        1136,
+        944
+      ],
+      "source_head_anchor": [
+        570,
+        65,
+        670
+      ],
+      "target_head_anchor": [
+        568,
+        90,
+        680
+      ],
+      "uniform_scale": 0.9752066115702479,
+      "method": "Connected outer-background color normalization; uniform affine head-anchor alignment; mild native-size UnsharpMask; no 4K upscale",
+      "md5": "062ce3f198aa2b575e5c9e14cead4cf8"
+    },
+    {
+      "file": "07-小文举相机拍照.png",
+      "pair": 4,
+      "character": "小文",
+      "native_size": [
+        1136,
+        944
+      ],
+      "delivery_size": [
+        1136,
+        944
+      ],
+      "source_head_anchor": [
+        560,
+        85,
+        680
+      ],
+      "target_head_anchor": [
+        568,
+        90,
+        680
+      ],
+      "uniform_scale": 0.9915966386554622,
+      "method": "Connected outer-background color normalization; uniform affine head-anchor alignment; mild native-size UnsharpMask; no 4K upscale",
+      "md5": "eefaa623771bd6ab64c43b61e1ec8540"
+    },
+    {
+      "file": "08-小感歪头比耶.png",
+      "pair": 4,
+      "character": "小感",
+      "native_size": [
+        1136,
+        944
+      ],
+      "delivery_size": [
+        1136,
+        944
+      ],
+      "source_head_anchor": [
+        565,
+        65,
+        660
+      ],
+      "target_head_anchor": [
+        568,
+        90,
+        680
+      ],
+      "uniform_scale": 0.9915966386554622,
+      "method": "Connected outer-background color normalization; uniform affine head-anchor alignment; mild native-size UnsharpMask; no 4K upscale",
+      "md5": "3f711291b1c021af7419a33c1c2b952a"
+    },
+    {
+      "file": "09-小文伸手邀请.png",
+      "pair": 5,
+      "character": "小文",
+      "native_size": [
+        1136,
+        944
+      ],
+      "delivery_size": [
+        1136,
+        944
+      ],
+      "source_head_anchor": [
+        565,
+        110,
+        790
+      ],
+      "target_head_anchor": [
+        568,
+        90,
+        680
+      ],
+      "uniform_scale": 0.8676470588235294,
+      "method": "Connected outer-background color normalization; uniform affine head-anchor alignment; mild native-size UnsharpMask; no 4K upscale",
+      "md5": "918317964fc548f7d2c4204e17b7ab98"
+    },
+    {
+      "file": "10-小感害羞伸手回应.png",
+      "pair": 5,
+      "character": "小感",
+      "native_size": [
+        1136,
+        944
+      ],
+      "delivery_size": [
+        1136,
+        944
+      ],
+      "source_head_anchor": [
+        570,
+        65,
+        670
+      ],
+      "target_head_anchor": [
+        568,
+        90,
+        680
+      ],
+      "uniform_scale": 0.9752066115702479,
+      "method": "Connected outer-background color normalization; uniform affine head-anchor alignment; mild native-size UnsharpMask; no 4K upscale",
+      "md5": "16239baa8f7eb109fde54cfba1ff1833"
+    }
+  ]
+}

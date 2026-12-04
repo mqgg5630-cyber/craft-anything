@@ -1,0 +1,71 @@
+{
+  "folder": "1o6AzygD9Pg9IuAtrDwsZh9bDUWC4gaAh",
+  "method": "Fresh Drive search; 12 files; no next_page_token; incomplete_search=false; compare local byte MD5",
+  "verified": 12,
+  "files": [
+    {
+      "file": "images/01-小文递花.png",
+      "cloud_md5": "90d874a944f5239595196cea3c66301f",
+      "match": true
+    },
+    {
+      "file": "images/02-小感捧花闻香.png",
+      "cloud_md5": "d4ecd1b83abfdb299ce079f527bbe87c",
+      "match": true
+    },
+    {
+      "file": "images/03-小文递热饮.png",
+      "cloud_md5": "4917a7a06278c1159547123090f5ee91",
+      "match": true
+    },
+    {
+      "file": "images/04-小感捧杯暖手.png",
+      "cloud_md5": "6965ae53084d39e344c579305a47c585",
+      "match": true
+    },
+    {
+      "file": "images/05-小文认真读书.png",
+      "cloud_md5": "250eaf0a9b0da99b3d8143b32e194618",
+      "match": true
+    },
+    {
+      "file": "images/06-小感托腮倾听.png",
+      "cloud_md5": "062ce3f198aa2b575e5c9e14cead4cf8",
+      "match": true
+    },
+    {
+      "file": "images/07-小文举相机拍照.png",
+      "cloud_md5": "eefaa623771bd6ab64c43b61e1ec8540",
+      "match": true
+    },
+    {
+      "file": "images/08-小感歪头比耶.png",
+      "cloud_md5": "3f711291b1c021af7419a33c1c2b952a",
+      "match": true
+    },
+    {
+      "file": "images/09-小文伸手邀请.png",
+      "cloud_md5": "918317964fc548f7d2c4204e17b7ab98",
+      "match": true
+    },
+    {
+      "file": "images/10-小感害羞伸手回应.png",
+      "cloud_md5": "16239baa8f7eb109fde54cfba1ff1833",
+      "match": true
+    },
+    {
+      "file": "00-新动作男女对应总览.jpg",
+      "cloud_md5": "691e198dab456ace39fb5f7b3cd3074b",
+      "match": true
+    },
+    {
+      "file": "manifest.json",
+      "cloud_md5": "97e0d82b263eb03a15755a5a9aabec73",
+      "match": true
+    }
+  ],
+  "not_uploaded": [
+    "README.md"
+  ],
+  "upload_status": "README blocked by Arena upload rate limit; no further uploads attempted; app says can try after at least15seconds in another reply"
+}
