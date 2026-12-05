@@ -20,8 +20,9 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 from package_duo import border_bg_mask  # noqa: E402
 
-PACK = ROOT / "小文小感-10张双人合体表情包"
-GIF_DIR = ROOT / "小文小感-10张双人合体动态GIF"
+PACK = ROOT / (sys.argv[1] if len(sys.argv) > 1 else "小文小感-10张双人合体表情包")
+GIF_DIR = ROOT / (sys.argv[2] if len(sys.argv) > 2 else "小文小感-10张双人合体动态GIF")
+OVERVIEW = sys.argv[3] if len(sys.argv) > 3 else "00-10张双人合体动态总览.gif"
 GIF_DIR.mkdir(parents=True, exist_ok=True)
 BG = (251, 238, 225)
 FRAMES = 20
@@ -85,7 +86,7 @@ def motion(kind: str, t: float) -> tuple[float, float, float, float, float]:
     if kind == "twitch":
         return 1.0 + 0.012 * math.sin(2 * w), 0.8 * math.sin(w), 0.0, 0.0, t
     if kind == "jump":
-        return 1.0, 0.0, 0.0, -0.045 * abs(math.sin(w)), t
+        return 1.0, 0.0, 0.0, -0.03 * abs(math.sin(w)), t
     return 1.0, 0.0, 0.0, 0.0, t
 
 
@@ -155,7 +156,7 @@ def main() -> None:
             sheet.alpha_composite(piece, (cx + (thumb - s) // 2 + int(thumb * dxf),
                                           cy + (thumb - s) // 2 + int(thumb * dyf)))
         sheet_frames.append(sheet.convert("RGB"))
-    out = GIF_DIR / "00-10张双人合体动态总览.gif"
+    out = GIF_DIR / OVERVIEW
     save_gif(sheet_frames, out)
     print(f"{out.name} {out.stat().st_size} bytes")
     print("GIFs done.")

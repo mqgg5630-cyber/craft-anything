@@ -1,0 +1,112 @@
+{
+  "01-亲亲贴贴冒爱心.png": {
+    "bbox": [
+      140,
+      132,
+      1499,
+      1463
+    ],
+    "zoom": 1.164,
+    "subject_area_before": 0.707,
+    "subject_area_after": 0.957
+  },
+  "02-紧紧抱抱.png": {
+    "bbox": [
+      200,
+      124,
+      1411,
+      1455
+    ],
+    "zoom": 1.189,
+    "subject_area_before": 0.63,
+    "subject_area_after": 0.89
+  },
+  "03-脸颊贴贴蹭.png": {
+    "bbox": [
+      124,
+      132,
+      1475,
+      1459
+    ],
+    "zoom": 1.17,
+    "subject_area_before": 0.7,
+    "subject_area_after": 0.959
+  },
+  "04-击掌欢呼.png": {
+    "bbox": [
+      60,
+      168,
+      1543,
+      1475
+    ],
+    "zoom": 1.067,
+    "subject_area_before": 0.757,
+    "subject_area_after": 0.861
+  },
+  "05-十指相扣牵手.png": {
+    "bbox": [
+      176,
+      104,
+      1463,
+      1499
+    ],
+    "zoom": 1.134,
+    "subject_area_before": 0.701,
+    "subject_area_after": 0.902
+  },
+  "06-合体比心.png": {
+    "bbox": [
+      164,
+      132,
+      1483,
+      1447
+    ],
+    "zoom": 1.199,
+    "subject_area_before": 0.678,
+    "subject_area_after": 0.975
+  },
+  "07-摸头杀.png": {
+    "bbox": [
+      100,
+      132,
+      1503,
+      1463
+    ],
+    "zoom": 1.128,
+    "subject_area_before": 0.729,
+    "subject_area_after": 0.927
+  },
+  "08-背背抱抱.png": {
+    "bbox": [
+      172,
+      116,
+      1431,
+      1463
+    ],
+    "zoom": 1.174,
+    "subject_area_before": 0.662,
+    "subject_area_after": 0.913
+  },
+  "09-耳贴耳悄悄话.png": {
+    "bbox": [
+      96,
+      140,
+      1503,
+      1455
+    ],
+    "zoom": 1.124,
+    "subject_area_before": 0.723,
+    "subject_area_after": 0.914
+  },
+  "10-一起跳跃.png": {
+    "bbox": [
+      136,
+      152,
+      1463,
+      1443
+    ],
+    "zoom": 1.192,
+    "subject_area_before": 0.669,
+    "subject_area_after": 0.951
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "source": "skills/xiaowen-xiaogan-tongkuan/assets/couple-wallpaper.jpg",
+  "frames": 32,
+  "frame_ms": 90,
+  "loop_seconds": 2.88,
+  "sway_deg": 1.1,
+  "outputs": {
+    "小文小感-聊天背景-眨眼晃头-720x1630.gif": 6308880,
+    "小文小感-聊天背景-眨眼晃头-905x2048.gif": 9554545,
+    "小文小感-聊天背景-眨眼晃头-905x2048.mp4": 1109124,
+    "小文小感-聊天背景-眨眼晃头-铺满版-480x480.gif": 2758891,
+    "小文小感-聊天背景-眨眼晃头-铺满版-905x905.gif": 9406509
+  }
+}
