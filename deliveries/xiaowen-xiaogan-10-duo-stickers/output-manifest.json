@@ -1,0 +1,187 @@
+{
+  "project": "xiaowen-xiaogan-10-duo-stickers",
+  "title": "小文 × 小感 · 10 张双人合体情侣表情包（1600×1600 统一规格）",
+  "installed_skills": [
+    "skills/xiaowen-xiaogan-tongkuan/SKILL.md",
+    "skills/fixed-ip-4k-sticker-pack/SKILL.md",
+    "skills/fixed-ip-4k-anime-video/SKILL.md"
+  ],
+  "uniform_resolution_px": [
+    1600,
+    1600
+  ],
+  "folder": "小文小感-10张双人合体表情包",
+  "count": 10,
+  "items": [
+    {
+      "id": "01",
+      "filename": "01-亲亲贴贴冒爱心.png",
+      "label": "双人合体 · 亲亲贴贴",
+      "action_description": "脸贴脸闭眼微笑，中间飘粉色小爱心",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 2184587,
+      "md5": "667ff83e92ba526a3c51481c8c37b1c7"
+    },
+    {
+      "id": "02",
+      "filename": "02-紧紧抱抱.png",
+      "label": "双人合体 · 紧紧抱抱",
+      "action_description": "双臂环抱紧紧相拥，闭眼满足微笑",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 2026668,
+      "md5": "13913b0c62b6060d34a725ad4539fd98"
+    },
+    {
+      "id": "03",
+      "filename": "03-脸颊贴贴蹭.png",
+      "label": "双人合体 · 脸颊贴贴蹭",
+      "action_description": "脸颊贴脸蹭蹭，狐耳相触眯眼欢笑",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 1990082,
+      "md5": "c0f173a7ec3867782502e6a62b56de7a"
+    },
+    {
+      "id": "04",
+      "filename": "04-击掌欢呼.png",
+      "label": "双人合体 · 击掌欢呼",
+      "action_description": "双手击掌碰中间，星星迸溅张嘴欢呼",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 2201410,
+      "md5": "93dd4361ef146a1e53e4f732d3b1bfbc"
+    },
+    {
+      "id": "05",
+      "filename": "05-十指相扣牵手.png",
+      "label": "双人合体 · 十指相扣牵手",
+      "action_description": "十指相扣牵手并肩，温柔对视微笑",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 1959800,
+      "md5": "6a729a57a9aee049236e489f97adf9f6"
+    },
+    {
+      "id": "06",
+      "filename": "06-合体比心.png",
+      "label": "双人合体 · 合体比心",
+      "action_description": "各出一只手在中间合成一颗大爱心",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 2042625,
+      "md5": "092667d0eae5cb9ba5f8e373d5bc2f2f"
+    },
+    {
+      "id": "07",
+      "filename": "07-摸头杀.png",
+      "label": "双人合体 · 摸头杀",
+      "action_description": "男生轻摸女生头顶，女生闭眼脸红享受",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 2066494,
+      "md5": "69958561f59931e48fdd3c82d4579c88"
+    },
+    {
+      "id": "08",
+      "filename": "08-背背抱抱.png",
+      "label": "双人合体 · 背背抱抱",
+      "action_description": "女生从背后抱住男生，回头对视微笑",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 2136785,
+      "md5": "dd266925e01bff524a4a197e9eebd049"
+    },
+    {
+      "id": "09",
+      "filename": "09-耳贴耳悄悄话.png",
+      "label": "双人合体 · 耳贴耳悄悄话",
+      "action_description": "女生凑耳边说悄悄话，男生惊喜微笑",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 2140273,
+      "md5": "94d0c7bb9cb8e34e6e958dd2e732bb9c"
+    },
+    {
+      "id": "10",
+      "filename": "10-一起跳跃.png",
+      "label": "双人合体 · 一起跳跃",
+      "action_description": "双人腾空跳跃欢呼，星星与动态线环绕",
+      "native_raw_px": [
+        1024,
+        1024
+      ],
+      "final_px": [
+        1600,
+        1600
+      ],
+      "aspect_ratio": "1:1",
+      "bytes": 1881124,
+      "md5": "15848477e5489ae9bbe24c2cba6209f3"
+    }
+  ]
+}
