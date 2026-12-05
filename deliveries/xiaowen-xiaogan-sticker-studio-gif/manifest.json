@@ -1,0 +1,315 @@
+{
+ "title": "小文小感双人合体动态表情",
+ "style": "smooth",
+ "count": 20,
+ "character": {
+  "name": "小文×小感",
+  "reference": "../../skills/xiaowen-xiaogan-tongkuan/assets/couple-wallpaper.jpg",
+  "anchors": "boy with grey-brown messy hair and orange-white fox ears, girl with blonde wavy long hair and white-orange fox ears, matching cream hoodies"
+ },
+ "palette": {
+  "ink": "#5A3A2E",
+  "accent": "#FF7A9A",
+  "outline": "#FFFFFF"
+ },
+ "caption": {
+  "fx": "static",
+  "pos": "bottom"
+ },
+ "platforms": [
+  "generic",
+  "wechat"
+ ],
+ "groups": [
+  {
+   "name": "双人合体",
+   "entries": [
+    {
+     "text": "",
+     "name": "01-亲亲贴贴冒爱心",
+     "motion": "pop",
+     "amp": 0.5,
+     "icon": "heart",
+     "sprites": [
+      "sprites/01-亲亲贴贴冒爱心-A.png",
+      "sprites/01-亲亲贴贴冒爱心-B.png",
+      "sprites/01-亲亲贴贴冒爱心-A.png",
+      "sprites/01-亲亲贴贴冒爱心-B.png"
+     ],
+     "timing": [
+      3,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "text": "",
+     "name": "02-紧紧抱抱",
+     "motion": "wiggle",
+     "amp": 0.9,
+     "icon": "none",
+     "sprites": [
+      "sprites/02-紧紧抱抱-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "03-脸颊贴贴蹭",
+     "motion": "shake_head",
+     "amp": 1.0,
+     "icon": "none",
+     "sprites": [
+      "sprites/03-脸颊贴贴蹭-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "04-击掌欢呼",
+     "motion": "hop2",
+     "amp": 0.7,
+     "icon": "spark",
+     "sprites": [
+      "sprites/04-击掌欢呼-B.png",
+      "sprites/04-击掌欢呼-A.png",
+      "sprites/04-击掌欢呼-B.png",
+      "sprites/04-击掌欢呼-A.png"
+     ],
+     "timing": [
+      3,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "text": "",
+     "name": "05-十指相扣牵手",
+     "motion": "hop2",
+     "amp": 0.6,
+     "icon": "none",
+     "sprites": [
+      "sprites/05-十指相扣牵手-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "06-合体比心",
+     "motion": "heartbeat",
+     "amp": 1.0,
+     "icon": "none",
+     "sprites": [
+      "sprites/06-合体比心-A.png",
+      "sprites/06-合体比心-B.png",
+      "sprites/06-合体比心-A.png",
+      "sprites/06-合体比心-B.png"
+     ],
+     "timing": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "text": "",
+     "name": "07-摸头杀",
+     "motion": "breathe",
+     "amp": 1.0,
+     "icon": "heart",
+     "sprites": [
+      "sprites/07-摸头杀-A.png",
+      "sprites/07-摸头杀-B.png",
+      "sprites/07-摸头杀-A.png",
+      "sprites/07-摸头杀-B.png",
+      "sprites/07-摸头杀-A.png",
+      "sprites/07-摸头杀-B.png"
+     ],
+     "timing": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "text": "",
+     "name": "08-背背抱抱",
+     "motion": "sway",
+     "amp": 0.5,
+     "icon": "none",
+     "sprites": [
+      "sprites/08-背背抱抱-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "09-耳贴耳悄悄话",
+     "motion": "lean",
+     "amp": 1.0,
+     "icon": "spark",
+     "sprites": [
+      "sprites/09-耳贴耳悄悄话-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "10-一起跳跃",
+     "motion": "jump",
+     "amp": 1.0,
+     "icon": "spark",
+     "sprites": [
+      "sprites/10-一起跳跃-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "11-公主抱",
+     "motion": "sway",
+     "amp": 0.6,
+     "icon": "none",
+     "sprites": [
+      "sprites/11-公主抱-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "12-依偎睡觉",
+     "motion": "breathe",
+     "amp": 1.3,
+     "icon": "none",
+     "sprites": [
+      "sprites/12-依偎睡觉-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "13-共撑一把伞",
+     "motion": "sway",
+     "amp": 0.4,
+     "icon": "none",
+     "sprites": [
+      "sprites/13-共撑一把伞-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "14-比耶自拍",
+     "motion": "hop2",
+     "amp": 0.5,
+     "icon": "spark",
+     "sprites": [
+      "sprites/14-比耶自拍-A.png",
+      "sprites/14-比耶自拍-B.png",
+      "sprites/14-比耶自拍-A.png",
+      "sprites/14-比耶自拍-B.png"
+     ],
+     "timing": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "text": "",
+     "name": "15-捏脸揉脸",
+     "motion": "wiggle",
+     "amp": 0.6,
+     "icon": "none",
+     "sprites": [
+      "sprites/15-捏脸揉脸-A.png",
+      "sprites/15-捏脸揉脸-B.png",
+      "sprites/15-捏脸揉脸-A.png",
+      "sprites/15-捏脸揉脸-B.png",
+      "sprites/15-捏脸揉脸-A.png",
+      "sprites/15-捏脸揉脸-B.png"
+     ],
+     "timing": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "text": "",
+     "name": "16-共围一条围巾",
+     "motion": "wiggle",
+     "amp": 0.6,
+     "icon": "none",
+     "sprites": [
+      "sprites/16-共围一条围巾-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "17-靠肩看星星",
+     "motion": "float",
+     "amp": 0.6,
+     "icon": "spark",
+     "sprites": [
+      "sprites/17-靠肩看星星-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "18-拉钩约定",
+     "motion": "nod",
+     "amp": 1.0,
+     "icon": "none",
+     "sprites": [
+      "sprites/18-拉钩约定-A.png",
+      "sprites/18-拉钩约定-B.png",
+      "sprites/18-拉钩约定-A.png",
+      "sprites/18-拉钩约定-B.png"
+     ],
+     "timing": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "text": "",
+     "name": "19-生气哄哄",
+     "motion": "breathe",
+     "amp": 1.0,
+     "icon": "none",
+     "sprites": [
+      "sprites/19-生气哄哄-A.png",
+      "sprites/19-生气哄哄-B.png"
+     ],
+     "timing": [
+      3,
+      2
+     ]
+    },
+    {
+     "text": "",
+     "name": "20-牵手转圈跳舞",
+     "motion": "dance",
+     "amp": 1.0,
+     "icon": "spark",
+     "sprites": [
+      "sprites/20-牵手转圈跳舞-A.png",
+      "sprites/20-牵手转圈跳舞-M.png",
+      "sprites/20-牵手转圈跳舞-A.png",
+      "sprites/20-牵手转圈跳舞-M.png"
+     ],
+     "timing": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+b74963f80b365865c41ed1b2664f5abcda4efab2 2026-11-12
+source: https://github.com/fantuan-lab/animated-sticker-studio (MIT) — vendored without examples/
+local patches (scripts/build_pack.py):
+  1. optional entry field "name" used for output filenames when "text" is empty (zero-text stickers keep meaningful names)
+  2. caption-free art box enlarged 0.84x0.78 -> 0.95x0.92 (base 0.91 -> 0.965) so the duo fills the sticker canvas
+  3. caption-free baseline follows the shrink factor (art stays vertically centred instead of hugging the bottom edge)
+  4. render_fitted shrink step 0.92 -> 0.96 (keeps the largest size that still fits)

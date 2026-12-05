@@ -1,0 +1,632 @@
+{
+ "title": "小文小感双人合体动态表情",
+ "count": 20,
+ "platforms": [
+  "generic",
+  "wechat"
+ ],
+ "pack_issues": [],
+ "stickers": {
+  "1": {
+   "text": "",
+   "motion": "pop",
+   "keys": 4,
+   "by_platform": {
+    "generic": {
+     "file": "001-01-亲亲贴贴冒爱心.gif",
+     "bytes": 990073,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 10.97,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "001-01-亲亲贴贴冒爱心.gif",
+     "bytes": 331846,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 12,
+     "motion": 14.25,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "2": {
+   "text": "",
+   "motion": "wiggle",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "002-02-紧紧抱抱.gif",
+     "bytes": 902159,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 23,
+     "motion": 20.85,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    },
+    "wechat": {
+     "file": "002-02-紧紧抱抱.gif",
+     "bytes": 338002,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 11,
+     "motion": 27.84,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "3": {
+   "text": "",
+   "motion": "shake_head",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "003-03-脸颊贴贴蹭.gif",
+     "bytes": 888377,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 19,
+     "motion": 14.16,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    },
+    "wechat": {
+     "file": "003-03-脸颊贴贴蹭.gif",
+     "bytes": 333995,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 7,
+     "motion": 18.74,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "4": {
+   "text": "",
+   "motion": "hop2",
+   "keys": 4,
+   "by_platform": {
+    "generic": {
+     "file": "004-04-击掌欢呼.gif",
+     "bytes": 965708,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 27.32,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=160"
+    },
+    "wechat": {
+     "file": "004-04-击掌欢呼.gif",
+     "bytes": 460588,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 26.33,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    }
+   }
+  },
+  "5": {
+   "text": "",
+   "motion": "hop2",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "005-05-十指相扣牵手.gif",
+     "bytes": 911692,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 25.04,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "005-05-十指相扣牵手.gif",
+     "bytes": 492756,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 23.7,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    }
+   }
+  },
+  "6": {
+   "text": "",
+   "motion": "heartbeat",
+   "keys": 4,
+   "by_platform": {
+    "generic": {
+     "file": "006-06-合体比心.gif",
+     "bytes": 857099,
+     "frames": 20,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 20,
+     "motion": 14.27,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "006-06-合体比心.gif",
+     "bytes": 463953,
+     "frames": 20,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 20,
+     "motion": 13.67,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    }
+   }
+  },
+  "7": {
+   "text": "",
+   "motion": "breathe",
+   "keys": 6,
+   "by_platform": {
+    "generic": {
+     "file": "007-07-摸头杀.gif",
+     "bytes": 897239,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 10.93,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    },
+    "wechat": {
+     "file": "007-07-摸头杀.gif",
+     "bytes": 344722,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 12,
+     "motion": 16.82,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "8": {
+   "text": "",
+   "motion": "sway",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "008-08-背背抱抱.gif",
+     "bytes": 959462,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 13,
+     "motion": 18.8,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    },
+    "wechat": {
+     "file": "008-08-背背抱抱.gif",
+     "bytes": 347392,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 7,
+     "motion": 24.16,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "9": {
+   "text": "",
+   "motion": "lean",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "009-09-耳贴耳悄悄话.gif",
+     "bytes": 898393,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 19.32,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "009-09-耳贴耳悄悄话.gif",
+     "bytes": 484826,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 18.72,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    }
+   }
+  },
+  "10": {
+   "text": "",
+   "motion": "jump",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "010-10-一起跳跃.gif",
+     "bytes": 803691,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 19.65,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=256"
+    },
+    "wechat": {
+     "file": "010-10-一起跳跃.gif",
+     "bytes": 497493,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 18.97,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=256"
+    }
+   }
+  },
+  "11": {
+   "text": "",
+   "motion": "sway",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "011-11-公主抱.gif",
+     "bytes": 877087,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 13,
+     "motion": 19.62,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    },
+    "wechat": {
+     "file": "011-11-公主抱.gif",
+     "bytes": 354653,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 7,
+     "motion": 28.77,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "12": {
+   "text": "",
+   "motion": "breathe",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "012-12-依偎睡觉.gif",
+     "bytes": 937875,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 13,
+     "motion": 10.38,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    },
+    "wechat": {
+     "file": "012-12-依偎睡觉.gif",
+     "bytes": 347281,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 7,
+     "motion": 15.14,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "13": {
+   "text": "",
+   "motion": "sway",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "013-13-共撑一把伞.gif",
+     "bytes": 941783,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 13,
+     "motion": 16.81,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    },
+    "wechat": {
+     "file": "013-13-共撑一把伞.gif",
+     "bytes": 355055,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 7,
+     "motion": 22.29,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "14": {
+   "text": "",
+   "motion": "hop2",
+   "keys": 4,
+   "by_platform": {
+    "generic": {
+     "file": "014-14-比耶自拍.gif",
+     "bytes": 619149,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 12,
+     "motion": 35.95,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    },
+    "wechat": {
+     "file": "014-14-比耶自拍.gif",
+     "bytes": 372462,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 12,
+     "motion": 34.99,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "15": {
+   "text": "",
+   "motion": "wiggle",
+   "keys": 6,
+   "by_platform": {
+    "generic": {
+     "file": "015-15-捏脸揉脸.gif",
+     "bytes": 919728,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 18.13,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    },
+    "wechat": {
+     "file": "015-15-捏脸揉脸.gif",
+     "bytes": 340147,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 12,
+     "motion": 24.85,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "16": {
+   "text": "",
+   "motion": "wiggle",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "016-16-共围一条围巾.gif",
+     "bytes": 931943,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 23,
+     "motion": 18.11,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    },
+    "wechat": {
+     "file": "016-16-共围一条围巾.gif",
+     "bytes": 349624,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 11,
+     "motion": 24.96,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "17": {
+   "text": "",
+   "motion": "float",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "017-17-靠肩看星星.gif",
+     "bytes": 895605,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 19.19,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    },
+    "wechat": {
+     "file": "017-17-靠肩看星星.gif",
+     "bytes": 335635,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 12,
+     "motion": 25.62,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "18": {
+   "text": "",
+   "motion": "nod",
+   "keys": 4,
+   "by_platform": {
+    "generic": {
+     "file": "018-18-拉钩约定.gif",
+     "bytes": 976242,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 14.2,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    },
+    "wechat": {
+     "file": "018-18-拉钩约定.gif",
+     "bytes": 365433,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 12,
+     "motion": 17.72,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "19": {
+   "text": "",
+   "motion": "breathe",
+   "keys": 2,
+   "by_platform": {
+    "generic": {
+     "file": "019-19-生气哄哄.gif",
+     "bytes": 970218,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 15,
+     "motion": 8.12,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "019-19-生气哄哄.gif",
+     "bytes": 309135,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 8,
+     "motion": 12.07,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "20": {
+   "text": "",
+   "motion": "dance",
+   "keys": 4,
+   "by_platform": {
+    "generic": {
+     "file": "020-20-牵手转圈跳舞.gif",
+     "bytes": 996119,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 23,
+     "motion": 33.02,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=160"
+    },
+    "wechat": {
+     "file": "020-20-牵手转圈跳舞.gif",
+     "bytes": 471538,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 23,
+     "motion": 32.04,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    }
+   }
+  }
+ },
+ "zip": "out/小文小感双人合体动态表情-20张.zip"
+}
