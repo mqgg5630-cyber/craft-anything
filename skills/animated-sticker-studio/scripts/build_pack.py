@@ -138,7 +138,7 @@ def load_manifest(path: Path, font_arg, font_index):
                 problems.append(f"#{n} timing 数量要和 sprites 一样")
             names.append(e.get("name", "").strip())
             entries.append(Entry(n, g["name"], gi, text, motion, icon, paths, timing, fx, float(e.get("amp", 1.0)),
-                                 style, g.get("ink", pal.get("ink", "#3B2A5A")),
+                                 style, e.get("ink", g.get("ink", pal.get("ink", "#3B2A5A"))),  # local patch: per-entry ink
                                  g.get("accent", pal.get("accent", "#FF7AA8")),
                                  pal.get("outline", "#FFFFFF"), cap.get("pos", "bottom"), font))
     if problems:
@@ -210,9 +210,10 @@ def render_frames(entry: Entry, S: int, n_frames: int, shrink: float = 1.0):
         scale = 2
         G = S * 2  # supersample
     # local patch: caption-free stickers fill the canvas (0.84/0.78/0.91 upstream -> 0.95/0.92/0.965)
-    box_w = G * (0.78 if caption else 0.95) * shrink
-    box_h = G * (0.62 if caption else 0.92) * shrink
-    base_y = G * (0.76 if caption else 0.505 + 0.46 * shrink)  # local patch: stays centred when shrunk
+    # local patch: captioned art bigger too (upstream 0.78/0.62/0.76); caption overlaps the hoodie hem a little
+    box_w = G * (0.90 if caption else 0.95) * shrink
+    box_h = G * (0.80 if caption else 0.92) * shrink
+    base_y = G * (0.06 + 0.80 * shrink if caption else 0.505 + 0.46 * shrink)  # local patch: stays centred when shrunk
     keys = load_keys(entry, box_w, box_h, pixel)
     outline_r = (1.6 if pixel else G * 0.013)
     resample = NEAREST if pixel else BICUBIC

@@ -1,0 +1,322 @@
+{
+ "title": "小文小感日常带字动态表情",
+ "count": 10,
+ "platforms": [
+  "generic",
+  "wechat"
+ ],
+ "pack_issues": [],
+ "stickers": {
+  "1": {
+   "text": "早安",
+   "motion": "breathe",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "001-早安.gif",
+     "bytes": 967491,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 11.02,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "001-早安.gif",
+     "bytes": 325650,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 12,
+     "motion": 16.57,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "2": {
+   "text": "干饭啦",
+   "motion": "nod",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "002-干饭啦.gif",
+     "bytes": 921160,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 14.0,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    },
+    "wechat": {
+     "file": "002-干饭啦.gif",
+     "bytes": 352261,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 12,
+     "motion": 16.96,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "3": {
+   "text": "搬砖中",
+   "motion": "tremble",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "003-搬砖中.gif",
+     "bytes": 904467,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 18,
+     "motion": 24.89,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "003-搬砖中.gif",
+     "bytes": 495106,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 18,
+     "motion": 24.0,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    }
+   }
+  },
+  "4": {
+   "text": "摸鱼中",
+   "motion": "peek",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "004-摸鱼中.gif",
+     "bytes": 885701,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 11.42,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "004-摸鱼中.gif",
+     "bytes": 490777,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 9.79,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    }
+   }
+  },
+  "5": {
+   "text": "在吗",
+   "motion": "lean",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "005-在吗.gif",
+     "bytes": 957548,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 13.29,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=160"
+    },
+    "wechat": {
+     "file": "005-在吗.gif",
+     "bytes": 465389,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 12.22,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    }
+   }
+  },
+  "6": {
+   "text": "收到",
+   "motion": "hop2",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "006-收到.gif",
+     "bytes": 826904,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 15.45,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=256"
+    },
+    "wechat": {
+     "file": "006-收到.gif",
+     "bytes": 477002,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 13.38,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=256"
+    }
+   }
+  },
+  "7": {
+   "text": "买买买",
+   "motion": "rush",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "007-买买买.gif",
+     "bytes": 941049,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 14,
+     "motion": 25.46,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=160"
+    },
+    "wechat": {
+     "file": "007-买买买.gif",
+     "bytes": 429548,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 14,
+     "motion": 23.53,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    }
+   }
+  },
+  "8": {
+   "text": "追剧中",
+   "motion": "breathe",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "008-追剧中.gif",
+     "bytes": 926832,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 18,
+     "motion": 7.37,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    },
+    "wechat": {
+     "file": "008-追剧中.gif",
+     "bytes": 350402,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 10,
+     "motion": 11.63,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "9": {
+   "text": "累瘫了",
+   "motion": "droop",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "009-累瘫了.gif",
+     "bytes": 981262,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 18.71,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "009-累瘫了.gif",
+     "bytes": 324419,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 12,
+     "motion": 26.03,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "10": {
+   "text": "洗洗睡",
+   "motion": "sway",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "010-洗洗睡.gif",
+     "bytes": 935810,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 15.73,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "010-洗洗睡.gif",
+     "bytes": 322070,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 12,
+     "motion": 22.05,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  }
+ },
+ "zip": "out/小文小感日常带字动态表情-10张.zip"
+}

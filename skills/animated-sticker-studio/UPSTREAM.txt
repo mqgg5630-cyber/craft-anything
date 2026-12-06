@@ -5,3 +5,5 @@ local patches (scripts/build_pack.py):
   2. caption-free art box enlarged 0.84x0.78 -> 0.95x0.92 (base 0.91 -> 0.965) so the duo fills the sticker canvas
   3. caption-free baseline follows the shrink factor (art stays vertically centred instead of hugging the bottom edge)
   4. render_fitted shrink step 0.92 -> 0.96 (keeps the largest size that still fits)
+  5. optional per-entry "ink" (caption colour) overrides group/palette ink
+  6. captioned art box 0.78x0.62 -> 0.90x0.80, art bottom at 0.86 (caption overlaps hem slightly; was 0.76)

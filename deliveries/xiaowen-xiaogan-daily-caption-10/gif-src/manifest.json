@@ -1,0 +1,150 @@
+{
+ "title": "小文小感日常带字动态表情",
+ "style": "smooth",
+ "count": 10,
+ "character": {
+  "name": "小文×小感",
+  "reference": "../../../skills/xiaowen-xiaogan-tongkuan/assets/couple-wallpaper.jpg",
+  "anchors": "boy with grey-brown messy hair and orange-white fox ears, girl with blonde wavy long hair and white-orange fox ears, matching cream hoodies"
+ },
+ "palette": {
+  "ink": "#965C3C",
+  "accent": "#FF7A9A",
+  "outline": "#FFFFFF"
+ },
+ "caption": {
+  "fx": "pop",
+  "pos": "bottom"
+ },
+ "platforms": [
+  "generic",
+  "wechat"
+ ],
+ "groups": [
+  {
+   "name": "日常",
+   "entries": [
+    {
+     "text": "早安",
+     "name": "31-早安",
+     "ink": "#F0923C",
+     "motion": "breathe",
+     "amp": 1.4,
+     "icon": "spark",
+     "caption_fx": "pop",
+     "sprites": [
+      "sprites/31-早安.png"
+     ]
+    },
+    {
+     "text": "干饭啦",
+     "name": "32-干饭啦",
+     "ink": "#F0923C",
+     "motion": "nod",
+     "amp": 1.0,
+     "icon": "none",
+     "caption_fx": "shake",
+     "sprites": [
+      "sprites/32-干饭啦.png"
+     ]
+    },
+    {
+     "text": "搬砖中",
+     "name": "33-搬砖中",
+     "ink": "#628CC4",
+     "motion": "tremble",
+     "amp": 0.7,
+     "icon": "none",
+     "caption_fx": "type",
+     "sprites": [
+      "sprites/33-搬砖中.png"
+     ]
+    },
+    {
+     "text": "摸鱼中",
+     "name": "34-摸鱼中",
+     "ink": "#6EAA6E",
+     "motion": "peek",
+     "amp": 1.0,
+     "icon": "none",
+     "caption_fx": "wave",
+     "sprites": [
+      "sprites/34-摸鱼中.png"
+     ]
+    },
+    {
+     "text": "在吗",
+     "name": "35-在吗",
+     "ink": "#FF7A9A",
+     "motion": "lean",
+     "amp": 0.8,
+     "icon": "none",
+     "caption_fx": "pop",
+     "sprites": [
+      "sprites/35-在吗.png"
+     ]
+    },
+    {
+     "text": "收到",
+     "name": "36-收到",
+     "ink": "#628CC4",
+     "motion": "hop2",
+     "amp": 0.6,
+     "icon": "none",
+     "caption_fx": "pop",
+     "sprites": [
+      "sprites/36-收到.png"
+     ]
+    },
+    {
+     "text": "买买买",
+     "name": "37-买买买",
+     "ink": "#FF7A9A",
+     "motion": "rush",
+     "amp": 0.8,
+     "icon": "none",
+     "caption_fx": "shake",
+     "sprites": [
+      "sprites/37-买买买.png"
+     ]
+    },
+    {
+     "text": "追剧中",
+     "name": "38-追剧中",
+     "ink": "#965C3C",
+     "motion": "breathe",
+     "amp": 0.9,
+     "icon": "none",
+     "caption_fx": "type",
+     "sprites": [
+      "sprites/38-追剧中.png"
+     ]
+    },
+    {
+     "text": "累瘫了",
+     "name": "39-累瘫了",
+     "ink": "#965C3C",
+     "motion": "droop",
+     "amp": 1.0,
+     "icon": "none",
+     "caption_fx": "wave",
+     "sprites": [
+      "sprites/39-累瘫了.png"
+     ]
+    },
+    {
+     "text": "洗洗睡",
+     "name": "40-洗洗睡",
+     "ink": "#628CC4",
+     "motion": "sway",
+     "amp": 0.5,
+     "icon": "zzz",
+     "caption_fx": "wave",
+     "sprites": [
+      "sprites/40-洗洗睡.png"
+     ]
+    }
+   ]
+  }
+ ]
+}
