@@ -1,0 +1,120 @@
+{
+ "title": "小文小感双人合体动态表情-第三套",
+ "style": "smooth",
+ "count": 9,
+ "character": {
+  "name": "小文×小感",
+  "reference": "../../../skills/xiaowen-xiaogan-tongkuan/assets/couple-wallpaper.jpg",
+  "anchors": "boy with grey-brown messy hair and orange-white fox ears, girl with blonde wavy long hair and white-orange fox ears, matching cream hoodies"
+ },
+ "palette": {
+  "ink": "#5A3A2E",
+  "accent": "#FF7A9A",
+  "outline": "#FFFFFF"
+ },
+ "caption": {
+  "fx": "static",
+  "pos": "bottom"
+ },
+ "platforms": [
+  "generic",
+  "wechat"
+ ],
+ "groups": [
+  {
+   "name": "双人合体",
+   "entries": [
+    {
+     "text": "",
+     "name": "21-小文吃饼饼",
+     "motion": "nod",
+     "amp": 1.0,
+     "icon": "none",
+     "sprites": [
+      "sprites/21-小文吃饼饼-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "22-小感吃玉米",
+     "motion": "shake_head",
+     "amp": 0.9,
+     "icon": "none",
+     "sprites": [
+      "sprites/22-小感吃玉米-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "23-小感打小文",
+     "motion": "stomp",
+     "amp": 1.0,
+     "icon": "none",
+     "sprites": [
+      "sprites/23-小感打小文-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "24-小感嘟嘴",
+     "motion": "lean",
+     "amp": 1.0,
+     "icon": "none",
+     "sprites": [
+      "sprites/24-小感嘟嘴-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "25-弹脑门",
+     "motion": "startle",
+     "amp": 1.0,
+     "icon": "none",
+     "sprites": [
+      "sprites/25-弹脑门-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "26-揪狐狸耳朵",
+     "motion": "wiggle",
+     "amp": 0.8,
+     "icon": "none",
+     "sprites": [
+      "sprites/26-揪狐狸耳朵-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "27-吹泡泡糖",
+     "motion": "breathe",
+     "amp": 1.6,
+     "icon": "none",
+     "sprites": [
+      "sprites/27-吹泡泡糖-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "28-挠痒痒",
+     "motion": "tremble",
+     "amp": 1.0,
+     "icon": "none",
+     "sprites": [
+      "sprites/28-挠痒痒-A.png"
+     ]
+    },
+    {
+     "text": "",
+     "name": "29-背对背哼",
+     "motion": "sway",
+     "amp": 0.6,
+     "icon": "none",
+     "sprites": [
+      "sprites/29-背对背哼-A.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

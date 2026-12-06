@@ -1,0 +1,291 @@
+{
+ "title": "小文小感双人合体动态表情-第三套",
+ "count": 9,
+ "platforms": [
+  "generic",
+  "wechat"
+ ],
+ "pack_issues": [],
+ "stickers": {
+  "1": {
+   "text": "",
+   "motion": "nod",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "001-21-小文吃饼饼.gif",
+     "bytes": 959283,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 12.51,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "001-21-小文吃饼饼.gif",
+     "bytes": 320203,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 12,
+     "motion": 15.49,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "2": {
+   "text": "",
+   "motion": "shake_head",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "002-22-小感吃玉米.gif",
+     "bytes": 967424,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 19,
+     "motion": 13.75,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    },
+    "wechat": {
+     "file": "002-22-小感吃玉米.gif",
+     "bytes": 352284,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 7,
+     "motion": 19.92,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "3": {
+   "text": "",
+   "motion": "stomp",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "003-23-小感打小文.gif",
+     "bytes": 995670,
+     "frames": 22,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 20,
+     "motion": 17.32,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=160"
+    },
+    "wechat": {
+     "file": "003-23-小感打小文.gif",
+     "bytes": 468271,
+     "frames": 22,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 20,
+     "motion": 16.55,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    }
+   }
+  },
+  "4": {
+   "text": "",
+   "motion": "lean",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "004-24-小感嘟嘴.gif",
+     "bytes": 807808,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 11.78,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=256"
+    },
+    "wechat": {
+     "file": "004-24-小感嘟嘴.gif",
+     "bytes": 459854,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 10.67,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=160"
+    }
+   }
+  },
+  "5": {
+   "text": "",
+   "motion": "startle",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "005-25-弹脑门.gif",
+     "bytes": 927283,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 12.85,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=256"
+    },
+    "wechat": {
+     "file": "005-25-弹脑门.gif",
+     "bytes": 449817,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 11.6,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    }
+   }
+  },
+  "6": {
+   "text": "",
+   "motion": "wiggle",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "006-26-揪狐狸耳朵.gif",
+     "bytes": 959672,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 23,
+     "motion": 19.67,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "006-26-揪狐狸耳朵.gif",
+     "bytes": 321352,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 11,
+     "motion": 26.68,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "7": {
+   "text": "",
+   "motion": "breathe",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "007-27-吹泡泡糖.gif",
+     "bytes": 894581,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 13,
+     "motion": 11.12,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    },
+    "wechat": {
+     "file": "007-27-吹泡泡糖.gif",
+     "bytes": 339811,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 7,
+     "motion": 16.38,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "8": {
+   "text": "",
+   "motion": "tremble",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "008-28-挠痒痒.gif",
+     "bytes": 881263,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 10,
+     "motion": 27.69,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "008-28-挠痒痒.gif",
+     "bytes": 490829,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 10,
+     "motion": 26.53,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    }
+   }
+  },
+  "9": {
+   "text": "",
+   "motion": "sway",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "009-29-背对背哼.gif",
+     "bytes": 888684,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 13,
+     "motion": 18.83,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    },
+    "wechat": {
+     "file": "009-29-背对背哼.gif",
+     "bytes": 330588,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 7,
+     "motion": 26.0,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  }
+ },
+ "zip": "out/小文小感双人合体动态表情-第三套-9张.zip"
+}
