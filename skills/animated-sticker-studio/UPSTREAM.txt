@@ -6,4 +6,5 @@ local patches (scripts/build_pack.py):
   3. caption-free baseline follows the shrink factor (art stays vertically centred instead of hugging the bottom edge)
   4. render_fitted shrink step 0.92 -> 0.96 (keeps the largest size that still fits)
   5. optional per-entry "ink" (caption colour) overrides group/palette ink
-  6. captioned art box 0.78x0.62 -> 0.90x0.80, art bottom at 0.86 (caption overlaps hem slightly; was 0.76)
+  6. captioned art box 0.78x0.62 -> 0.90x0.80, art bottom at 0.86 (caption overlaps hem slightly; was 0.76); shrunk art stays centred above the caption
+  7. optional manifest caption.stroke = caption outline colour, independent of the white die-cut outline

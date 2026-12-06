@@ -1,0 +1,141 @@
+{
+ "title": "小文小感哥哥篇带字动态表情",
+ "style": "smooth",
+ "count": 10,
+ "character": {
+  "name": "小文×小感",
+  "reference": "../../../skills/xiaowen-xiaogan-tongkuan/assets/couple-wallpaper.jpg",
+  "anchors": "boy with grey-brown messy hair and orange-white fox ears, girl with blonde wavy long hair and white-orange fox ears, matching cream hoodies"
+ },
+ "palette": {
+  "ink": "#FFFFFF",
+  "accent": "#FF7A9A",
+  "outline": "#FFFFFF"
+ },
+ "caption": {
+  "fx": "pop",
+  "pos": "bottom",
+  "stroke": "#2A1C17"
+ },
+ "platforms": [
+  "generic",
+  "wechat"
+ ],
+ "groups": [
+  {
+   "name": "哥哥篇",
+   "entries": [
+    {
+     "text": "打哥哥",
+     "name": "41-打哥哥",
+     "motion": "stomp",
+     "amp": 1.0,
+     "icon": "none",
+     "caption_fx": "shake",
+     "sprites": [
+      "sprites/41-打哥哥.png"
+     ]
+    },
+    {
+     "text": "骂哥哥",
+     "name": "42-骂哥哥",
+     "motion": "shake_head",
+     "amp": 1.0,
+     "icon": "none",
+     "caption_fx": "shake",
+     "sprites": [
+      "sprites/42-骂哥哥.png"
+     ]
+    },
+    {
+     "text": "凶哥哥",
+     "name": "43-凶哥哥",
+     "motion": "startle",
+     "amp": 0.8,
+     "icon": "none",
+     "caption_fx": "pop",
+     "sprites": [
+      "sprites/43-凶哥哥.png"
+     ]
+    },
+    {
+     "text": "笑一个",
+     "name": "44-笑一个",
+     "motion": "nod",
+     "amp": 0.8,
+     "icon": "none",
+     "caption_fx": "type",
+     "sprites": [
+      "sprites/44-笑一个.png"
+     ]
+    },
+    {
+     "text": "偷笑",
+     "name": "45-偷笑",
+     "motion": "tremble",
+     "amp": 0.8,
+     "icon": "none",
+     "caption_fx": "wave",
+     "sprites": [
+      "sprites/45-偷笑.png"
+     ]
+    },
+    {
+     "text": "送你花",
+     "name": "46-送你花",
+     "motion": "lean",
+     "amp": 0.8,
+     "icon": "spark",
+     "caption_fx": "pop",
+     "sprites": [
+      "sprites/46-送你花.png"
+     ]
+    },
+    {
+     "text": "不许说",
+     "name": "47-不许说",
+     "motion": "wiggle",
+     "amp": 0.8,
+     "icon": "none",
+     "caption_fx": "shake",
+     "sprites": [
+      "sprites/47-不许说.png"
+     ]
+    },
+    {
+     "text": "猜猜我",
+     "name": "48-猜猜我",
+     "motion": "peek",
+     "amp": 0.8,
+     "icon": "none",
+     "caption_fx": "type",
+     "sprites": [
+      "sprites/48-猜猜我.png"
+     ]
+    },
+    {
+     "text": "举高高",
+     "name": "49-举高高",
+     "motion": "hop2",
+     "amp": 0.6,
+     "icon": "none",
+     "caption_fx": "wave",
+     "sprites": [
+      "sprites/49-举高高.png"
+     ]
+    },
+    {
+     "text": "咬一口",
+     "name": "50-咬一口",
+     "motion": "wiggle",
+     "amp": 0.6,
+     "icon": "none",
+     "caption_fx": "pop",
+     "sprites": [
+      "sprites/50-咬一口.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -86,6 +86,7 @@ class Entry:
     caption_pos: str
     font: tuple
     stem: str = ""
+    caption_stroke: str = ""  # local patch: caption outline colour (defaults to the die-cut outline colour)
 
 
 def load_manifest(path: Path, font_arg, font_index):
@@ -140,7 +141,8 @@ def load_manifest(path: Path, font_arg, font_index):
             entries.append(Entry(n, g["name"], gi, text, motion, icon, paths, timing, fx, float(e.get("amp", 1.0)),
                                  style, e.get("ink", g.get("ink", pal.get("ink", "#3B2A5A"))),  # local patch: per-entry ink
                                  g.get("accent", pal.get("accent", "#FF7AA8")),
-                                 pal.get("outline", "#FFFFFF"), cap.get("pos", "bottom"), font))
+                                 pal.get("outline", "#FFFFFF"), cap.get("pos", "bottom"), font,
+                                 caption_stroke=cap.get("stroke", "")))
     if problems:
         raise SystemExit("清单有问题：\n  " + "\n  ".join(problems))
     count = m.get("count")
@@ -213,7 +215,7 @@ def render_frames(entry: Entry, S: int, n_frames: int, shrink: float = 1.0):
     # local patch: captioned art bigger too (upstream 0.78/0.62/0.76); caption overlaps the hoodie hem a little
     box_w = G * (0.90 if caption else 0.95) * shrink
     box_h = G * (0.80 if caption else 0.92) * shrink
-    base_y = G * (0.06 + 0.80 * shrink if caption else 0.505 + 0.46 * shrink)  # local patch: stays centred when shrunk
+    base_y = G * (0.43 + 0.43 * shrink if caption else 0.505 + 0.46 * shrink)  # local patch: stays centred when shrunk
     keys = load_keys(entry, box_w, box_h, pixel)
     outline_r = (1.6 if pixel else G * 0.013)
     resample = NEAREST if pixel else BICUBIC
@@ -246,7 +248,7 @@ def render_frames(entry: Entry, S: int, n_frames: int, shrink: float = 1.0):
         else:
             layer = layer.resize((S, S), LANCZOS)
         cap = core.caption_layer(entry.text, S, ink, entry.font[0], entry.font[1], entry.caption_fx, t,
-                                 entry.outline, entry.caption_pos)
+                                 entry.caption_stroke or entry.outline, entry.caption_pos)
         layer.alpha_composite(cap)
         frames.append(layer)
     return frames

@@ -1,0 +1,322 @@
+{
+ "title": "小文小感哥哥篇带字动态表情",
+ "count": 10,
+ "platforms": [
+  "generic",
+  "wechat"
+ ],
+ "pack_issues": [],
+ "stickers": {
+  "1": {
+   "text": "打哥哥",
+   "motion": "stomp",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "001-打哥哥.gif",
+     "bytes": 914524,
+     "frames": 22,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 21,
+     "motion": 14.65,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=160"
+    },
+    "wechat": {
+     "file": "001-打哥哥.gif",
+     "bytes": 461543,
+     "frames": 22,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 20,
+     "motion": 15.13,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    }
+   }
+  },
+  "2": {
+   "text": "骂哥哥",
+   "motion": "shake_head",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "002-骂哥哥.gif",
+     "bytes": 999070,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 21,
+     "motion": 11.42,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=160"
+    },
+    "wechat": {
+     "file": "002-骂哥哥.gif",
+     "bytes": 468237,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 22,
+     "motion": 10.68,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    }
+   }
+  },
+  "3": {
+   "text": "凶哥哥",
+   "motion": "startle",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "003-凶哥哥.gif",
+     "bytes": 849899,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 10.29,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=256"
+    },
+    "wechat": {
+     "file": "003-凶哥哥.gif",
+     "bytes": 484029,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 9.85,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=160"
+    }
+   }
+  },
+  "4": {
+   "text": "笑一个",
+   "motion": "nod",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "004-笑一个.gif",
+     "bytes": 935827,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 10.41,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "004-笑一个.gif",
+     "bytes": 311765,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 12,
+     "motion": 12.63,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "5": {
+   "text": "偷笑",
+   "motion": "tremble",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "005-偷笑.gif",
+     "bytes": 949889,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 25.78,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "005-偷笑.gif",
+     "bytes": 316350,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 12,
+     "motion": 30.45,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "6": {
+   "text": "送你花",
+   "motion": "lean",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "006-送你花.gif",
+     "bytes": 934400,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 16.34,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "006-送你花.gif",
+     "bytes": 310896,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 12,
+     "motion": 23.5,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "7": {
+   "text": "不许说",
+   "motion": "wiggle",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "007-不许说.gif",
+     "bytes": 937177,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 23,
+     "motion": 17.2,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "007-不许说.gif",
+     "bytes": 329293,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 11,
+     "motion": 25.79,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "8": {
+   "text": "猜猜我",
+   "motion": "peek",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "008-猜猜我.gif",
+     "bytes": 934819,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 20,
+     "motion": 9.15,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "008-猜猜我.gif",
+     "bytes": 316269,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 10,
+     "motion": 12.75,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  },
+  "9": {
+   "text": "举高高",
+   "motion": "hop2",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "009-举高高.gif",
+     "bytes": 924841,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 24.57,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=160"
+    },
+    "wechat": {
+     "file": "009-举高高.gif",
+     "bytes": 440184,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 23.84,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=64"
+    }
+   }
+  },
+  "10": {
+   "text": "咬一口",
+   "motion": "wiggle",
+   "keys": 1,
+   "by_platform": {
+    "generic": {
+     "file": "010-咬一口.gif",
+     "bytes": 997700,
+     "frames": 24,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 24,
+     "motion": 15.78,
+     "ok": true,
+     "issues": [],
+     "setting": "colors=96"
+    },
+    "wechat": {
+     "file": "010-咬一口.gif",
+     "bytes": 333068,
+     "frames": 12,
+     "ms": 1920,
+     "loop": 0,
+     "unique_frames": 12,
+     "motion": 21.83,
+     "ok": true,
+     "issues": [],
+     "setting": "colors+half=128"
+    }
+   }
+  }
+ },
+ "zip": "out/小文小感哥哥篇带字动态表情-10张.zip"
+}
