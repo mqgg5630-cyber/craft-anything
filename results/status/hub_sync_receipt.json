@@ -1,0 +1,21 @@
+﻿{
+    "status":  "synced",
+    "host":  "LAPTOP-R77M5D6M",
+    "repo":  "craft-anything",
+    "branch":  "arena/cf4bb177-craft-anything",
+    "source_commit":  "4b76af99829a899ff4b332bf34727b691a45a653",
+    "synced_at_utc":  "2026-12-11T01:56:58Z",
+    "synced_at_local":  "2026-12-11 09:56:58",
+    "poll_interval_sec":  15,
+    "local_results_dir":  "E:\\0github\\results\\craft-anything-cf4bb177-craft-anything",
+    "synced_files_count":  1,
+    "tasks_executed_count":  0,
+    "tasks_all_ok":  true,
+    "tasks_executed":  [
+
+                       ],
+    "copied_targets":  [
+
+                       ],
+    "mode":  "auto-poll-exec-and-sync-zero-window-v4.0"
+}
